@@ -1,0 +1,479 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Space Primer",
+    "section": "",
+    "text": "Written chapters\nA reference on space organizations, missions, systems, and policy for military astronautics faculty.\nEvidence cutoff 2026-12-01\nDownload printable PDF\nName and acronym index · Sources",
+    "crumbs": [
+      "Space Primer"
+    ]
+  },
+  {
+    "objectID": "index.html#written-chapters",
+    "href": "index.html#written-chapters",
+    "title": "Space Primer",
+    "section": "",
+    "text": "Chapter 2. The organizations behind the names\nChapter 5. Communications systems and operators",
+    "crumbs": [
+      "Space Primer"
+    ]
+  },
+  {
+    "objectID": "02-organizations.html",
+    "href": "02-organizations.html",
+    "title": "Chapter 2. The organizations behind the names",
+    "section": "",
+    "text": "One mission, several claims on its success\nFour organizations can describe the same mission and each tell a different, accurate story. NASA can celebrate a crew’s return, ESA can report on the vehicle it supplied, a contractor can point to hardware that flew, and a national agency can describe its astronaut’s participation. A faculty member who can identify those relationships can say something more precise than “they worked on Artemis.”\nIn April 2026 Artemis II took three NASA astronauts and Canadian Space Agency astronaut Jeremy Hansen around the Moon and returned them to Earth. NASA led the mission. The European Space Agency supplied Orion’s European Service Module, with Airbus as industrial prime. Canada’s contribution to the crew and Europe’s contribution to the spacecraft are different kinds of participation. A list of countries at the launch would obscure both. [1] [2]\nThe same reading works for defense and commercial programs. Ask who defined the need, who paid, who built the hardware, who runs it and who receives the service. One organization may occupy several of those roles. The answer may also change between mission phases. GOES-U was the name used at launch. As GOES-19 it subsequently entered service as GOES East. Neither change involved building another satellite. [4]",
+    "crumbs": [
+      "Chapter 2. The organizations behind the names"
+    ]
+  },
+  {
+    "objectID": "02-organizations.html#one-mission-several-claims-on-its-success",
+    "href": "02-organizations.html#one-mission-several-claims-on-its-success",
+    "title": "Chapter 2. The organizations behind the names",
+    "section": "",
+    "text": "Name in the announcement\nWhat the name tells you in this case\n\n\n\n\nNASA / Artemis II\nA civil agency and a particular crewed flight. Artemis is the wider campaign. The flight demonstrated a crewed lunar flyby. [1]\n\n\nESA / Airbus\nA public institution committed European hardware. Its industrial prime was responsible for building the service module with a supplier team. [2]\n\n\nCSA / Jeremy Hansen\nAn agency and one of its astronauts. Canada also has a separate industrial and operational history in ISS robotics through Canadarm2. [1] [3]",
+    "crumbs": [
+      "Chapter 2. The organizations behind the names"
+    ]
+  },
+  {
+    "objectID": "02-organizations.html#u.s.-military-space-and-intelligence",
+    "href": "02-organizations.html#u.s.-military-space-and-intelligence",
+    "title": "Chapter 2. The organizations behind the names",
+    "section": "2.1 U.S. military space and intelligence",
+    "text": "2.1 U.S. military space and intelligence\n\nThe U.S. Space Force (USSF) is a military service. U.S. Space Command (USSPACECOM) is a joint combatant command. The service organizes, trains and equips forces. The combatant commander employs assigned forces in carrying out the joint mission. In conversation, “Space Command” alone can erase the most important distinction in the sentence. [5] [6]\n\n\n\nOrganization\nWhere it appears and why\n\n\n\n\nCombat Forces Command (CFC)\nThe Space Force redesignated Space Operations Command (SpOC) as CFC on November 3, 2025. CFC prepares combat-ready space, intelligence, cyber and support forces for employment. Older records use SpOC. [7]\n\n\nSpace Systems Command (SSC)\nThe service field command associated with acquiring and fielding systems and launch services. A National Security Space Launch award or a military satellite procurement commonly carries SSC’s name. [6] [8] [9]\n\n\nSpace Training and Readiness Command (STARCOM)\nThe field command responsible for activities including training, education, doctrine and test. Its remit explains why its name appears on publications and training activities far removed from a launch contract. [6]\n\n\nSpace Development Agency (SDA)\nAssociated with the Proliferated Warfighter Space Architecture (PWSA). A layer names a mission function such as transport or tracking. A tranche groups successive deliveries of capability. [10] [11]\n\n\n\n\nA second distinction concerns intelligence. The National Reconnaissance Office (NRO) designs, builds, launches and operates reconnaissance satellites. The National Geospatial-Intelligence Agency (NGA) produces and delivers geospatial intelligence using imagery, mapping and other geospatial information. An NRO collection system, an NGA intelligence product and a military unit using that product belong at different points in the same account. The agencies also work with partners, so product provenance matters more than a neat one-to-one diagram. [12] [13]",
+    "crumbs": [
+      "Chapter 2. The organizations behind the names"
+    ]
+  },
+  {
+    "objectID": "02-organizations.html#civil-agencies-regulators-and-customers",
+    "href": "02-organizations.html#civil-agencies-regulators-and-customers",
+    "title": "Chapter 2. The organizations behind the names",
+    "section": "2.2 Civil agencies, regulators and customers",
+    "text": "2.2 Civil agencies, regulators and customers\n\nWeather and land imaging offer two enduring models of U.S. civil space. For the GOES-R series, NOAA and NASA partnered on acquisition and launch. NOAA declared GOES-19 operational as GOES East on April 7, 2025. For Landsat 9, NASA was responsible for the space segment and launch, while the U.S. Geological Survey operates the mission and manages data acquisition, archiving and distribution. A forecaster seeking GOES service news and a scientist seeking Landsat data therefore start at different agencies. [4] [14]\n\nNASA’s Jet Propulsion Laboratory (JPL) illustrates another institutional form. Caltech manages JPL for NASA. When a mission names NASA/JPL-Caltech, the credit ties a federal sponsor to a university-managed laboratory. JPL also manages NASA’s Deep Space Network. The team that provides mission communications can thus be central to the flight without owning the scientific mission it supports. [15] [16]\n\n\n\nPublic authority\nDecision or evidence associated with it\n\n\n\n\nFederal Aviation Administration (FAA)\nU.S. commercial launch and reentry licensing. Launch authorization answers a different question from whether a network may serve customers. [17]\n\n\nFederal Communications Commission (FCC) and National Telecommunications and Information Administration (NTIA)\nThe FCC handles non-federal spectrum use, including commercial satellite authorizations. NTIA manages federal use. Both matter when a proposed use crosses those responsibilities. [17] [18]\n\n\nDepartment of Commerce\nCommercial remote-sensing licensing is a separate function. Its relevance depends on what the payload does. [17]\n\n\nInternational Telecommunication Union (ITU)\nAdministrations submit satellite-network filings and coordinate spectrum and associated orbit use. A filing records a regulatory step. Counting filed satellites as deployed spacecraft would inflate a fleet inventory. [19]",
+    "crumbs": [
+      "Chapter 2. The organizations behind the names"
+    ]
+  },
+  {
+    "objectID": "02-organizations.html#what-the-government-bought",
+    "href": "02-organizations.html#what-the-government-bought",
+    "title": "Chapter 2. The organizations behind the names",
+    "section": "2.3 What the government bought",
+    "text": "2.3 What the government bought\nA government customer can buy a spacecraft, a launch, capacity on a network, or a finished service. Knowing the purchase explains why a contractor’s name appears and which milestone matters next. A manufacturer can finish its work well before the user receives a service. A service provider may retain ownership of the entire fleet.\n\nLaunch as a service\n\nUnder National Security Space Launch (NSSL) Phase 3 Lane 2, the Space Force awarded contracts to SpaceX, United Launch Alliance (ULA) and Blue Origin in April 2025. SSC subsequently published fiscal year 2026 mission assignments. The first announcement identified providers in the acquisition. The second identified particular assignments. Neither announcement alone establishes that a specific payload flew. A mission launch record supplies that evidence. [8] [20]\n\nThe same company may appear on both sides of a supplier relationship. ULA markets Vulcan and identifies Blue Origin as supplier of the BE-4 main-stage engines. Blue Origin also markets New Glenn and holds its own Lane 2 contract. SpaceX supplies launch services while operating Starlink and marketing Starshield to government customers. Rocket Lab illustrates another combination. It is known for launch vehicles and has also won a spacecraft role in SDA’s Tracking Layer. [21] [22] [8] [23] [24] [25] [26]\n\n\nBuying an architecture in increments\n\nAn SDA tranche contains multiple spacecraft and contractors. In October 2026 a Falcon 9 delivered 21 Northrop Grumman-built Tranche 1 Transport satellites. The Space Force’s acquisition executive for missile warning and tracking, supported by SDA, reported that the flight brought the total on orbit to 84 Tranche 1 satellites. Initial capability was anticipated in 2027. The architecture’s Transport Layer moves data, while the Tracking Layer provides missile warning and tracking capabilities. The term “PWSA satellite” alone leaves that function unspecified. [11] [10]\n\nThe Space Force’s Commercial Space Strategy and SSC’s Commercial Space Office give a second acquisition vocabulary. Commercial integration can mean procuring an existing service and arranging the conditions under which the government can rely on it. That makes a provider’s service agreement as relevant to the government customer as the spacecraft design. [27] [28]",
+    "crumbs": [
+      "Chapter 2. The organizations behind the names"
+    ]
+  },
+  {
+    "objectID": "02-organizations.html#chinas-public-institutions-and-industrial-groups",
+    "href": "02-organizations.html#chinas-public-institutions-and-industrial-groups",
+    "title": "Chapter 2. The organizations behind the names",
+    "section": "2.4 China’s public institutions and industrial groups",
+    "text": "2.4 China’s public institutions and industrial groups\n\nSeveral Chinese institutions routinely appear in English as “the Chinese space agency.” The State Administration for Science, Technology and Industry for National Defense (SASTIND) has a civilian coordinating role. The names below identify different responsibilities for civil cooperation, human spaceflight, military organization and industrial production. [29]\n\n\n\nName to recognize\nPortfolio and associated names\n\n\n\n\nChina National Space Administration (CNSA)\nCivil space administration and international cooperation. Its announcements are a starting point for the lunar exploration program and for identifying parties to international agreements. [30] [31] [32]\n\n\nChina Manned Space Agency (CMSA)\nManages the crewed space program. Associate Tiangong with the station and Shenzhou with the crew spacecraft. CAST also uses Shenzhou when describing its own industrial work. [33] [34]\n\n\nPeople’s Liberation Army (PLA) Aerospace Force\nPart of the structure publicly announced in April 2024 alongside the Cyberspace Force, Information Support Force and Joint Logistic Support Force. The former Strategic Support Force (SSF) designation belongs to the earlier structure. [35]\n\n\nChina Aerospace Science and Technology Corporation (CASC)\nLarge state-owned industrial group associated with Long March launch vehicles and spacecraft institutes. The China Academy of Space Technology (CAST), also called the Fifth Academy, appears as a spacecraft developer. [36] [34] [37]\n\n\nChina Aerospace Science and Industry Corporation (CASIC)\nA separate state-owned industrial group. Expace and the Kuaizhou launch family are names associated with CASIC. The extra “I” changes which group a reader is discussing. [38]\n\n\n\n\nThe Chinese Academy of Sciences (CAS) is another institution. It is a source of scientific reporting, including on samples returned by Chang’e-6. CAS, CASC, CASIC and CAST are four separate entries in an index. English initials are especially poor evidence for an organizational relationship. On a first mention, pairing the full name with a particular mission or product helps an unfamiliar audience recognize it again. [31] [36] [38] [34]",
+    "crumbs": [
+      "Chapter 2. The organizations behind the names"
+    ]
+  },
+  {
+    "objectID": "02-organizations.html#reading-a-chinese-launch-announcement",
+    "href": "02-organizations.html#reading-a-chinese-launch-announcement",
+    "title": "Chapter 2. The organizations behind the names",
+    "section": "2.5 Reading a Chinese launch announcement",
+    "text": "2.5 Reading a Chinese launch announcement\n\nTwo official accounts of the November 9, 2026 launch of China’s 29th low-orbit satellite-internet group highlight different institutions. CNSA’s account credits the Fifth Academy with the satellites and the Eighth Academy with the Long March 12 rocket. The Ministry of Industry and Information Technology (MIIT) reports its frequency coordination and radio licensing. Together these accounts identify an industrial chain and a regulatory authority. Neither supplies a date when a customer could buy broadband from the satellites. [37] [39]\n“Group 29” is a batch designation. It does not specify the number of spacecraft in that launch. Nor should it be added to the officially reported fleet size of Qianfan. China Satellite Network Group, also called China SatNet, is associated with the national Guowang broadband effort. The separate Shanghai-backed SpaceSail/Qianfan network is often translated as Thousand Sails. China’s ministry explicitly named Qianfan when it reported a total of 256 satellites on September 16, 2026. These are distinct public claims with different units. [40] [41] [37]\n\nMore than one route to orbit\n\nLandSpace’s Zhuque-2E Y6 carried two named satellites in June 2026, SpaceSail DTC 01 and China Mobile 02. This pairs a commercially branded launch vehicle with telecommunications payloads. It also shows why the word “commercial” gives an incomplete picture of a mission. A commercial launch firm, a Shanghai-backed constellation effort and a telecommunications company can all appear in one manifest. The manifest establishes a flight. A commercial phone service would require separate evidence. [42] [40]\n\n\nA link to the cislunar survey\n\nChang’e-6 names the lunar far-side sample-return mission. Queqiao-2 names the relay that supported it. The International Lunar Research Station (ILRS) names a cooperation initiative. The first two can be discussed together as a mission and an enabling service. The third belongs in a discussion of partnerships and future infrastructure. This distinction matters for national-security conversations about which cislunar services already have flight heritage and which reflect an announced policy objective. [31] [43] [32]",
+    "crumbs": [
+      "Chapter 2. The organizations behind the names"
+    ]
+  },
+  {
+    "objectID": "02-organizations.html#europe-and-other-major-space-institutions",
+    "href": "02-organizations.html#europe-and-other-major-space-institutions",
+    "title": "Chapter 2. The organizations behind the names",
+    "section": "2.6 Europe and other major space institutions",
+    "text": "2.6 Europe and other major space institutions\n\nEurope can speak through an EU institution, an intergovernmental agency, a national government or a company. Galileo is an EU program. The European Commission has overall responsibility, ESA has a technical development role, and the EU Agency for the Space Programme (EUSPA) manages service provision. Meteosat Third Generation gives a different division of labor. ESA develops the satellites with industry, EUMETSAT operates them for weather services, and Thales Alenia Space and OHB appear on the industrial team. [44] [45]\n\n\n\nInstitutional setting\nAnchor for a professional conversation\n\n\n\n\nJapan\nJapan Aerospace Exploration Agency (JAXA) and Mitsubishi Heavy Industries (MHI) appear together on H3. JAXA’s November 2026 announcement describes a staged transition to private-sector launch execution for a specified H3 configuration. The configuration matters when attributing responsibility. [46]\n\n\nIndia\nThe Department of Space oversees a system that includes ISRO for research and development, IN-SPACe for authorization and promotion of non-government activity, and NewSpace India Limited (NSIL) for commercial work. NISAR pairs NASA and ISRO. NSIL’s GSAT-N2 is a communications business case. [47] [48] [49]\n\n\nRussia\nRoscosmos is Russia’s ISS partner, associated with Soyuz crew transport and Progress cargo service. Russian Satellite Communications Company (RSCC) markets capacity on the Express fleet. The agency and the communications operator answer different questions about Russian space. [50] [51]\n\n\nCanada\nThe Canadian Space Agency is a government partner on the ISS. MDA Space is associated with Canadarm2 and serves as spacecraft prime for commercial operator Telesat’s Lightspeed program. [3] [52] [50]\n\n\nAfrican Union\nThe African Space Agency, inaugurated in Cairo in April 2025, coordinates continental space efforts. Country-level agencies and operators retain their own identities. Its inauguration is an institutional milestone. [53]\n\n\n\nIn a coalition briefing, start with the deliverable each party supplied. The same government might fund an EU program, contribute capacity to NATO and procure a national military satellite. Each arrangement assigns a different party responsibility for service. Chapter 5 follows those distinctions into communications. [44] [54] [55]",
+    "crumbs": [
+      "Chapter 2. The organizations behind the names"
+    ]
+  },
+  {
+    "objectID": "05-communications.html",
+    "href": "05-communications.html",
+    "title": "Chapter 5. Communications systems and operators",
+    "section": "",
+    "text": "O3b mPOWER in the market\nBoeing and SES both made announcements about the same three satellites in September 2026. Boeing reported delivery on September 2. SES reported launch on September 13. In November, SES forecast that the additional capacity would enter commercial service in mid-2027. Someone remembering only the September headlines might reasonably ask whether all thirteen O3b mPOWER satellites were already serving customers. The operator’s third announcement answers precisely that question. [56] [57] [58]\nSES operates the medium Earth orbit (MEO) network and sells connectivity to customers that include telecommunications operators, governments and mobility providers. Boeing builds the satellites on its 702X platform. SES had already begun mPOWER service in 2024. The September flight carried spacecraft 11, 12 and 13 together. The service forecast concerned the capacity those spacecraft would add to a network already serving customers. [56] [57] [58]\nThe rest of the chapter follows the service being bought. Names recur because the same industrial group can build a government payload, sell fleet capacity and compete for a service contract.",
+    "crumbs": [
+      "Chapter 5. Communications systems and operators"
+    ]
+  },
+  {
+    "objectID": "05-communications.html#o3b-mpower-in-the-market",
+    "href": "05-communications.html#o3b-mpower-in-the-market",
+    "title": "Chapter 5. Communications systems and operators",
+    "section": "",
+    "text": "When the customer is…\nWhat the communications purchase looks like\n\n\n\n\nA broadcaster\nDistribution of the same content to many receiving sites. Eutelsat’s geostationary (GEO) video business is a familiar reference. Its OneWeb low Earth orbit (LEO) business serves different connectivity markets. [59]\n\n\nAn airline, shipowner or telecom operator\nCapacity sold to a business, often packaged with terminals, installation and network management. Viasat’s aviation portfolio and Inmarsat’s maritime NexusWave service illustrate what the passenger or crew may never see. [60] [61]\n\n\nA military organization or a space mission\nThe purchaser may require protected communications or delivery of data from another spacecraft. WGS, AEHF and NASA’s Tracking and Data Relay Satellites answer three distinct needs. [62] [63] [64]",
+    "crumbs": [
+      "Chapter 5. Communications systems and operators"
+    ]
+  },
+  {
+    "objectID": "05-communications.html#u.s.-military-communications-families",
+    "href": "05-communications.html#u.s.-military-communications-families",
+    "title": "Chapter 5. Communications systems and operators",
+    "section": "5.1 U.S. military communications families",
+    "text": "5.1 U.S. military communications families\nThree labels recur in military satellite communications (MILSATCOM). Wideband links carry high volumes of traffic. Narrowband networks support mobile users with voice and data. Protected communications emphasize continued service under demanding conditions. A reference to protection alone still leaves open the user community and whether the discussion concerns strategic or tactical service. [62] [9] [63] [65]\n\n\n\nSystem or program\nUsers, lineage and status\n\n\n\n\nWideband Global SATCOM (WGS)\nA geosynchronous wideband network for U.S. and partner users, providing X- and Ka-band services. Boeing appears as a spacecraft supplier. A 2026 multinational agreement illustrates the enduring partner stake in the system. [62] [66] [56]\n\n\nMobile User Objective System (MUOS)\nGlobal narrowband voice and data for mobile users. In June 2026 SSC awarded Boeing a $2.0 billion contract to design and build space vehicles 6 and 7. These are service-life extension procurements for an existing network. [9]\n\n\nAdvanced Extremely High Frequency (AEHF)\nA protected strategic and tactical communications family succeeding Milstar. Its public mission includes survivable communications for national leadership and military users. Lockheed Martin was system prime and Northrop Grumman supplied the payload. [63] [67]\n\n\nEvolved Strategic SATCOM (ESS)\nStrategic communications modernization associated with nuclear command, control and communications. SSC awarded Boeing $2.8 billion for the first two satellites in 2025. The award records a procurement milestone. [68]\n\n\nProtected Tactical SATCOM – Global (PTS-G)\nA protected tactical program. In June 2026 SSC awarded Viasat and Intelsat General Communications contracts totaling $437.7 million for the first two spacecraft, including launch and checkout in the contract scope. [65]\n\n\n\nThese figures cannot establish a relative spacecraft price. The PTS-G award explicitly includes launch and checkout. The MUOS contract includes design, development, integration and test support. Budget figures become meaningful once the work and quantities purchased are stated. [65] [9]",
+    "crumbs": [
+      "Chapter 5. Communications systems and operators"
+    ]
+  },
+  {
+    "objectID": "05-communications.html#how-allies-obtain-service",
+    "href": "05-communications.html#how-allies-obtain-service",
+    "title": "Chapter 5. Communications systems and operators",
+    "section": "5.2 How allies obtain service",
+    "text": "5.2 How allies obtain service\n\nSpace Norway’s Arctic Satellite Broadband Mission (ASBM) offers a concrete example of a hosted payload. The two host spacecraft launched in August 2024 carrying U.S. Enhanced Polar System–Recapitalization (EPS-R) payloads. The Space Force reported operational acceptance in 2026. Space Norway’s mission name identifies the host system. EPS-R identifies the U.S. protected military communications payloads and mission. A single spacecraft can support distinct customers with different acceptance authorities. [69]\n\n\n\nName in allied reporting\nInstitutional relationship\n\n\n\n\nSkynet\nUK military satellite communications. Airbus builds Skynet 6A. The Babcock-led team holds the service-delivery contract, including operation and support activities. A satellite procurement and a contract to run services sit within the same national program. [55]\n\n\nSyracuse IV / SpainSat NG\nFrench defense procurement agency DGA names Syracuse 4A and 4B in its ground-station procurement. Spain’s Hisdesat announced a construction contract for SpainSat NG III with Airbus and Thales Alenia Space in July 2026. “III” here identifies a particular spacecraft within SpainSat NG. [70] [71]\n\n\nNATO SATCOM Services 6th Generation (NSS6G)\nNATO obtains capacity through national contributions. The NATO Communications and Information Agency identifies France, Italy, the UK and the U.S. as original providers and Luxembourg and Spain as later participants. Distinguish the alliance customer from its contributing nations. [54]\n\n\n\n\nEurope has two current secure-connectivity stories\n\nEU GOVSATCOM began operations in January 2026 by pooling governmental capacity. IRIS² is a separate EU infrastructure program under a concession involving the SpaceRISE consortium, led by SES, Eutelsat and Hispasat. In August 2026 the Commission announced a revised main constellation of 348 satellites, 330 in LEO and 18 in MEO, with first launches targeted for 2029. Quoting the 2024 plan of 290 without its vintage misses the revision. Quoting 348 as an operational fleet misses the nature of the decision. [72] [73] [74]",
+    "crumbs": [
+      "Chapter 5. Communications systems and operators"
+    ]
+  },
+  {
+    "objectID": "05-communications.html#the-broadband-operators",
+    "href": "05-communications.html#the-broadband-operators",
+    "title": "Chapter 5. Communications systems and operators",
+    "section": "5.3 The broadband operators",
+    "text": "5.3 The broadband operators\n\nSpaceX’s Starlink and Amazon Leo are the most visible U.S. names in LEO broadband, but their public numbers describe different things. SpaceX reported 13.6 million Starlink consumer subscribers at September 30, 2026. Its reporting definition counts service lines assigned directly to Starlink.com customer accounts. Amazon reported that a November 24 Ariane 6 launch brought the Amazon Leo constellation to more than 430 satellites. Subscribers and spacecraft belong in separate columns. [24] [75] [76]\n\nStarlink sells subscriptions directly to consumers and also reports an enterprise and government business. A home broadband subscription and a connectivity contract for an airline therefore appear in different parts of its reporting. Amazon Leo is the commercial name adopted in 2025 for Project Kuiper. Amazon’s enterprise preview gave selected businesses an opportunity to test the network and terminals, another milestone distinct from the fleet count. Starshield, in turn, is SpaceX’s government offering. The Starlink consumer figure cannot be used as a measure of government customers or Starshield spacecraft. [77] [78] [23] [24]\n\n\n\nOperator and names a reader may hear\nBusiness and evidence to look for\n\n\n\n\nEutelsat / OneWeb\nOne operator combines a GEO fleet, including a substantial broadcast business, with the OneWeb LEO constellation. Distribution partners and enterprise customers are prominent in its connectivity business. Separate the financial performance of a group from that of a single orbit or product. [59]\n\n\nSES / Intelsat / O3b mPOWER\nSES completed its Intelsat acquisition in July 2025. Intelsat survives in program and subsidiary names, including a U.S. government contract. O3b mPOWER is SES’s MEO network. The group’s acquisition and the constellation’s expansion are separate events. [79] [65] [57]\n\n\nViasat / Inmarsat\nViaSat-3 is a high-capacity GEO fleet. Its second flight unit launched in 2025 and entered service in 2026. Inmarsat’s NexusWave maritime offering combines connectivity from multiple networks. A ship’s subscription can draw on more than one satellite family. [60] [61]\n\n\nTelesat / Lightspeed\nCanadian operator Telesat selected MDA Space as spacecraft prime. Telesat’s 2026 announcement of landing stations in Quebec and Saskatchewan records progress on the ground network. That is a different milestone from entering commercial service. [52] [80]",
+    "crumbs": [
+      "Chapter 5. Communications systems and operators"
+    ]
+  },
+  {
+    "objectID": "05-communications.html#china-and-regional-operators",
+    "href": "05-communications.html#china-and-regional-operators",
+    "title": "Chapter 5. Communications systems and operators",
+    "section": "5.4 China and regional operators",
+    "text": "5.4 China and regional operators\nChina’s communications portfolio includes long-established broadcast and mobile satellite programs as well as new LEO broadband networks. “China launched another internet satellite” leaves several plausible interpretations. The most useful identifying details are the operator or sponsor, the Chinese or English program name, and the service the announcement actually documents. [81] [82] [40] [41]\n\n\n\nName or family\nHow to identify the system\n\n\n\n\nGuowang / China SatNet\nGuowang, often translated as “national network,” is associated with China Satellite Network Group. Some launch notices identify low-orbit satellite-internet batches without giving the marketing name. Preserve the label actually published when attributing a specific launch. [40] [37]\n\n\nQianfan / SpaceSail / Thousand Sails\nSeparate Shanghai-backed broadband effort. Shanghai reported an application test in early 2025. MIIT reported 256 Qianfan satellites in September 2026. A service trial and an orbital inventory answer different questions about the network. [83] [41] [40]\n\n\nTiantong / China Telecom\nA mobile satellite communications family. CAST appears as spacecraft developer and China Telecom as the ground-side service organization. A report about a satellite-capable handset can concern this GEO mobile network rather than a new LEO broadband project. [82]\n\n\nZhongxing / Tianlian\nChina Satcom (China Satellite Communications Co.) reports on television distribution using Zhongxing 9B. The operator’s name is distinct from China SatNet. Tianlian is China’s space data-relay family, relevant when the customer is another spacecraft. [81] [84]\n\n\n\n\nCongressional testimony in 2024 identified Fenghuo and Shentong as likely PLA designations associated with military communications satellites publicly listed under ChinaSat names. The witness labeled those associations as assessments. A public launch name by itself is insufficient to infer military control or identify an operational user. [85]\n\nRegional fleets serve identifiable customers that global totals obscure. India’s GSAT-N2, also called GSAT-20, is a demand-driven NSIL high-throughput mission designed for broadband and in-flight connectivity across India. In Russia, RSCC lists Express satellites and services for broadcasting and data. In the United Arab Emirates, Space42’s reporting uses Yahsat and Thuraya names in its satellite communications business. Together these cases show why a list ranked only by LEO fleet size would give an incomplete account of who provides communications. [49] [51] [86]",
+    "crumbs": [
+      "Chapter 5. Communications systems and operators"
+    ]
+  },
+  {
+    "objectID": "05-communications.html#handsets-safety-services-and-small-messages",
+    "href": "05-communications.html#handsets-safety-services-and-small-messages",
+    "title": "Chapter 5. Communications systems and operators",
+    "section": "5.5 Handsets, safety services and small messages",
+    "text": "5.5 Handsets, safety services and small messages\nDirect-to-device (D2D) covers several distinct products. Start with the device the user has, whether it requires a cellular carrier relationship, and what can actually be transmitted. A demonstrated video call, a retail messaging service and a marine distress alert are three different achievements. The FCC’s 2024 supplemental coverage from space framework provides U.S. regulatory context for satellite partnerships with terrestrial licensees. [87] [88] [89] [90]\n\n\n\nUser sees\nWho supplies the service and what the evidence establishes\n\n\n\n\nT-Satellite\nT-Mobile and SpaceX’s Starlink partner to reach compatible phones beyond terrestrial coverage. T-Mobile documents messaging and selected satellite-enabled apps. Check the carrier’s supported services and devices before attributing an ordinary cellular feature to the satellite link. [89]\n\n\nAST SpaceMobile / BlueBird\nAST works with mobile network operators to connect conventional handsets. A March 2026 Vodafone Ireland video call used a BlueBird satellite. This was a named demonstration with a specific partner, device use case and market. [88]\n\n\nEmergency SOS via satellite\nApple’s emergency service uses Globalstar satellites and ground stations. Where an emergency center needs an intermediary, a relay center can pass along the message. Globalstar’s November 2026 statement described its Amazon acquisition as pending with a 2027 closing expected. [91] [92]\n\n\nIridium Certus / GMDSS\nIridium provides maritime satellite communications. In December 2024 it launched a Certus service integrating Global Maritime Distress and Safety System functions. Dedicated maritime safety equipment and service arrangements distinguish this from consumer SOS messaging. [90]\n\n\nORBCOMM / SKYWAVE\nA January 2026 announcement describes the ST 4000 satellite-cellular industrial device. A customer tracking mobile equipment may buy small, intermittent messages and an integration service, with little interest in consumer broadband throughput. [93]\n\n\n\nAviation and maritime customers face a similar naming issue. The provider whose portal or antenna an operator buys may combine capacity from multiple networks. Inmarsat’s NexusWave packages GEO Ka-band, LEO, terrestrial LTE where available and L-band connectivity. The product name identifies the experience sold to the shipowner. It cannot identify a single satellite used for every connection. [61]",
+    "crumbs": [
+      "Chapter 5. Communications systems and operators"
+    ]
+  },
+  {
+    "objectID": "05-communications.html#ground-infrastructure-and-mission-relay",
+    "href": "05-communications.html#ground-infrastructure-and-mission-relay",
+    "title": "Chapter 5. Communications systems and operators",
+    "section": "5.6 Ground infrastructure and mission relay",
+    "text": "5.6 Ground infrastructure and mission relay\nA satellite operator’s most consequential 2026 announcement may concern a facility on the ground. Telesat’s Lightspeed landing stations connect its network to terrestrial telecommunications infrastructure. Hughes sells JUPITER, a ground platform that other operators and service providers can use to build networks. The name on the terminal or gateway can therefore differ from the name on the spacecraft and the company named on a customer invoice. [80] [94]\n\n\n\nNetwork\nWho communicates with whom\n\n\n\n\nNASA Tracking and Data Relay Satellites (TDRS)\nSpacecraft in low Earth orbit pass data through GEO relay satellites to ground facilities, including White Sands and Guam. Near-continuous contact for supported missions is the service being provided. TDRS refers to the satellites. TDRSS also includes the wider system. [64]\n\n\nEuropean Data Relay System (EDRS)\nESA and Airbus’s SpaceDataHighway uses a relay in geostationary orbit. A Sentinel Earth-observation satellite can send data over an optical link, making observations available on the ground sooner. The relay transports someone else’s observations. [95]\n\n\nNASA Deep Space Network (DSN)\nJPL manages a ground network with complexes near Goldstone, Madrid and Canberra. When a deep-space mission credits the DSN, that names the communications and tracking infrastructure supporting the mission. [16]\n\n\n\n\nWhy this distinction carries into cislunar space\n\nQueqiao-2 supported Chang’e-6’s lunar far-side mission. NASA’s Lunar Communications Relay and Navigation Systems project (LCRNS) concerns the provision and validation of lunar communications and navigation services, including work with Intuitive Machines. One is a relay with a documented mission use. The other names a service-development effort. For a national-security discussion, the initial questions concern who operates the infrastructure, who may use it, and what commitments the public record establishes about access or continuity. Military tasking authority would require its own evidence, such as a published agreement. The dedicated cislunar part develops the program and policy context. [31] [43] [96]",
+    "crumbs": [
+      "Chapter 5. Communications systems and operators"
+    ]
+  },
+  {
+    "objectID": "faculty-discussion.html",
+    "href": "faculty-discussion.html",
+    "title": "Questions for faculty discussion",
+    "section": "",
+    "text": "What does it mean for an ally to have access?\nCompare the UK’s Skynet, U.S. EPS-R payloads aboard Norwegian spacecraft, and NATO’s NSS6G. In the first case, a national program includes contracts for hardware and service delivery. In the second, host and payload have distinct sponsors. In the third, the alliance obtains national capacity. Which party could speak authoritatively about a spacecraft delivery, an accepted payload or the availability of service under an agreement? [55] [69] [54]",
+    "crumbs": [
+      "Appendices",
+      "Questions for faculty discussion"
+    ]
+  },
+  {
+    "objectID": "faculty-discussion.html#which-numbers-belong-on-the-same-slide",
+    "href": "faculty-discussion.html#which-numbers-belong-on-the-same-slide",
+    "title": "Questions for faculty discussion",
+    "section": "Which numbers belong on the same slide?",
+    "text": "Which numbers belong on the same slide?\nSES reported three mPOWER satellites launched in one September flight. SpaceX reported 13.6 million consumer service lines at quarter end. MIIT reported 256 Qianfan satellites in September. The European Commission described a planned main constellation of 348. If a colleague wants to compare commercial reach, what evidence about geography, availability and paying customers would make a comparison defensible? [57] [24] [75] [41] [74]",
+    "crumbs": [
+      "Appendices",
+      "Questions for faculty discussion"
+    ]
+  },
+  {
+    "objectID": "faculty-discussion.html#does-a-recognizable-name-identify-the-customer",
+    "href": "faculty-discussion.html#does-a-recognizable-name-identify-the-customer",
+    "title": "Questions for faculty discussion",
+    "section": "Does a recognizable name identify the customer?",
+    "text": "Does a recognizable name identify the customer?\nBoeing supplied the last O3b mPOWER satellites to SES and holds military spacecraft contracts. Intelsat General Communications received a PTS-G contract after SES purchased Intelsat. MDA Space supplied Canadian robotics and builds spacecraft for Telesat. For each, which name would you use to look up the latest evidence of service to the end user? [56] [9] [65] [79] [3] [52]",
+    "crumbs": [
+      "Appendices",
+      "Questions for faculty discussion"
+    ]
+  },
+  {
+    "objectID": "name-index.html",
+    "href": "name-index.html",
+    "title": "Name and acronym index",
+    "section": "",
+    "text": "A\nNames, abbreviations, and former names from the coverage register. Linked entries open the relevant passage or chapter.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#a",
+    "href": "name-index.html#a",
+    "title": "Name and acronym index",
+    "section": "",
+    "text": "Advanced Extremely High Frequency (AEHF) — Protected strategic and tactical communications program following Milstar.\nAEHF — Advanced Extremely High Frequency\nAfrican Space Agency (AfSA) — Inaugurated in Cairo in April 2025.\nAfSA — African Space Agency\nAirbus — Industrial prime for the European Service Module.\nAmazon Leo (Project Kuiper) — Amazon reported more than 430 satellites after the November 24 launch.\nApple Emergency SOS via satellite — Uses Globalstar and emergency relay centers.\nArctic Satellite Broadband Mission (ASBM) — Two spacecraft launched in 2024 carrying U.S. protected polar payloads.\nArtemis Accords\nArtemis II — The four-person crew included Canadian astronaut Jeremy Hansen.\nASBM — Arctic Satellite Broadband Mission\nAST SpaceMobile — BlueBird satellite supported a Vodafone Ireland demonstration.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#b",
+    "href": "name-index.html#b",
+    "title": "Name and acronym index",
+    "section": "B",
+    "text": "B\n\nBabcock — Leads the Skynet service-delivery team.\nBDS — BeiDou\nBeiDou (BDS)\nBlue Origin — Won a Lane 2 launch contract and is separately an engine supplier to ULA.\nBoeing — Delivered the last three O3b mPOWER spacecraft.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#c",
+    "href": "name-index.html#c",
+    "title": "Name and acronym index",
+    "section": "C",
+    "text": "C\n\nCalifornia Institute of Technology (Caltech) — Manages JPL under a NASA prime contract.\nCaltech — California Institute of Technology\nCanadarm2 — Canadian industrial contribution to ISS associated with MDA Space.\nCanadian Space Agency (CSA) — Government partner for Canadarm2.\nCAS — Chinese Academy of Sciences\nCASC — China Aerospace Science and Technology Corporation\nCASIC — China Aerospace Science and Industry Corporation\nCAST — China Academy of Space Technology\nCFC — Combat Forces Command\nChang’e-6 — Used Queqiao-2 relay during its lunar far-side mission.\nChina Academy of Space Technology (CAST / Fifth Academy) — CNSA named the Fifth Academy as developer of low-orbit satellite-internet group 29.\nChina Aerospace Science and Industry Corporation (CASIC) — Industrial group associated with Expace and Kuaizhou.\nChina Aerospace Science and Technology Corporation (CASC) — Industrial group associated with Long March and major spacecraft developers.\nChina Manned Space Agency (CMSA) — Manages China’s crewed space program.\nChina Mobile — China Mobile 02 flew on Zhuque-2E Y6.\nChina National Space Administration (CNSA) — Civil space administration and international cooperation.\nChina Satcom (China Satellite Communications Co.) — Reports television distribution using Zhongxing 9B.\nChina Satellite Communications Co. — China Satcom\nChina Satellite Network Group (China SatNet) — Associated with the national Guowang network.\nChina SatNet — China Satellite Network Group\nChina Telecom — Ground-side provider for Tiantong.\nChinese Academy of Sciences (CAS) — Published a scientific account of Chang’e-6’s lunar far-side return.\nCMSA — China Manned Space Agency\nCNSA — China National Space Administration\nCombat Forces Command (CFC / formerly SpOC) — Redesignated from Space Operations Command in November 2025.\nCSA — Canadian Space Agency",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#d",
+    "href": "name-index.html#d",
+    "title": "Name and acronym index",
+    "section": "D",
+    "text": "D\n\nDeep Space Network (DSN) — JPL-managed network with three deep-space communications complexes.\nDSN — Deep Space Network",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#e",
+    "href": "name-index.html#e",
+    "title": "Name and acronym index",
+    "section": "E",
+    "text": "E\n\nEDRS — European Data Relay System\nEnhanced Polar System–Recapitalization (EPS-R) — U.S. Space Force reported operational acceptance in 2026.\nEPS-R — Enhanced Polar System–Recapitalization\nESA — European Space Agency\nESM — European Service Module\nESS — Evolved Strategic SATCOM\nEU Agency for the Space Programme (EUSPA) — Manages Galileo service provision.\nEU GOVSATCOM — Began using pooled capacity in January 2026.\nEUMETSAT — Operates Meteosat weather satellites.\nEuropean Commission — Oversees EU programs including secure connectivity under IRIS².\nEuropean Data Relay System (EDRS / SpaceDataHighway) — ESA and Airbus relay Sentinel data through GEO.\nEuropean Service Module (ESM) — ESA contribution to Orion, manufactured by an Airbus-led industrial team.\nEuropean Space Agency (ESA) — Supplied the European Service Module for Artemis II.\nEUSPA — EU Agency for the Space Programme\nEutelsat — Operates both GEO infrastructure and the OneWeb LEO network.\nEvolved Strategic SATCOM (ESS) — SSC awarded Boeing the first two satellites.\nExpace — Associated with the Kuaizhou launch vehicle family.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#f",
+    "href": "name-index.html#f",
+    "title": "Name and acronym index",
+    "section": "F",
+    "text": "F\n\nFAA — Federal Aviation Administration\nFCC — Federal Communications Commission\nFederal Aviation Administration (FAA) — Licenses U.S. commercial launch and reentry.\nFederal Communications Commission (FCC) — Adopted U.S. supplemental coverage from space framework.\nFenghuo — Identified as a likely military designation in Dahm’s 2024 congressional testimony.\nFifth Academy — China Academy of Space Technology",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#g",
+    "href": "name-index.html#g",
+    "title": "Name and acronym index",
+    "section": "G",
+    "text": "G\n\nGalileo — EU program with Commission, ESA and EUSPA responsibilities.\nGlobalstar — Reported its Amazon acquisition as pending in November 2026.\nGOES-19 (Pre-launch GOES-U) — Assumed the GOES East operational assignment in April 2025.\nGOES-U — GOES-19\nGSAT-20 — GSAT-N2\nGSAT-N2 (GSAT-20) — Designed for broadband and in-flight connectivity over India.\nGuowang — The national broadband initiative associated with China SatNet.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#h",
+    "href": "name-index.html#h",
+    "title": "Name and acronym index",
+    "section": "H",
+    "text": "H\n\nHisdesat — Contracted for construction of SpainSat NG III.\nHispasat — One of the industrial leads in SpaceRISE.\nHughes JUPITER — Ground equipment platform supplied to operators and providers.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#i",
+    "href": "name-index.html#i",
+    "title": "Name and acronym index",
+    "section": "I",
+    "text": "I\n\nILRS — International Lunar Research Station\nIN-SPACe (Indian National Space Promotion and Authorization Center) — Authorizes and promotes non-government space activity.\nIndian National Space Promotion and Authorization Center — IN-SPACe\nIndian Space Research Organisation (ISRO) — Public-sector research and development role in India’s space reforms.\nInfrastructure for Resilience, Interconnectivity and Security by Satellite — IRIS²\nInmarsat — Its NexusWave maritime service incorporates several networks.\nIntelsat — SES completed its acquisition in July 2025.\nIntelsat General Communications — Received one of the first two PTS-G contracts.\nInternational Lunar Research Station (ILRS) — International cooperation initiative for future lunar infrastructure.\nInternational Telecommunication Union (ITU) — Provides satellite network filing and coordination procedures for administrations.\nIridium — Certus integrates maritime safety functions.\nIRIS² (Infrastructure for Resilience, Interconnectivity and Security by Satellite) — August 2026 implementation agreement describes 348 planned main satellites.\nISRO — Indian Space Research Organisation\nITU — International Telecommunication Union",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#j",
+    "href": "name-index.html#j",
+    "title": "Name and acronym index",
+    "section": "J",
+    "text": "J\n\nJapan Aerospace Exploration Agency (JAXA) — Announced the staged transfer of specified H3 launch responsibilities to MHI.\nJAXA — Japan Aerospace Exploration Agency\nJet Propulsion Laboratory (JPL) — Caltech manages JPL for NASA.\nJPL — Jet Propulsion Laboratory",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#l",
+    "href": "name-index.html#l",
+    "title": "Name and acronym index",
+    "section": "L",
+    "text": "L\n\nLandsat 9 — NASA space segment and launch with USGS operations and data responsibilities.\nLandSpace — Its Zhuque-2E carried SpaceSail DTC 01 and China Mobile 02.\nLCRNS — Lunar Communications Relay and Navigation Systems\nLockheed Martin — AEHF system prime.\nLunar Communications Relay and Navigation Systems (LCRNS) — NASA project for commercial lunar relay and navigation services.\nLunar Pathfinder",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#m",
+    "href": "name-index.html#m",
+    "title": "Name and acronym index",
+    "section": "M",
+    "text": "M\n\nMDA Space — Spacecraft prime for Telesat Lightspeed.\nMeteosat Third Generation (MTG) — ESA, EUMETSAT, Thales Alenia Space and OHB have distinct responsibilities.\nMHI — Mitsubishi Heavy Industries\nMIIT — Ministry of Industry and Information Technology\nMinistry of Industry and Information Technology (MIIT) — Reported frequency coordination and radio licensing for low-orbit internet satellites.\nMitsubishi Heavy Industries (MHI) — Industrial partner in the staged H3 transition.\nMobile User Objective System (MUOS) — Boeing contracted to build vehicles 6 and 7 for narrowband network continuity.\nMoonlight\nMTG — Meteosat Third Generation\nMUOS — Mobile User Objective System",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#n",
+    "href": "name-index.html#n",
+    "title": "Name and acronym index",
+    "section": "N",
+    "text": "N\n\nNASA — National Aeronautics and Space Administration\nNASA–ISRO Synthetic Aperture Radar — NISAR\nNational Aeronautics and Space Administration (NASA) — Led the Artemis II crewed lunar flyby.\nNational Geospatial-Intelligence Agency (NGA) — Produces geospatial intelligence and related products.\nNational Oceanic and Atmospheric Administration (NOAA) — Declared GOES-19 operational as GOES East.\nNational Reconnaissance Office (NRO) — Acquires and operates reconnaissance satellites for mission partners.\nNational Security Space Launch (NSSL) — Phase 3 Lane 2 awarded to SpaceX, ULA and Blue Origin.\nNational Telecommunications and Information Administration (NTIA) — Manages spectrum used by federal agencies.\nNATO SATCOM Services 6th Generation (NSS6G) — Uses national contributions to supply NATO capacity.\nNewSpace India Limited (NSIL) — Undertook the demand-driven GSAT-N2 communications mission.\nNGA — National Geospatial-Intelligence Agency\nNISAR (NASA–ISRO Synthetic Aperture Radar) — Joint NASA and ISRO radar mission.\nNOAA — National Oceanic and Atmospheric Administration\nNorthrop Grumman — AEHF payload supplier and spacecraft supplier for Tranche 1 Transport.\nNRO — National Reconnaissance Office\nNSIL — NewSpace India Limited\nNSS6G — NATO SATCOM Services 6th Generation\nNSSL — National Security Space Launch\nNTIA — National Telecommunications and Information Administration",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#o",
+    "href": "name-index.html#o",
+    "title": "Name and acronym index",
+    "section": "O",
+    "text": "O\n\nO3b mPOWER — SES forecast incremental capacity for mid-2027 after the September 2026 launch.\nOHB — Industrial partner on Meteosat Third Generation.\nOneWeb — LEO connectivity network within Eutelsat.\nOracle-M\nORBCOMM — SKYWAVE ST 4000 combines satellite and cellular links.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#p",
+    "href": "name-index.html#p",
+    "title": "Name and acronym index",
+    "section": "P",
+    "text": "P\n\nPLA Aerospace Force — Part of the structure publicly announced in April 2024.\nProject Kuiper — Amazon Leo\nProliferated Warfighter Space Architecture (PWSA) — Successive tranches develop the transport and tracking layers.\nProtected Tactical SATCOM – Global (PTS-G) — Initial Viasat and Intelsat General contracts cover the first two satellites.\nPTS-G — Protected Tactical SATCOM – Global\nPWSA — Proliferated Warfighter Space Architecture",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#q",
+    "href": "name-index.html#q",
+    "title": "Name and acronym index",
+    "section": "Q",
+    "text": "Q\n\nQianfan (Thousand Sails / SpaceSail constellation) — MIIT reported 256 satellites on September 16, 2026.\nQueqiao-2 — Provided communications support to Chang’e-6.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#r",
+    "href": "name-index.html#r",
+    "title": "Name and acronym index",
+    "section": "R",
+    "text": "R\n\nRocket Lab — A spacecraft supplier for SDA Tracking Layer Tranche 3.\nRoscosmos — Russian ISS program partner with crew and cargo spacecraft.\nRSCC — Russian Satellite Communications Company\nRussian Satellite Communications Company (RSCC) — Provides capacity on the Express fleet.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#s",
+    "href": "name-index.html#s",
+    "title": "Name and acronym index",
+    "section": "S",
+    "text": "S\n\nSASTIND — State Administration for Science, Technology and Industry for National Defense\nSDA — Space Development Agency\nSES — Operates O3b mPOWER and completed the Intelsat acquisition in July 2025.\nShentong — Identified as a likely military designation in Dahm’s 2024 congressional testimony.\nShenzhou — CAST lists Shenzhou among its human spaceflight products.\nSkynet — Skynet 6A platform and service delivery have distinct contractors.\nSpace Development Agency (SDA) — Reported the fourth orbital plane of Tranche 1 spacecraft with the missile warning and tracking acquisition executive.\nSpace Exploration Technologies — SpaceX\nSpace Norway — ASBM host spacecraft carry U.S. EPS-R payloads.\nSpace Systems Command (SSC) — Acquires national security launch services. Also appears in military SATCOM procurement.\nSpace Training and Readiness Command (STARCOM) — Responsible for training and readiness functions including education and doctrine.\nSpace42 — Reports Yahsat and Thuraya satellite communications activities.\nSpaceDataHighway — European Data Relay System\nSpaceRISE — Concession consortium led by SES, Eutelsat and Hispasat.\nSpaceSail constellation — Qianfan\nSpaceX (Space Exploration Technologies) — Operates the Starlink network and reports consumer service lines.\nSpainSat NG — Airbus and Thales Alenia Space contracted for spacecraft III in July 2026.\nSpOC — Combat Forces Command\nSSC — Space Systems Command\nSTARCOM — Space Training and Readiness Command\nStarlink — Consumer service-line definition differs from the number of individual users.\nStarshield — SpaceX government offering distinct from Starlink consumer accounts.\nState Administration for Science, Technology and Industry for National Defense (SASTIND) — DIA describes SASTIND’s civilian coordinating role in China’s space activities.\nSyracuse IV — French procurement includes ground stations supporting 4A and 4B.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#t",
+    "href": "name-index.html#t",
+    "title": "Name and acronym index",
+    "section": "T",
+    "text": "T\n\nT-Mobile — T-Satellite partner with Starlink.\nTDRS — Tracking and Data Relay Satellites\nTelesat — Developing Lightspeed and its terrestrial landing sites.\nTelesat Lightspeed — New Canadian landing stations illustrate progress on the terrestrial network.\nThales Alenia Space — Meteosat industrial team and SpainSat NG III contractor.\nThousand Sails — Qianfan\nTiangong — Station in the national crewed space program.\nTianlian — Data-relay family serving spacecraft.\nTiantong — CAST-built mobile communications spacecraft with China Telecom ground service.\nTracking and Data Relay Satellites (TDRS) — Relay low-orbit mission data through GEO and ground facilities.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#u",
+    "href": "name-index.html#u",
+    "title": "Name and acronym index",
+    "section": "U",
+    "text": "U\n\nU.S. Geological Survey (USGS) — Operates Landsat 9 and manages archival data and distribution.\nU.S. Space Command (USSPACECOM) — Employs assigned forces for the joint mission.\nU.S. Space Force (USSF) — Organizes, trains and equips service forces.\nULA — United Launch Alliance\nUnited Launch Alliance (ULA) — Vulcan uses Blue Origin BE-4 main-stage engines.\nUSGS — U.S. Geological Survey\nUSSF — U.S. Space Force\nUSSPACECOM — U.S. Space Command",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#v",
+    "href": "name-index.html#v",
+    "title": "Name and acronym index",
+    "section": "V",
+    "text": "V\n\nViasat — ViaSat-3 F2 entered service in 2026.\nViaSat-3 — High-capacity fleet supporting aviation, maritime and broadband users.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "name-index.html#w",
+    "href": "name-index.html#w",
+    "title": "Name and acronym index",
+    "section": "W",
+    "text": "W\n\nWGS — Wideband Global SATCOM\nWideband Global SATCOM (WGS) — Wideband capacity for U.S. and partner users.",
+    "crumbs": [
+      "Appendices",
+      "Name and acronym index"
+    ]
+  },
+  {
+    "objectID": "sources.html",
+    "href": "sources.html",
+    "title": "Sources",
+    "section": "",
+    "text": "NASA · Artemis II crew returns from lunar flyby, April 2026\nESA · European Service Module for Artemis II\nCanadian Space Agency · Canadarm2 and MDA Space\nNOAA · GOES-19 assumes GOES East operations, April 2025\nU.S. Space Command · Command responsibilities and FAQs\nSTARCOM · Service field commands and training responsibilities\nUSSF Combat Forces Command · Command history and SpOC redesignation\nU.S. Space Force · NSSL Phase 3 Lane 2 contracts, April 2025\nSSC · MUOS service-life extension procurement, June 24, 2026\nSpace Development Agency · Frequently asked questions\nSpace Development Agency · Fourth Tranche 1 orbital plane, October 2026\nNational Reconnaissance Office · Mission partners and customers\nNational Geospatial-Intelligence Agency · Products and services\nU.S. Geological Survey · Landsat 9 mission and agency responsibilities\nNASA / JPL-Caltech · JPL prime contract update\nNASA / JPL · Deep Space Network and its ground complexes\nOffice of Space Commerce · Guide to U.S. commercial space regulation\nU.S. Government Accountability Office · Spectrum management, GAO-26-107873\nInternational Telecommunication Union · Satellite filing FAQs, March 2025\nSpace Systems Command · FY2026 NSSL Phase 3 Lane 2 mission assignments\nUnited Launch Alliance · Vulcan\nBlue Origin · New Glenn\nSpaceX · Starshield\nSpaceX · Third-quarter 2026 earnings materials filed with the SEC\nSpace Development Agency · Tracking Layer Tranche 3 awards\nRocket Lab · Tracking Layer Tranche 3 mission\nU.S. Space Force · Commercial Space Strategy\nSpace Systems Command · Commercial integration and the Commercial Space Office\nDefense Intelligence Agency · Challenges to Security in Space, 2022\nChina National Space Administration · Organization and responsibilities\nChinese Academy of Sciences and Xinhua · Chang’e-6 returns lunar far-side samples\nState Council of China and Xinhua · International Lunar Research Station cooperation\nChina Manned Space Agency · Agency responsibilities\nChina Academy of Space Technology · Institute and spacecraft programs\nChinese Ministry of National Defense · PLA service and force structure, April 2024\nChina Aerospace Science and Technology Corporation · Corporate space programs and products\nCNSA · Low-orbit satellite-internet group 29, November 2026 (Chinese)\nCNSA · Kuaizhou, Expace and industrial production\nMIIT · Spectrum coordination for group 29, November 2026 (Chinese)\nU.S.–China Economic and Security Review Commission · 2025 annual report, ch. 5\nMIIT · Qianfan constellation reaches 256 satellites, September 2026 (Chinese)\nState Council Information Office / Xinhua · Zhuque-2E Y6 mission, June 2026\nState Council of China / Xinhua · Chang’e-6 mission timeline, June 2024\nEuropean Commission · Galileo\nESA · Meteosat Third Generation and MTG-I2 industrial partners\nJAXA · Staged H3 launch responsibility transition, November 2026 (Japanese)\nISRO · Indian space sector reforms and institutional responsibilities\nNASA Science · NISAR mission overview and quick facts\nISRO · GSAT-N2 mission and NSIL’s demand-driven procurement\nNASA · International Space Station partners and responsibilities\nRussian Satellite Communications Company · Operator and fleet profile\nTelesat · 2025 year in review and Lightspeed manufacturing partners\nAfrican Union Commission · African Space Agency inauguration, April 2025\nNATO Communications and Information Agency · NSS6G partners\nUK Ministry of Defence · Skynet 6 program and service contracts\nBoeing · Final O3b mPOWER spacecraft delivery, September 2, 2026\nSES · Final three mPOWER satellites launched, September 13, 2026\nSES · Nine-month and third-quarter 2026 results and service forecast\nEutelsat · 2025–26 universal registration document\nViasat · ViaSat-3 fleet and service milestones\nViasat / Inmarsat · NexusWave maritime connectivity service\nUSSF Combat Forces Command · Wideband Global SATCOM fact sheet\nU.S. Space Force · Advanced Extremely High Frequency system fact sheet\nNASA · Tracking and Data Relay Satellites\nSSC · Initial PTS-G awards to Viasat and Intelsat General, June 9, 2026\nU.S. Space Force · Updated multinational WGS agreement, 2026\nLockheed Martin · First AEHF satellite integration and industrial roles\nSSC · Initial Evolved Strategic SATCOM satellite award, 2025\nU.S. Space Force · EPS-R operational acceptance, 2026\nFrench Ministry of the Armed Forces · Syracuse IV ground station order (French)\nHisdesat · SpainSat NG III construction contract, July 31, 2026 (Spanish)\nEuropean Commission · EU GOVSATCOM capacity and hub, June 2026\nEuropean Commission · IRIS² concession agreement, December 2024\nEuropean Commission · Revised IRIS² implementation agreement, August 2026\nSpaceX · Form 10-Q, September 30, 2026 (subscriber definition)\nAmazon · November 24, 2026 Ariane 6 mission and Amazon Leo fleet milestone\nAmazon · Project Kuiper becomes Amazon Leo\nAmazon · Enterprise preview and customer terminals, November 2025\nSES · Completion of Intelsat acquisition\nTelesat · Lightspeed landing station sites in Quebec and Saskatchewan\nState Council Information Office · China’s Space Program, published 2022\nCNSA · Tiantong mobile satellite, manufacturer and service organization\nShanghai government · SpaceSail application test, January 2025\nChina Satcom · 2024 corporate responsibility report (Chinese)\nU.S.–China Economic and Security Review Commission · Testimony of Michael Dahm, March 2024\nSpace42 · Nine-month 2026 results and satellite communications portfolio\nFederal Communications Commission · Supplemental coverage from space, 2024\nAST SpaceMobile · BlueBird and Vodafone Ireland demonstration, March 2026\nT-Mobile · T-Satellite, messaging and selected applications\nIridium · Certus Global Maritime Distress and Safety System service, 2024\nApple · Emergency SOS ground infrastructure and Globalstar partnership\nGlobalstar · Q3 2026 results and pending Amazon transaction, November 5, 2026\nORBCOMM · SKYWAVE ST 4000 satellite-cellular module, January 2026\nHughes · JUPITER satellite ground platform\nESA · Europe’s SpaceDataHighway enters service\nNASA · Lunar Communications Relay and Navigation Systems",
+    "crumbs": [
+      "Appendices",
+      "Sources"
+    ]
+  }
+]
