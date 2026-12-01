@@ -1,10 +1,46 @@
-name: Check manuscript
-on: [push, pull_request]
+name: Build Space Primer
+on: [push, pull_request, workflow_dispatch]
+
 permissions:
   contents: read
+
 jobs:
-  validate:
-    runs-on: ubuntu-latest
+  build:
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/primer.py check
+      - name: Check manuscript
+        run: python3 tools/primer.py check
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.8.27
+      - name: Install print tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y pandoc libreoffice-writer fonts-liberation poppler-utils
+      - name: Build and check both editions
+        run: |
+          python3 tools/primer.py publish
+          python3 tools/check_site.py
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+        with:
+          path: build/web
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

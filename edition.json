@@ -1,5 +1,8 @@
 {
   "title": "Space Primer",
   "subtitle": "Faculty review draft",
-  "evidence_cutoff": "2026-12-01"
+  "evidence_cutoff": "2026-12-01",
+  "publication_omit_sections": {
+    "faculty-discussion.md": ["Feedback on this draft"]
+  }
 }
