@@ -1,18 +1,18 @@
 # Chapter 2. The organizations behind the names
 
-Four organizations can describe the same mission and each tell a different, accurate story. NASA can celebrate a crew’s return, ESA can report on the vehicle it supplied, a contractor can point to hardware that flew, and a national agency can describe its astronaut’s participation. A faculty member who can identify those relationships can say something more precise than “they worked on Artemis.”
+Four organizations can describe the same mission and each tell a different, accurate story. The U.S. National Aeronautics and Space Administration (NASA) can celebrate a crew’s return, the European Space Agency (ESA) can report on the vehicle it supplied, a contractor can point to hardware that flew, and a national agency can describe its astronaut’s participation. A faculty member who can identify those relationships can say something more precise than “they worked on Artemis.”
 
 ## One mission, several claims on its success
 
-In April 2026 Artemis II took three NASA astronauts and Canadian Space Agency astronaut Jeremy Hansen around the Moon and returned them to Earth. NASA led the mission. The European Space Agency supplied Orion’s European Service Module, with Airbus as industrial prime. Canada’s contribution to the crew and Europe’s contribution to the spacecraft are different kinds of participation. A list of countries at the launch would obscure both. [@NASAII; @ESM]
+In April 2026 Artemis II took three NASA astronauts and Canadian Space Agency (CSA) astronaut Jeremy Hansen around the Moon and returned them to Earth. NASA led the mission. The European Space Agency supplied Orion’s European Service Module, with Airbus as industrial prime. Canada’s contribution to the crew and Europe’s contribution to the spacecraft are different kinds of participation. A list of countries at the launch would obscure both. [@NASAII; @ESM]
 
 | Name in the announcement | What the name tells you in this case |
 | -------------------- | ----------------------------------------------------------- |
 | NASA / Artemis II | A civil agency and a particular crewed flight. Artemis is the wider campaign. The flight demonstrated a crewed lunar flyby. [@NASAII] |
 | ESA / Airbus | A public institution committed European hardware. Its industrial prime was responsible for building the service module with a supplier team. [@ESM] |
-| CSA / Jeremy Hansen | An agency and one of its astronauts. Canada also has a separate industrial and operational history in ISS robotics through Canadarm2. [@NASAII; @CAN] |
+| CSA / Jeremy Hansen | An agency and one of its astronauts. Canada also has a separate industrial and operational history in International Space Station (ISS) robotics through Canadarm2. [@NASAII; @CAN] |
 
-The same reading works for defense and commercial programs. Ask who defined the need, who paid, who built the hardware, who runs it and who receives the service. One organization may occupy several of those roles. The answer may also change between mission phases. GOES-U was the name used at launch. As GOES-19 it subsequently entered service as GOES East. Neither change involved building another satellite. [@GOES]
+The same reading works for defense and commercial programs. Ask who defined the need, who paid, who built the hardware, who runs it and who receives the service. One organization may occupy several of those roles. The answer may also change between mission phases. The Geostationary Operational Environmental Satellite (GOES) launched under the designation GOES-U. As GOES-19 it subsequently entered service as GOES East. Neither change involved building another satellite. [@GOES]
 
 ## 2.1 U.S. military space and intelligence
 
@@ -29,9 +29,9 @@ A second distinction concerns intelligence. The National Reconnaissance Office (
 
 ## 2.2 Civil agencies, regulators and customers
 
-Weather and land imaging offer two enduring models of U.S. civil space. For the GOES-R series, NOAA and NASA partnered on acquisition and launch. NOAA declared GOES-19 operational as GOES East on April 7, 2025. For Landsat 9, NASA was responsible for the space segment and launch, while the U.S. Geological Survey operates the mission and manages data acquisition, archiving and distribution. A forecaster seeking GOES service news and a scientist seeking Landsat data therefore start at different agencies. [@GOES; @LAND]
+Weather and land imaging offer two enduring models of U.S. civil space. For the GOES-R series, the National Oceanic and Atmospheric Administration (NOAA) and NASA partnered on acquisition and launch. NOAA declared GOES-19 operational as GOES East on April 7, 2025. For Landsat 9, NASA was responsible for the space segment and launch, while the U.S. Geological Survey operates the mission and manages data acquisition, archiving and distribution. A forecaster seeking GOES service news and a scientist seeking Landsat data therefore start at different agencies. [@GOES; @LAND]
 
-NASA’s Jet Propulsion Laboratory (JPL) illustrates another institutional form. Caltech manages JPL for NASA. When a mission names NASA/JPL-Caltech, the credit ties a federal sponsor to a university-managed laboratory. JPL also manages NASA’s Deep Space Network. The team that provides mission communications can thus be central to the flight without owning the scientific mission it supports. [@JPL; @DSN]
+NASA’s Jet Propulsion Laboratory (JPL) illustrates another institutional form. The California Institute of Technology (Caltech) manages JPL for NASA. When a mission names NASA/JPL-Caltech, the credit ties a federal sponsor to a university-managed laboratory. JPL also manages NASA’s Deep Space Network. The team that provides mission communications can thus be central to the flight without owning the scientific mission it supports. [@JPL; @DSN]
 
 | Public authority | Decision or evidence associated with it |
 | -------------------- | ----------------------------------------------------------- |
@@ -63,7 +63,7 @@ Several Chinese institutions routinely appear in English as “the Chinese space
 | Name to recognize | Portfolio and associated names |
 | -------------------- | ----------------------------------------------------------- |
 | China National Space Administration (CNSA) | Civil space administration and international cooperation. Its announcements are a starting point for the lunar exploration program and for identifying parties to international agreements. [@CNSA; @S31; @S32] |
-| China Manned Space Agency (CMSA) | Manages the crewed space program. Associate Tiangong with the station and Shenzhou with the crew spacecraft. CAST also uses Shenzhou when describing its own industrial work. [@CMSA; @CAST] |
+| China Manned Space Agency (CMSA) | Manages the crewed space program. Associate Tiangong with the station and Shenzhou with the crew spacecraft. The China Academy of Space Technology (CAST) also uses Shenzhou when describing its own industrial work. [@CMSA; @CAST] |
 | People’s Liberation Army (PLA) Aerospace Force | Part of the structure publicly announced in April 2024 alongside the Cyberspace Force, Information Support Force and Joint Logistic Support Force. The former Strategic Support Force (SSF) designation belongs to the earlier structure. [@PLA] |
 | China Aerospace Science and Technology Corporation (CASC) | Large state-owned industrial group associated with Long March launch vehicles and spacecraft institutes. The China Academy of Space Technology (CAST), also called the Fifth Academy, appears as a spacecraft developer. [@S28; @CAST; @CN29] |
 | China Aerospace Science and Industry Corporation (CASIC) | A separate state-owned industrial group. Expace and the Kuaizhou launch family are names associated with CASIC. The extra “I” changes which group a reader is discussing. [@KZ] |
@@ -86,14 +86,14 @@ Chang’e-6 names the lunar far-side sample-return mission. Queqiao-2 names the 
 
 ## 2.6 Europe and other major space institutions
 
-Europe can speak through an EU institution, an intergovernmental agency, a national government or a company. Galileo is an EU program. The European Commission has overall responsibility, ESA has a technical development role, and the EU Agency for the Space Programme (EUSPA) manages service provision. Meteosat Third Generation gives a different division of labor. ESA develops the satellites with industry, EUMETSAT operates them for weather services, and Thales Alenia Space and OHB appear on the industrial team. [@S47; @MTG]
+Europe can speak through a European Union (EU) institution, an intergovernmental agency, a national government or a company. Galileo is an EU program. The European Commission has overall responsibility, ESA has a technical development role, and the EU Agency for the Space Programme (EUSPA) manages service provision. Meteosat Third Generation gives a different division of labor. ESA develops the satellites with industry, the European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT) operates them for weather services, and Thales Alenia Space and OHB appear on the industrial team. [@S47; @MTG]
 
 | Institutional setting | Anchor for a professional conversation |
 | -------------------- | ----------------------------------------------------------- |
 | Japan | Japan Aerospace Exploration Agency (JAXA) and Mitsubishi Heavy Industries (MHI) appear together on H3. JAXA’s November 2026 announcement describes a staged transition to private-sector launch execution for a specified H3 configuration. The configuration matters when attributing responsibility. [@H3] |
-| India | The Department of Space oversees a system that includes ISRO for research and development, IN-SPACe for authorization and promotion of non-government activity, and NewSpace India Limited (NSIL) for commercial work. NISAR pairs NASA and ISRO. NSIL’s GSAT-N2 is a communications business case. [@IND; @S46; @GSAT] |
+| India | The Department of Space oversees a system that includes the Indian Space Research Organisation (ISRO) for research and development, the Indian National Space Promotion and Authorization Centre (IN-SPACe) for nongovernment activity, and NewSpace India Limited (NSIL) for commercial work. The NASA–ISRO Synthetic Aperture Radar (NISAR) mission pairs the two agencies to observe Earth. NSIL’s GSAT-N2 is a communications business case. [@IND; @S46; @GSAT] |
 | Russia | Roscosmos is Russia’s ISS partner, associated with Soyuz crew transport and Progress cargo service. Russian Satellite Communications Company (RSCC) markets capacity on the Express fleet. The agency and the communications operator answer different questions about Russian space. [@ISS; @RSS] |
 | Canada | The Canadian Space Agency is a government partner on the ISS. MDA Space is associated with Canadarm2 and serves as spacecraft prime for commercial operator Telesat’s Lightspeed program. [@CAN; @MDA; @ISS] |
 | African Union | The African Space Agency, inaugurated in Cairo in April 2025, coordinates continental space efforts. Country-level agencies and operators retain their own identities. Its inauguration is an institutional milestone. [@AF] |
 
-In a coalition briefing, start with the deliverable each party supplied. The same government might fund an EU program, contribute capacity to NATO and procure a national military satellite. Each arrangement assigns a different party responsibility for service. Chapter 5 follows those distinctions into communications. [@S47; @NATO; @UK]
+In a coalition briefing, start with the deliverable each party supplied. The same government might fund an EU program, contribute capacity to the North Atlantic Treaty Organization (NATO) and procure a national military satellite. Each arrangement assigns a different party responsibility for service. Chapter 5 follows those distinctions into communications. [@S47; @NATO; @UK]
