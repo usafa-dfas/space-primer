@@ -1,0 +1,656 @@
+{
+  "AEHF": {
+    "title": "U.S. Space Force · Advanced Extremely High Frequency system fact sheet",
+    "url": "https://www.spaceforce.mil/about-us/fact-sheets/fact-sheet-display/article/2197713/advanced-extremely-high-frequency-system/"
+  },
+  "AF": {
+    "title": "African Union Commission · African Space Agency inauguration, April 2025",
+    "url": "https://au.int/sites/default/files/speeches/44665-sp-Speech_of_the_Chairperson_of_the_AU_Commission_-_Cairo_20.04.2025.pdf#page=1"
+  },
+  "AMZ": {
+    "title": "Amazon · November 24, 2026 Ariane 6 mission and Amazon Leo fleet milestone",
+    "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-ariane-space"
+  },
+  "AMZPRE": {
+    "title": "Amazon · Enterprise preview and customer terminals, November 2025",
+    "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-internet-ultra-pro"
+  },
+  "APL": {
+    "title": "Apple · Emergency SOS ground infrastructure and Globalstar partnership",
+    "url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-made-possible-by-450m-apple-investment/"
+  },
+  "AST": {
+    "title": "AST SpaceMobile · BlueBird and Vodafone Ireland demonstration, March 2026",
+    "url": "https://ast-science.com/faqs/"
+  },
+  "BOE": {
+    "title": "Boeing · Final O3b mPOWER spacecraft delivery, September 2, 2026",
+    "url": "https://www.boeing.com/features/2026/09/delivery-of-o3b-mpower-satellites-set-to-complete-constellation-for-high-speed-service",
+    "sample_source_number": 9,
+    "sample_date_label": "September 2, 2026",
+    "sample_evidence_note": "Boeing/SES relationship and technology connections to WGS and ESS; factory delivery distinguished from service entry."
+  },
+  "CAN": {
+    "title": "Canadian Space Agency · Canadarm2 and MDA Space",
+    "url": "https://www.asc-csa.gc.ca/eng/news/articles/2026/2026-06-10-joint-issue-on-canadarm2.asp"
+  },
+  "CAST": {
+    "title": "China Academy of Space Technology · Institute and spacecraft programs",
+    "url": "https://www.cast.cn/english/channel/1803"
+  },
+  "CELL": {
+    "title": "T-Mobile · T-Satellite, messaging and selected applications",
+    "url": "https://www.t-mobile.com/news/un-carrier/reaching-for-the-stars-with-t-satellite"
+  },
+  "CFC": {
+    "title": "USSF Combat Forces Command · Command history and SpOC redesignation",
+    "url": "https://www.ussf-cfc.spaceforce.mil/About-Us/About-Combat-Forces-Command"
+  },
+  "CMSA": {
+    "title": "China Manned Space Agency · Agency responsibilities",
+    "url": "https://en.cmse.gov.cn/management/cmsa/"
+  },
+  "CN29": {
+    "title": "CNSA · Low-orbit satellite-internet group 29, November 2026 (Chinese)",
+    "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10806800/content.html"
+  },
+  "CNH": {
+    "title": "State Council Information Office · China’s Space Program, published 2022",
+    "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c6813088/content.html"
+  },
+  "CNSA": {
+    "title": "China National Space Administration · Organization and responsibilities",
+    "url": "https://www.cnsa.gov.cn/english/n6465645/n6465650/c10003676/content.html"
+  },
+  "CSAT": {
+    "title": "China Satcom · 2024 corporate responsibility report (Chinese)",
+    "url": "https://www.chinasatcom.com/n3338860/n3338897/c4351844/part/4351853.pdf#page=12"
+  },
+  "CT": {
+    "title": "CNSA · Tiantong mobile satellite, manufacturer and service organization",
+    "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c6642675/content.html"
+  },
+  "DIA": {
+    "title": "Defense Intelligence Agency · Challenges to Security in Space, 2022",
+    "url": "https://www.dia.mil/Portals/110/Documents/News/Military_Power_Publications/Challenges_Security_Space_2022.pdf#page=17"
+  },
+  "DSN": {
+    "title": "NASA / JPL · Deep Space Network and its ground complexes",
+    "url": "https://www.jpl.nasa.gov/missions/dsn/"
+  },
+  "EDRS": {
+    "title": "ESA · Europe’s SpaceDataHighway enters service",
+    "url": "https://www.esa.int/Newsroom/Press_Releases/Start_of_service_for_Europe_s_SpaceDataHighway"
+  },
+  "EPS": {
+    "title": "U.S. Space Force · EPS-R operational acceptance, 2026",
+    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4439987/us-space-forces-eps-r-achieves-operational-acceptance-extending-secure-arctic-s/"
+  },
+  "ESM": {
+    "title": "ESA · European Service Module for Artemis II",
+    "url": "https://www.esa.int/media-collection-pro/european-service-module-artemis-ii"
+  },
+  "ESS": {
+    "title": "SSC · Initial Evolved Strategic SATCOM satellite award, 2025",
+    "url": "https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4235257&ModuleId=560&PortalId=3"
+  },
+  "EU24": {
+    "title": "European Commission · IRIS² concession agreement, December 2024",
+    "url": "https://defence-industry-space.ec.europa.eu/commission-takes-next-step-deploy-iris2-secure-satellite-system-2024-12-16_en"
+  },
+  "EU26": {
+    "title": "European Commission · Revised IRIS² implementation agreement, August 2026",
+    "url": "https://defence-industry-space.ec.europa.eu/european-union-accelerating-and-reinforcing-iris2-2026-08-07_en"
+  },
+  "EUT": {
+    "title": "Eutelsat · 2025–26 universal registration document",
+    "url": "https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf#page=23"
+  },
+  "FCC": {
+    "title": "Federal Communications Commission · Supplemental coverage from space, 2024",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-401208A1.pdf#page=1"
+  },
+  "GLOB": {
+    "title": "Globalstar · Q3 2026 results and pending Amazon transaction, November 5, 2026",
+    "url": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results"
+  },
+  "GOES": {
+    "title": "NOAA · GOES-19 assumes GOES East operations, April 2025",
+    "url": "https://www.noaa.gov/news-release/noaas-goes-19-satellite-now-operational-providing-critical-new-data-to-forecasters"
+  },
+  "GSAT": {
+    "title": "ISRO · GSAT-N2 mission and NSIL’s demand-driven procurement",
+    "url": "https://www.isro.gov.in/GSAT-N2_mission.html"
+  },
+  "H3": {
+    "title": "JAXA · Staged H3 launch responsibility transition, November 2026 (Japanese)",
+    "url": "https://www.jaxa.jp/press/2026/11/20261120-1_j.html"
+  },
+  "HUG": {
+    "title": "Hughes · JUPITER satellite ground platform",
+    "url": "https://www.hughes.com/what-we-offer/satellite-ground-systems/jupiter-system"
+  },
+  "IND": {
+    "title": "ISRO · Indian space sector reforms and institutional responsibilities",
+    "url": "https://www.isro.gov.in/Reforms.html"
+  },
+  "IOT": {
+    "title": "ORBCOMM · SKYWAVE ST 4000 satellite-cellular module, January 2026",
+    "url": "https://www.orbcomm.com/newsroom/skywave-an-orbcomm-company-launches-new-hybrid-satellite-cellular-module-to-enable-remote-mission-critical-iot-applications"
+  },
+  "IR": {
+    "title": "Iridium · Certus Global Maritime Distress and Safety System service, 2024",
+    "url": "https://investor.iridium.com/2024-12-11-Global-Maritime-Safety-Enters-New-Era-with-the-Launch-of-Iridium-Certus-GMDSS"
+  },
+  "ISS": {
+    "title": "NASA · International Space Station partners and responsibilities",
+    "url": "https://www.nasa.gov/reference/international-space-station/"
+  },
+  "ITU": {
+    "title": "International Telecommunication Union · Satellite filing FAQs, March 2025",
+    "url": "https://www.itu.int/en/ITU-R/Documents/FAQs%20on%20ITU%20satellite%20Fillings-March%202025.pdf#page=1"
+  },
+  "JPL": {
+    "title": "NASA / JPL-Caltech · JPL prime contract update",
+    "url": "https://www.jpl.nasa.gov/news/jpl-prime-contract-update/"
+  },
+  "KZ": {
+    "title": "CNSA · Kuaizhou, Expace and industrial production",
+    "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10517149/content.html"
+  },
+  "LAND": {
+    "title": "U.S. Geological Survey · Landsat 9 mission and agency responsibilities",
+    "url": "https://pubs.usgs.gov/fs/2019/3008/fs20193008.pdf#page=1"
+  },
+  "LM": {
+    "title": "Lockheed Martin · First AEHF satellite integration and industrial roles",
+    "url": "https://news.lockheedmartin.com/2007-06-18-Major-Integration-Milestone-Achieved-on-Lockheed-Martin-Built-Advanced-Military-Communications-Satellite"
+  },
+  "LUNAR": {
+    "title": "State Council of China / Xinhua · Chang’e-6 mission timeline, June 2024",
+    "url": "https://english.www.gov.cn/news/202406/25/content_WS667abca9c6d0868f4e8e88ba.html"
+  },
+  "MDA": {
+    "title": "Telesat · 2025 year in review and Lightspeed manufacturing partners",
+    "url": "https://www.telesat.com/blog/2025-a-year-of-strong-execution/"
+  },
+  "MIIT": {
+    "title": "MIIT · Spectrum coordination for group 29, November 2026 (Chinese)",
+    "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_1f66f736c54b4b8cb31c123429f7ffb9.html"
+  },
+  "MTG": {
+    "title": "ESA · Meteosat Third Generation and MTG-I2 industrial partners",
+    "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/meteosat_third_generation/MTG-I2_completes_Europe_s_latest_weather_trio"
+  },
+  "MUOS": {
+    "title": "SSC · MUOS service-life extension procurement, June 24, 2026",
+    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4525473/space-force-extends-muos-constellation-to-support-worldwide-tactical-communicat"
+  },
+  "NASAII": {
+    "title": "NASA · Artemis II crew returns from lunar flyby, April 2026",
+    "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+  },
+  "NATO": {
+    "title": "NATO Communications and Information Agency · NSS6G partners",
+    "url": "https://www.ncia.nato.int/newsroom/news/luxembourg-and-spain-join-nato-satcom-consortium"
+  },
+  "NEX": {
+    "title": "Viasat / Inmarsat · NexusWave maritime connectivity service",
+    "url": "https://www.viasat.com/news/latest-news/maritime/2024/inmarsat-launches-nexuswave-a-game-changing-bonded-network-service-for-maritime-communications/"
+  },
+  "NGA": {
+    "title": "National Geospatial-Intelligence Agency · Products and services",
+    "url": "https://www.nga.mil/resources/Products_%26_Services.html"
+  },
+  "NRO": {
+    "title": "National Reconnaissance Office · Mission partners and customers",
+    "url": "https://www.nro.gov/About-NRO/Mission-Partners-and-Customers/",
+    "sample_source_number": 7,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "NRO responsibility for developing, acquiring, launching, and operating reconnaissance systems."
+  },
+  "NSSL": {
+    "title": "U.S. Space Force · NSSL Phase 3 Lane 2 contracts, April 2025",
+    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/",
+    "sample_source_number": 4,
+    "sample_date_label": "April 4, 2025",
+    "sample_evidence_note": "Three providers and the distinction between Lane 1 and Lane 2; award-year plans are not launch records."
+  },
+  "NTIA": {
+    "title": "U.S. Government Accountability Office · Spectrum management, GAO-26-107873",
+    "url": "https://files.gao.gov/reports/GAO-26-107873/index.html"
+  },
+  "ORDER": {
+    "title": "Space Systems Command · FY2026 NSSL Phase 3 Lane 2 mission assignments",
+    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4348694/space-systems-command-releases-national-security-space-launch-phase-3-lane-2-fy"
+  },
+  "PLA": {
+    "title": "Chinese Ministry of National Defense · PLA service and force structure, April 2024",
+    "url": "https://eng.mod.gov.cn/xb/News_213114/NewsRelease/16302071.html"
+  },
+  "PLACom": {
+    "title": "U.S.–China Economic and Security Review Commission · Testimony of Michael Dahm, March 2024",
+    "url": "https://www.uscc.gov/sites/default/files/2024-03/March_21_2024_Hearing_Transcript.pdf#page=85"
+  },
+  "POOL": {
+    "title": "European Commission · EU GOVSATCOM capacity and hub, June 2026",
+    "url": "https://defence-industry-space.ec.europa.eu/eu-govsatcom-hub-site-cologne-further-strengthen-europes-secure-satellite-communications-2026-06-25_en"
+  },
+  "PTSG": {
+    "title": "SSC · Initial PTS-G awards to Viasat and Intelsat General, June 9, 2026",
+    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4512873/us-space-force-advances-satellite-communications-modernization-awards-contracts"
+  },
+  "QF": {
+    "title": "MIIT · Qianfan constellation reaches 256 satellites, September 2026 (Chinese)",
+    "url": "https://wap.miit.gov.cn/jgsj/wgj/gzdt/art/2026/art_a4aec69757804c2eaae54fac94337f41.html"
+  },
+  "REG": {
+    "title": "Office of Space Commerce · Guide to U.S. commercial space regulation",
+    "url": "https://space.commerce.gov/links/resources-for-space-entrepreneurs/navigating-u-s-commercial-space-regulations/"
+  },
+  "RSS": {
+    "title": "Russian Satellite Communications Company · Operator and fleet profile",
+    "url": "https://eng.rscc.ru/about/"
+  },
+  "S1": {
+    "title": "Satellite Industry Association · 2026 State of the Satellite Industry Report release",
+    "url": "https://sia.org/affordability-productivity-drive-historic-satellite-industry-growth-satellite-industry-association-releases-29th-annual-state-of-the-satellite-industry-report/",
+    "sample_source_number": 1,
+    "sample_date_label": "May 13, 2026",
+    "sample_evidence_note": "2025 industry metrics; industry association estimates, not a census of every space-related activity."
+  },
+  "S10": {
+    "title": "Lockheed Martin · Space based missile warning tracking and defense",
+    "url": "https://www.lockheedmartin.com/en-us/capabilities/space/national-security-space/space-based-missile-warning-tracking-and-defense.html",
+    "sample_source_number": 10,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "SBIRS, Next Gen OPIR GEO, and LM 2100 Combat relationships; no unverified acceptance date adopted."
+  },
+  "S12": {
+    "title": "Space Development Agency · Tracking Layer Tranche 3 awards",
+    "url": "https://www.sda.mil/space-development-agency-makes-awards-to-build-72-tracking-layer-satellites-for-tranche-3/",
+    "sample_source_number": 12,
+    "sample_date_label": "December 19, 2025",
+    "sample_evidence_note": "Four teams, 72 contracted spacecraft, mission variants, and a stated FY2029 launch target."
+  },
+  "S13": {
+    "title": "Space Development Agency · Accelerated Missile Defense Tranche 3 awards",
+    "url": "https://www.sda.mil/space-development-agency-issues-awards-to-build-36-accelerated-missile-defense-tracking-layer-satellites-for-tranche-3-in-support-of-golden-dome-for-america/",
+    "sample_source_number": 13,
+    "sample_date_label": "July 13, 2026",
+    "sample_evidence_note": "L3Harris and Sierra Space awards; a separately dated addition to the Tracking Layer."
+  },
+  "S14": {
+    "title": "Rocket Lab · Tracking Layer Tranche 3 mission",
+    "url": "https://rocketlabcorp.com/missions/launches/sda-tracking-layer-tranche-3/",
+    "sample_source_number": 14,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Rocket Lab spacecraft and payload role in the program; supplier perspective."
+  },
+  "S15": {
+    "title": "SpaceX · Falcon 9",
+    "url": "https://www.spacex.com/vehicles/falcon-9/",
+    "sample_source_number": 15,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Reusable launch vehicle description; dynamically rendered counters are not used."
+  },
+  "S16": {
+    "title": "SpaceX · Launch records and vehicle families",
+    "url": "https://www.spacex.com/launches/",
+    "sample_source_number": 16,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Falcon 9, Falcon Heavy, and Starship flight-test categories; no comparison of maximum payload claims."
+  },
+  "S17": {
+    "title": "United Launch Alliance · Vulcan",
+    "url": "https://www.ulalaunch.com/rockets/vulcan-centaur",
+    "sample_source_number": 17,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Vulcan, Centaur V, and named engine/booster suppliers; no performance calculation used."
+  },
+  "S18": {
+    "title": "Blue Origin · New Glenn",
+    "url": "https://www.blueorigin.com/new-glenn",
+    "sample_source_number": 18,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Orbital launch vehicle and product family; company claims are distinguished from mission evidence."
+  },
+  "S19": {
+    "title": "Blue Origin · New Shepard flight pause",
+    "url": "https://www.blueorigin.com/news/new-shepard-to-pause-flights",
+    "sample_source_number": 19,
+    "sample_date_label": "January 30, 2026",
+    "sample_evidence_note": "Announced pause of at least two years and redirection toward lunar capabilities."
+  },
+  "S2": {
+    "title": "European Space Agency · ESA Space Environment Report 2026 overview",
+    "url": "https://www.esa.int/articles/esa-space-environment-report-2026",
+    "sample_source_number": 2,
+    "sample_date_label": "September 14, 2026",
+    "sample_evidence_note": "Report overview based on data through the end of 2025; congestion and debris context."
+  },
+  "S20": {
+    "title": "Rocket Lab · Neutron development and revised inaugural launch target",
+    "url": "https://rocketlabcorp.gcs-web.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts",
+    "sample_source_number": 20,
+    "sample_date_label": "October 14, 2026",
+    "sample_evidence_note": "The company revised its first-launch target to 2027; also describes its launch and spacecraft businesses."
+  },
+  "S21": {
+    "title": "SpaceX · Starshield",
+    "url": "https://new.spacex.com/starshield",
+    "sample_source_number": 21,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Company description of the government offering and its relationship to Starlink; no nonpublic mission attribution."
+  },
+  "S22": {
+    "title": "Northrop Grumman · ESPAStar",
+    "url": "https://www.northropgrumman.com/what-we-do/space/spacecraft/espastar",
+    "sample_source_number": 22,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Hosted and separable payload platform; supplier product description."
+  },
+  "S23": {
+    "title": "European Space Agency · Eurostar Neo and Neosat overview",
+    "url": "https://www.esa.int/articles/about-us/directorates/commercialisation-and-industry-partnership/eurostar-neo/overview",
+    "sample_source_number": 23,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Airbus Eurostar Neo and Thales Alenia Space Spacebus Neo product families."
+  },
+  "S24": {
+    "title": "Amazon · Project Kuiper becomes Amazon Leo",
+    "url": "https://www.aboutamazon.com/news/amazon-leo/project-kuiper-becomes-amazon-leo",
+    "sample_source_number": 24,
+    "sample_date_label": "November 13, 2025",
+    "sample_evidence_note": "Official program renaming; the historical satellite count is not used as a current count."
+  },
+  "S25": {
+    "title": "Eutelsat · About Eutelsat",
+    "url": "https://www.eutelsat.com/group/about-eutelsat",
+    "sample_source_number": 25,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "GEO fleet and OneWeb LEO constellation relationship; broad service identity."
+  },
+  "S26": {
+    "title": "SES · Completion of Intelsat acquisition",
+    "url": "https://www.ses.com/press-release/ses-completes-acquisition-intelsat-creating-global-multi-orbit-connectivity",
+    "sample_source_number": 26,
+    "sample_date_label": "July 17, 2025",
+    "sample_evidence_note": "Completed corporate transaction and GEO/MEO operator context."
+  },
+  "S27": {
+    "title": "Vantor · Rebranding from Maxar Intelligence",
+    "url": "https://vantor.com/blog/vantor-rebrands-from-maxar-intelligence-unveils-ai-powered-platform/",
+    "sample_source_number": 27,
+    "sample_date_label": "October 1, 2025",
+    "sample_evidence_note": "Current name, WorldView-related services, and spatial-intelligence offering; separate legal businesses must not be conflated."
+  },
+  "S28": {
+    "title": "China Aerospace Science and Technology Corporation · Corporate space programs and products",
+    "url": "https://english.spacechina.com/",
+    "sample_source_number": 28,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "CASC links to Long March and BeiDou; old cumulative launch counters are not used."
+  },
+  "S29": {
+    "title": "State Council of China and Xinhua · China to carry out intensive space missions in 2026 CNSA",
+    "url": "https://english.www.gov.cn/news/202604/18/content_WS69e2e00ec6d00ca5f9a0a807.html",
+    "sample_source_number": 29,
+    "sample_date_label": "April 18, 2026",
+    "sample_evidence_note": "Official account of CNSA statements; historical activity and announced priorities are distinguished."
+  },
+  "S3": {
+    "title": "Congressional Research Service · Defense Primer: U.S. Space Command",
+    "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF12840/IF12840.10.pdf",
+    "sample_source_number": 3,
+    "sample_date_label": "September 4, 2025",
+    "sample_evidence_note": "Institutional distinction between USSPACECOM and USSF; dated basing and leadership details are not reproduced."
+  },
+  "S30": {
+    "title": "State Council Information Office of China · China space program white paper",
+    "url": "https://english.www.gov.cn/archive/whitepaper/202201/28/content_WS61f35b3dc6d09c94e48a467a.html",
+    "sample_source_number": 30,
+    "sample_date_label": "January 28, 2022",
+    "sample_evidence_note": "Historical program-family reference; its five-year forecasts are not treated as current status."
+  },
+  "S31": {
+    "title": "Chinese Academy of Sciences and Xinhua · Chang’e-6 returns lunar far-side samples",
+    "url": "https://english.cas.cn/newsroom/news--archives/2024/cas-in-media/202406/t20240625_1129633.shtml",
+    "sample_source_number": 31,
+    "sample_date_label": "June 25, 2024",
+    "sample_evidence_note": "Completed sample return and Queqiao-2 relay support."
+  },
+  "S32": {
+    "title": "State Council of China and Xinhua · International Lunar Research Station cooperation",
+    "url": "https://english.www.gov.cn/news/202409/07/content_WS66dbeb9dc6d0868f4e8eab63.html",
+    "sample_source_number": 32,
+    "sample_date_label": "September 7, 2024",
+    "sample_evidence_note": "Dated official description of the planned facility and cooperation; future objectives are not operating infrastructure."
+  },
+  "S33": {
+    "title": "NASA · Moon Base transportation technology and science awards",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+    "sample_source_number": 33,
+    "sample_date_label": "November 7, 2026",
+    "sample_evidence_note": "CLPS 2 participants, contracting framework, and other infrastructure work."
+  },
+  "S34": {
+    "title": "NASA · Lunar Communications Relay and Navigation Systems",
+    "url": "https://www.nasa.gov/goddard/esc/lcrns/",
+    "sample_source_number": 34,
+    "sample_date_label": "Project page accessed November 25, 2026",
+    "sample_evidence_note": "Relay purpose, Intuitive Machines selection, LunaNet interoperability, and service validation."
+  },
+  "S35": {
+    "title": "State Council of China and Xinhua · Upcoming lunar mission to target the south pole",
+    "url": "https://english.www.gov.cn/news/202605/23/content_WS6a118ca1c6d00ca5f9a0b33c.html",
+    "sample_source_number": 35,
+    "sample_date_label": "May 23, 2026",
+    "sample_evidence_note": "Chang’e-7 mission description; its launch target is superseded by the later postponement statement."
+  },
+  "S36": {
+    "title": "China Manned Space Agency · Chang’e-7 cannot proceed in the planned window",
+    "url": "https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html",
+    "sample_source_number": 36,
+    "sample_date_label": "August 23, 2026",
+    "sample_evidence_note": "Chinese-language primary statement; English description is a paraphrase. No new date or technical cause is given."
+  },
+  "S37": {
+    "title": "European Space Agency · Lunar Pathfinder",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder",
+    "sample_source_number": 37,
+    "sample_date_label": "October 12, 2026",
+    "sample_evidence_note": "SSTL and Firefly roles; environmental testing and a 2027 launch target."
+  },
+  "S38": {
+    "title": "Thales Alenia Space · Moonlight navigation infrastructure development",
+    "url": "https://www.thalesaleniaspace.com/en/press-releases/moonlight-thales-alenia-space-develop-space-segment-navigation-system-orbiting",
+    "sample_source_number": 38,
+    "sample_date_label": "March 12, 2025",
+    "sample_evidence_note": "Industry announcement of Telespazio and Thales Alenia Space responsibilities."
+  },
+  "S39": {
+    "title": "National Science and Technology Council · National Cislunar Science and Technology Strategy",
+    "url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/11/11-2022-NSTC-National-Cislunar-ST-Strategy.pdf",
+    "sample_source_number": 39,
+    "sample_date_label": "November 2022",
+    "sample_evidence_note": "Historical U.S. policy framework; definition and stated objectives, not a claim of completed implementation."
+  },
+  "S40": {
+    "title": "Air Force Research Laboratory · Oracle family of systems and cislunar awareness",
+    "url": "https://www.afrl.af.mil/News/Article-Display/Article/3611977/afrls-oracle-family-of-systems-developing-nations-1st-cislunar-space-situationa/",
+    "sample_source_number": 40,
+    "sample_date_label": "December 2023",
+    "sample_evidence_note": "Public objectives of Oracle-M and Oracle-P; intended capabilities distinguished from operational service."
+  },
+  "S41": {
+    "title": "Space Systems Command and AFRL · Oracle-M hot fire test",
+    "url": "https://www.afrl.af.mil/News/Article-Display/Article/4176820/oracle-m-hot-fire-test-a-major-milestone-in-cislunar-space-situational-awarenes/",
+    "sample_source_number": 41,
+    "sample_date_label": "May 6, 2025",
+    "sample_evidence_note": "Reports a development test; does not establish current operational service."
+  },
+  "S42": {
+    "title": "DARPA · Ten Year Lunar Architecture capability study",
+    "url": "https://www.darpa.mil/research/programs/ten-year-lunar-architecture-luna-10-capability-study",
+    "sample_source_number": 42,
+    "sample_date_label": "Program page accessed November 25, 2026",
+    "sample_evidence_note": "Page marks the program complete and describes peaceful commercial-infrastructure research."
+  },
+  "S43": {
+    "title": "Outer Space Treaty · Treaty text reproduced by NASA",
+    "url": "https://www.nasa.gov/history/SP-4225/documentation/cooperation/treaty.htm",
+    "sample_source_number": 43,
+    "sample_date_label": "Opened for signature January 27, 1967",
+    "sample_evidence_note": "Primary treaty text; Articles I, II, IV, VI, and IX are especially relevant here."
+  },
+  "S44": {
+    "title": "NASA · Artemis Accords",
+    "url": "https://www.nasa.gov/artemis-accords/",
+    "sample_source_number": 44,
+    "sample_date_label": "Current page accessed November 25, 2026",
+    "sample_evidence_note": "Principles and the dated October 28, 2026 signatory milestone."
+  },
+  "S45": {
+    "title": "NASA · Artemis Accords signatories advancing exploration",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-supports-artemis-accords-signatories-advancing-exploration/",
+    "sample_source_number": 45,
+    "sample_date_label": "May 22, 2025",
+    "sample_evidence_note": "Explicit characterization as non-binding principles; historical participant count not used."
+  },
+  "S46": {
+    "title": "NASA Science · NISAR mission overview and quick facts",
+    "url": "https://science.nasa.gov/mission/nisar/mission-overview/",
+    "sample_source_number": 46,
+    "sample_date_label": "Updated November 23, 2026",
+    "sample_evidence_note": "NASA–ISRO radar mission, launch date, instrument roles, and science phase."
+  },
+  "S47": {
+    "title": "European Commission · Galileo",
+    "url": "https://eu-space.europa.eu/satellite-navigation/galileo",
+    "sample_source_number": 47,
+    "sample_date_label": "Web page accessed November 25, 2026",
+    "sample_evidence_note": "Ownership, service provision, and development responsibilities; no accuracy ranking adopted here."
+  },
+  "S48": {
+    "title": "NASA · NASA seeks US industry plans for commercial space stations",
+    "url": "https://www.nasa.gov/news-release/nasa-seeks-us-industry-plans-for-commercial-space-stations/",
+    "sample_source_number": 48,
+    "sample_date_label": "October 9, 2026",
+    "sample_evidence_note": "Solicitation and acquisition intent; does not establish that proposed stations are operational."
+  },
+  "S49": {
+    "title": "U.S. Space Force · Commercial Space Strategy",
+    "url": "https://www.spaceforce.mil/Portals/2/Documents/Space%20Policy/USSF_Commercial_Space_Strategy.pdf",
+    "sample_source_number": 49,
+    "sample_date_label": "April 2024",
+    "sample_evidence_note": "Dated policy framework for hybrid architectures and CASR; implementation status is a separate question."
+  },
+  "S5": {
+    "title": "Space Systems Command · GPS III mission preparation and field command roles",
+    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4385438/us-space-force-field-commands-prepare-gps-iii-launch-to-enhance-warfighter-capa",
+    "sample_source_number": 5,
+    "sample_date_label": "January 22, 2026",
+    "sample_evidence_note": "GPS III/PNT terminology and Combat Forces Command role; planned launch date is not used as an accomplished event."
+  },
+  "S50": {
+    "title": "Space Systems Command · Commercial integration and the Commercial Space Office",
+    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4524820/in-space-acquisition-commercial-integration-is-not-an-eitheror-decision",
+    "sample_source_number": 50,
+    "sample_date_label": "June 23, 2026",
+    "sample_evidence_note": "Current official discussion of COMSO and Space Force Front Door."
+  },
+  "S6": {
+    "title": "Space Development Agency · Frequently asked questions",
+    "url": "https://www.sda.mil/home/about-us/faq/",
+    "sample_source_number": 6,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Architecture, layers, and tranche terminology; superseded schedule forecasts on the page are not adopted."
+  },
+  "S8": {
+    "title": "U.S. Space Force · Space system fact sheets",
+    "url": "https://www.spaceforce.mil/About-Us/Fact-Sheets/Category/20262/Search/payload/",
+    "sample_source_number": 8,
+    "sample_date_label": "Accessed November 25, 2026",
+    "sample_evidence_note": "Public mission descriptions for AEHF, WGS, and SBIRS; historical population figures are not treated as current."
+  },
+  "SATNET": {
+    "title": "U.S.–China Economic and Security Review Commission · 2025 annual report, ch. 5",
+    "url": "https://www.uscc.gov/sites/default/files/2025-11/2025_Annual_Report_to_Congress.pdf#page=408"
+  },
+  "SDA": {
+    "title": "Space Development Agency · Fourth Tranche 1 orbital plane, October 2026",
+    "url": "https://www.sda.mil/pae-for-missile-warning-and-tracking-and-space-development-agency-successfully-deliver-fourth-orbital-plane-of-tranche-1-satellites-to-orbit/",
+    "sample_source_number": 11,
+    "sample_date_label": "October 10, 2026",
+    "sample_evidence_note": "84 T1 spacecraft on orbit at the stated milestone; initial warfighting capability described as beginning in 2027."
+  },
+  "SES": {
+    "title": "SES · Final three mPOWER satellites launched, September 13, 2026",
+    "url": "https://www.ses.com/news/press-release/sess-final-three-o3b-mpower-satellites-successfully-launched"
+  },
+  "SESQ": {
+    "title": "SES · Nine-month and third-quarter 2026 results and service forecast",
+    "url": "https://www.ses.com/news/press-release/ses-delivers-solid-9-months-q3-2026-results-and-reiterates-fullyear-outlook"
+  },
+  "SH": {
+    "title": "Shanghai government · SpaceSail application test, January 2025",
+    "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250106/f4afba36ecb44cca985213d119bff155.html"
+  },
+  "SPAIN": {
+    "title": "Hisdesat · SpainSat NG III construction contract, July 31, 2026 (Spanish)",
+    "url": "https://www.hisdesat.es/nota_prensa/"
+  },
+  "SPC": {
+    "title": "U.S. Space Command · Command responsibilities and FAQs",
+    "url": "https://www.spacecom.mil/About/Frequently-Asked-Questions/"
+  },
+  "STAR": {
+    "title": "STARCOM · Service field commands and training responsibilities",
+    "url": "https://www.starcom.spaceforce.mil/About-Us/About-STARCOM/"
+  },
+  "SX": {
+    "title": "SpaceX · Third-quarter 2026 earnings materials filed with the SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+  },
+  "SXDEF": {
+    "title": "SpaceX · Form 10-Q, September 30, 2026 (subscriber definition)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+  },
+  "SYR": {
+    "title": "French Ministry of the Armed Forces · Syracuse IV ground station order (French)",
+    "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Communiqu%C3%A9_SYRACUSE%20IV%20_commande%20de%20nouvelles%20stations%20terrestres%20de%20communication%20par%20satellite.pdf#page=1"
+  },
+  "TDRS": {
+    "title": "NASA · Tracking and Data Relay Satellites",
+    "url": "https://www.nasa.gov/mission/tracking-and-data-relay-satellites/"
+  },
+  "TELS": {
+    "title": "Telesat · Lightspeed landing station sites in Quebec and Saskatchewan",
+    "url": "https://www.telesat.com/press/press-releases/telesat-advances-telesat-lightspeed-terrestrial-network-with-new-quebec-and-saskatchewan-landing-station-sites/"
+  },
+  "UAE": {
+    "title": "Space42 · Nine-month 2026 results and satellite communications portfolio",
+    "url": "https://space42.ai/en/press-release/2026/space42-delivers-outstanding-9m-2026-results/"
+  },
+  "UK": {
+    "title": "UK Ministry of Defence · Skynet 6 program and service contracts",
+    "url": "https://www.gov.uk/guidance/skynet-6"
+  },
+  "VIA": {
+    "title": "Viasat · ViaSat-3 fleet and service milestones",
+    "url": "https://www.viasat.com/about/technology/satellite-fleet/viasat-3/"
+  },
+  "WGS": {
+    "title": "USSF Combat Forces Command · Wideband Global SATCOM fact sheet",
+    "url": "https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/2381695/wideband-global-satcom-satellite"
+  },
+  "WGSP": {
+    "title": "U.S. Space Force · Updated multinational WGS agreement, 2026",
+    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4599066/us-international-partners-to-bolster-global-secure-communications-with-updated/"
+  },
+  "ZQ": {
+    "title": "State Council Information Office / Xinhua · Zhuque-2E Y6 mission, June 2026",
+    "url": "https://english.scio.gov.cn/chinavoices/2026-06/10/content_118540657.html"
+  }
+}
