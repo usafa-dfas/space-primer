@@ -218,6 +218,7 @@ def build(edition, parts, refs, coverage, pdf, publish):
             pandoc, str(md), "--from=markdown", "--to=docx",
             "--reference-doc", str(ROOT / "tools/reference.docx"),
             "--lua-filter", str(ROOT / "tools/section-breaks.lua"),
+            "--lua-filter", str(ROOT / "tools/chapter-links.lua"),
             "--metadata", f"title={edition['title']}",
             "--metadata", f"subtitle={edition['subtitle']}",
             "--metadata", f"date=Evidence cutoff {edition['evidence_cutoff']}",

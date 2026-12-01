@@ -173,6 +173,7 @@ def build_site(output, pdf, edition, pages, refs, index):
         appendices = [path.with_suffix(".qmd").name for path in pages if path.parent.name == "appendices"]
         config = {
             "project": {"type": "book", "output-dir": site.name, "resources": [PDF]},
+            "filters": [str(Path(__file__).resolve().with_name("chapter-links.lua"))],
             "book": {
                 "title": edition["title"],
                 "search": True,
