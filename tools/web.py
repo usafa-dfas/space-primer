@@ -135,24 +135,27 @@ def name_index(records, pages):
     sections = ["# Name and acronym index {.unnumbered}", "",
                 "Names, abbreviations, and former names from the coverage register. "
                 "Linked entries open the relevant passage or chapter."]
+    printed = ["# Name and acronym index", "", "Names, abbreviations, and former names in alphabetical order. Chapter numbers identify where to read more."]
     letter = None
     for term, label, detail, href in sorted(entries, key=lambda entry: entry[0].casefold()):
         initial = term[0].upper()
         if initial != letter:
             sections.extend(["", f"## {initial}", ""])
+            printed.extend(["", f"## {initial}", ""])
             letter = initial
         label = markdown_label(label)
+        locator = f" (Chapter {int(href.split('-', 1)[0])})" if href else ""
+        printed.append(f"- {label}{locator}")
         if href:
             label = f"[{label}]({href})"
         sections.append(f"- {label}" + (f" — {markdown_label(detail)}" if detail else ""))
-    return "\n".join(sections)
+    return "\n".join(sections), "\n".join(printed)
 
 
-def build_site(output, pdf, edition, parts, refs, coverage):
+def build_site(output, pdf, edition, pages, refs, index):
     quarto = shutil.which("quarto")
     if not quarto:
         raise ValueError("The web edition needs Quarto on PATH.")
-    pages = {path: text.splitlines() for path, text in parts}
     if len({path.stem for path in pages}) != len(pages) or {
         "index", "name-index", "sources"
     }.intersection(path.stem for path in pages):
@@ -162,7 +165,6 @@ def build_site(output, pdf, edition, parts, refs, coverage):
         if not lines or not lines[0].startswith("# "):
             raise ValueError(f"{path.name}: a web page needs an opening level-one heading.")
         titles[path] = HEADING_ATTRIBUTES.sub("", lines[0][2:])
-    index = name_index(coverage, pages)
     with tempfile.TemporaryDirectory(dir=output) as temporary:
         project = output / "web"
         staging = Path(temporary)

@@ -191,7 +191,7 @@ def export_pdf(office, docx):
     return pdf_path
 
 
-def build(edition, parts, refs, pdf, web_coverage=None):
+def build(edition, parts, refs, coverage, pdf, publish):
     pandoc = shutil.which("pandoc")
     if not pandoc:
         raise ValueError("Word export needs Pandoc. Install it and reopen the terminal.")
@@ -202,7 +202,14 @@ def build(edition, parts, refs, pdf, web_coverage=None):
         staging = Path(temporary)
         md = staging / "space-primer.md"
         docx = staging / "space-primer.docx"
-        text = "\n\n".join([*(text for _, text in parts), "# Sources", refs]) + "\n"
+        sections = [text for _, text in parts]
+        if pdf:
+            from web import name_index
+
+            pages = {path: text.splitlines() for path, text in parts}
+            web_index, print_index = name_index(coverage, pages)
+            sections.append(print_index)
+        text = "\n\n".join([*sections, "# Sources", refs]) + "\n"
         md.write_text(text, encoding="utf-8")
         subprocess.run([
             pandoc, str(md), "--from=markdown", "--to=docx",
@@ -218,10 +225,10 @@ def build(edition, parts, refs, pdf, web_coverage=None):
         if pdf:
             pdf_path = export_pdf(office, docx)
             outputs.append(pdf_path)
-            if web_coverage is not None:
+            if publish:
                 from web import build_site
 
-                build_site(output, pdf_path, edition, parts, refs, web_coverage)
+                build_site(output, pdf_path, edition, pages, refs, web_index)
         for finished in outputs:
             finished.replace(output / finished.name)
         if not pdf:
@@ -242,7 +249,7 @@ def main():
         pdf = publish or getattr(args, "pdf", False)
         edition, parts, refs, coverage = load_project(for_publication=pdf)
         if args.command != "check":
-            build(edition, parts, refs, pdf, web_coverage=coverage if publish else None)
+            build(edition, parts, refs, coverage, pdf, publish)
     except (ValueError, KeyError, OSError, subprocess.SubprocessError) as error:
         sys.exit(f"Space Primer: {error}")
 
