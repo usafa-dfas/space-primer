@@ -2,7 +2,7 @@
 
 A survey based on public sources covering space organizations, technologies, missions, services, and policy for military astronautics faculty. The reader knows astronautical engineering and wants to recognize the names in a briefing, understand who does what, and ask a better follow-up question.
 
-The current edition contains Chapters 1–6, from **The current space landscape** through **Navigation and timing programs**. Their evidence cutoff is **December 1, 2026**. The approved plan covers 42 chapters, including a dedicated cislunar and national security part. The remaining chapters are planned work.
+The current edition contains Chapters 1–7, from **The current space landscape** through **Earth observation, weather, and environmental services**. Their evidence cutoff is **December 1, 2026**. The approved plan covers 42 chapters, including a dedicated cislunar and national security part. The remaining chapters are planned work.
 
 ## Start here
 
