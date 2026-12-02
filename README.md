@@ -41,6 +41,8 @@ For a new publication, add an entry to `data/sources.json` with a unique key, a 
 
 The coverage register supplies the name and acronym index in both editions. Give every record a stand-alone **Glossary definition**. Spell out the short form, identify its role, and distinguish historical names and brands. Its **Evidence keys** field refers to the source catalog. Separate multiple keys with a vertical bar. Keep the older sample and December-draft source-number columns as a historical crosswalk. Those numbers refer to the corresponding archived document. For new records, fill the descriptive fields and evidence keys. The sample fields can remain empty. The checker verifies keys locally. An editor verifies the underlying claim against the publication.
 
+Chapter terms link to individual glossary definitions in HTML and PDF. The sidebar legend identifies affiliations, and the print index includes the same key. The register’s **Affiliation** and **Mention variants** fields control this presentation. See [the authoring rules](AGENTS.md) for classification, system specifications, chapter overviews and summaries.
+
 ## Build a reading copy
 
 Word export uses Pandoc. PDF export additionally uses LibreOffice. Install those applications for your platform and make Pandoc available in the terminal. The builder finds LibreOffice on PATH or in its usual Windows and macOS installation folders. Liberation Sans gives the closest font match to the supplied Word styles.

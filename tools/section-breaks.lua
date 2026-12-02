@@ -13,7 +13,9 @@ local function header(heading)
 end
 
 function Pandoc(doc)
-  if FORMAT ~= "docx" then return end
-  break_before_section = doc.meta["print-edition"] ~= nil
+  -- In print the Heading 1 style itself starts a page. An extra break
+  -- paragraph can leave a blank sheet after a full preceding page.
+  if FORMAT ~= "docx" or doc.meta["print-edition"] ~= nil then return end
+  break_before_section = false
   return doc:walk({Header = header})
 end

@@ -1,14 +1,20 @@
 # Chapter 9. Science, exploration, and human activity
 
-In June 2024 China’s Chang’e-6 mission delivered samples from the lunar far side to Earth. On Mars, the Perseverance rover has collected and sealed samples for possible return. Both are achievements in planetary science. Only the lunar samples in this comparison can be weighed, sectioned, and shared among laboratories on Earth. A briefing that lists both under “sample return” should identify where the material actually is. The distinction between what a spacecraft carried, what it measured, and what reached the investigator applies across the science portfolio. [@LUNAR; @S31; @MARSROVER]
+## Overview
+
+A science mission brings an investigator’s instrument to a target, brings material back to a laboratory, or provides a place for people to conduct research. The choice determines what evidence can reach Earth. Observatories, planetary missions and crewed stations illustrate how to distinguish the scientific result from the journey that made it possible.
+
+A sample sealed by Perseverance on Mars and one delivered to Earth by Chang’e-6 both preserve a geologic record. Only the returned material can be divided among terrestrial laboratories. In comparing missions, begin with the evidence available to the investigator. [@LUNAR; @S31; @MARSROVER]
 
 ## 9.1 Observatories and probes
 
-The James Webb Space Telescope (JWST) is an infrared observatory of the U.S. National Aeronautics and Space Administration (NASA), the European Space Agency, and the Canadian Space Agency. Many investigators use the same telescope to ask different questions. An image can show where a galaxy’s light originates. A spectrum separates that light by wavelength so investigators can look for signatures of its constituents. The Space Telescope Science Institute publishes the calibration software that turns Webb detector measurements into standard science products. The observatory, the institute processing the data, and the team interpreting a spectrum each warrant a distinct credit. [@WEBBM; @WEBBCAL]
+The James Webb Space Telescope (JWST) is an infrared observatory of the U.S. National Aeronautics and Space Administration (NASA), the European Space Agency, and the Canadian Space Agency. Its 6.5-metre primary mirror collects infrared light from an orbit around the Sun–Earth second Lagrange point, about 1.5 million km from Earth. An image locates light within a galaxy. A spectrum separates it by wavelength to reveal signatures of the galaxy’s constituents. The Space Telescope Science Institute publishes the calibration software that turns Webb detector measurements into standard science products. The observatory, the institute processing the data, and the team interpreting a spectrum each warrant a distinct credit. [@WEBBM; @WEBBCAL]
 
-NASA’s Parker Solar Probe approaches the Sun to investigate the corona and the solar wind. A telescope looking at the corona from a distance can record light emitted across a region. Parker can sample particles and fields where the spacecraft actually travels. A scientist comparing those records has to ask where the probe was when the measurement was made. This is *heliophysics*, the study of the Sun and its influence through the solar system. A Parker measurement is valuable evidence about the solar environment. A warning about conditions at Earth is a separate forecast product. [@PARKER]
+NASA’s Parker Solar Probe approaches the Sun to investigate the corona and the solar wind. A telescope looking at the corona from a distance can record light emitted across a region. Parker can sample particles and fields where the spacecraft actually travels. Its position gives each observation its context. This is *heliophysics*, the study of the Sun and its influence through the solar system. A Parker measurement is valuable evidence about the solar environment. A warning about conditions at Earth is a separate forecast product. [@PARKER]
 
 ## 9.2 What counts as a planetary mission result?
+
+Planetary investigations use mobile and stationary instruments, sample capsules and observations from Earth. The evidence for success depends on where the decisive measurement had to be made.
 
 | Mission | Evidence that answers its scientific or demonstration question |
 | ----------------- | ------------------------------------------------------------ |
@@ -19,12 +25,16 @@ NASA’s Parker Solar Probe approaches the Sun to investigate the corona and the
 
 ## 9.3 Who provides the laboratory in orbit?
 
-The International Space Station (ISS) gives investigators a crewed laboratory where experiments can spend extended periods in microgravity. A biology team still has to separate the effects of a flight environment from differences in specimen handling, temperature, or the timing of measurements. Ground controls and records of the experimental conditions travel with the scientific argument. NASA’s GeneLab publishes processing methods for molecular data from spaceflight and related experiments. A researcher using those data may never have built flight hardware or visited the station. [@ISS; @GENELAB]
+The International Space Station (ISS) circles Earth at roughly 400 km altitude and gives investigators a crewed laboratory where experiments can spend extended periods in microgravity. A biology team still has to separate the effects of a flight environment from differences in specimen handling, temperature, or the timing of measurements. Ground controls and records of the experimental conditions travel with the scientific argument. NASA’s GeneLab publishes processing methods for molecular data from spaceflight and related experiments. A researcher using those data may never have built flight hardware or visited the station. [@ISS; @GENELAB]
 
 A crew transport, a laboratory, and a robotic arm can all figure in the same expedition. China’s Shenzhou spacecraft transports crews to the Tiangong station under the China Manned Space Agency’s crewed program. In the ISS partnership, Canada’s Canadarm2 is an instrument for handling equipment and assisting operations on the exterior of the station. Each name answers a different question about how people arrive, where research takes place, and what equipment makes the work possible. [@CMSA; @CAST; @CAN; @ISS]
 
 ## 9.4 Flying a crew and buying a destination
 
-Artemis II carried three NASA astronauts and Canadian astronaut Jeremy Hansen around the Moon and back in April 2026. Orion was the crew spacecraft. The European Space Agency supplied its European Service Module, built by an Airbus-led team, to provide propulsion and power among other services. The documented outcome was a crewed lunar flyby. An account of a surface expedition would need a landing system and a landing record. [@NASAII; @ESM]
+For a crewed mission, the vehicle and destination identify different capabilities. Orion carried the four Artemis II astronauts around the Moon and returned them to Earth in April 2026. Its European Service Module supplied power and propulsion for the flight. A surface expedition would need a landing system in addition to the crew transport. [@NASAII; @ESM]
 
-A commercial destination involves a different relationship between agency and industry. In October 2026 NASA asked U.S. industry for plans for commercial space stations. An agency buying research time on a privately operated station could be a customer alongside other investigators. The request documents what NASA wanted industry to propose. For a faculty member advising a research team, the consequential milestones would be when a provider could book an experiment, transport it, support it on orbit, and deliver its results. [@S48; @ISS]
+A commercial destination involves a different relationship between agency and industry. In October 2026 NASA asked U.S. industry for plans for commercial space stations. An agency buying time on a privately operated station could share the facility with other customers. A solicitation invites proposals. A research team needs a booking, transportation and support on orbit before it can collect data. [@S48; @ISS]
+
+## Summary
+
+The strongest evidence depends on the scientific question. It may be a calibrated spectrum, material available for laboratory analysis, a measured change in an orbit, or experimental data with ground controls. For human spaceflight, distinguish the vehicle that carries the crew from the destination and the research service available there.

@@ -1,20 +1,18 @@
 # Chapter 5. Communications systems and operators
 
-SES takes its name from Société Européenne des Satellites (European Satellite Company). The Luxembourg-based operator sells satellite connectivity. O3b mPOWER is its second-generation broadband system in medium Earth orbit (MEO). O3b stands for “the other three billion,” a reference to people underserved by terrestrial networks. SES uses mPOWER as the product name for the newer generation. Boeing manufactures the spacecraft. [@BOE; @SES]
+## Overview
 
-In September 2026 the manufacturer and the operator made announcements about the same three satellites. Boeing reported delivery on September 2. SES reported launch on September 13. In November, SES forecast that the additional capacity would enter commercial service in mid-2027. Someone remembering only the September headlines might reasonably ask whether all thirteen O3b mPOWER satellites were already serving customers. The operator’s third announcement answers precisely that question. [@BOE; @SES; @SESQ]
+A communications customer might buy a satellite, lease capacity, or subscribe to a managed connection. Those purchases give the customer different rights over the network. Beginning with commercial broadband, this chapter follows the signal through military and allied systems, regional operators, user terminals and the relays that carry another mission’s data.
 
 ## O3b mPOWER in the market
 
-SES operates the network and sells connectivity to customers that include telecommunications operators, governments and mobility providers. Boeing builds the satellites on its 702X platform. SES had already begun mPOWER service in 2024. The September flight carried spacecraft 11, 12 and 13 together. The service forecast concerned the capacity those spacecraft would add to a network already serving customers. [@BOE; @SES; @SESQ]
+O3b mPOWER is the second-generation broadband network operated by SES, whose name derives from Société Européenne des Satellites (European Satellite Company). O3b means “the other three billion,” referring to people underserved by terrestrial networks. Boeing builds the satellites on its 702X platform. They operate in medium Earth orbit (MEO) at roughly 8,000 km altitude. Commercial service began in 2024. The September 2026 launch carried spacecraft 11 through 13, with the added capacity forecast for mid-2027. [@BOE; @SES; @SESQ]
 
 | When the customer is… | What the communications purchase looks like |
 | -------------------- | ----------------------------------------------------------- |
 | A broadcaster | Distribution of the same content to many receiving sites. Eutelsat’s video business in geostationary Earth orbit (GEO) is a familiar reference. Its OneWeb low Earth orbit (LEO) business serves different connectivity markets. [@EUT] |
 | An airline, shipowner or telecom operator | Capacity sold to a business, often packaged with terminals, installation and network management. Viasat’s aviation portfolio and Inmarsat’s maritime NexusWave service illustrate what the passenger or crew may never see. [@VIA; @NEX] |
 | A military organization or a space mission | The purchaser may require protected communications or delivery of data from another spacecraft. Wideband Global SATCOM (WGS, where SATCOM means satellite communications), Advanced Extremely High Frequency (AEHF) satellites and the Tracking and Data Relay Satellites operated by the U.S. National Aeronautics and Space Administration (NASA) answer three distinct needs. [@WGS; @AEHF; @TDRS] |
-
-The rest of the chapter follows the service being bought. Names recur because the same industrial group can build a government payload, sell fleet capacity and compete for a service contract.
 
 ## 5.1 U.S. military communications families
 
@@ -24,15 +22,15 @@ Three labels recur in military satellite communications (MILSATCOM). Wideband li
 | -------------------- | ----------------------------------------------------------- |
 | Wideband Global SATCOM (WGS) | A geosynchronous wideband network for U.S. and partner users, providing X- and Ka-band services. Boeing appears as a spacecraft supplier. A 2026 multinational agreement illustrates the enduring partner stake in the system. [@WGS; @WGSP; @BOE] |
 | Mobile User Objective System (MUOS) | Global narrowband voice and data for mobile users. In June 2026 Space Systems Command (SSC) awarded Boeing a $2.0 billion contract to design and build space vehicles 6 and 7. These are service-life extension procurements for an existing network. [@MUOS] |
-| Advanced Extremely High Frequency (AEHF) | A protected strategic and tactical communications family succeeding Milstar. Its public mission includes survivable communications for national leadership and military users. Lockheed Martin was system prime and Northrop Grumman supplied the payload. [@AEHF; @LM] |
+| Advanced Extremely High Frequency (AEHF) | Lockheed Martin built this successor to Milstar with payloads from Northrop Grumman. Its geosynchronous spacecraft provide protected communications for national leadership and military users. [@AEHF; @LM] |
 | Evolved Strategic SATCOM (ESS) | Strategic communications modernization associated with nuclear command, control and communications. SSC awarded Boeing $2.8 billion for the first two satellites in 2025. The award records a procurement milestone. [@ESS] |
 | Protected Tactical SATCOM – Global (PTS-G) | A protected tactical program. In June 2026 SSC awarded Viasat and Intelsat General Communications contracts totaling $437.7 million for the first two spacecraft, including launch and checkout in the contract scope. [@PTSG] |
 
-These figures cannot establish a relative spacecraft price. The PTS-G award explicitly includes launch and checkout. The MUOS contract includes design, development, integration and test support. Budget figures become meaningful once the work and quantities purchased are stated. [@PTSG; @MUOS]
+Comparing contract values requires matching the work purchased. PTS-G includes launch and checkout, while the MUOS contract covers design, development, integration and test support. [@PTSG; @MUOS]
 
 ## 5.2 How allies obtain service
 
-Space Norway’s Arctic Satellite Broadband Mission (ASBM) offers a concrete example of a hosted payload. The two host spacecraft launched in August 2024 carrying U.S. Enhanced Polar System–Recapitalization (EPS-R) payloads. The Space Force reported operational acceptance in 2026. Space Norway’s mission name identifies the host system. EPS-R identifies the U.S. protected military communications payloads and mission. A single spacecraft can support distinct customers with different acceptance authorities. [@EPS]
+A government can obtain capacity by buying spacecraft, pooling existing networks or flying its payload on another operator’s platform. Space Norway’s Arctic Satellite Broadband Mission (ASBM) uses two highly elliptical orbits to serve northern latitudes. The two host spacecraft launched in August 2024 carrying U.S. Enhanced Polar System–Recapitalization (EPS-R) payloads. The Space Force reported operational acceptance in 2026. Space Norway’s mission name identifies the host system. EPS-R identifies the U.S. protected military communications payloads and mission. A single spacecraft can support distinct customers with different acceptance authorities. [@EPS]
 
 | Name in allied reporting | Institutional relationship |
 | -------------------- | ----------------------------------------------------------- |
@@ -42,7 +40,7 @@ Space Norway’s Arctic Satellite Broadband Mission (ASBM) offers a concrete exa
 
 ### Europe has two current secure-connectivity stories
 
-The European Union (EU) Governmental Satellite Communications program (EU GOVSATCOM) began operations in January 2026 by pooling governmental capacity. Infrastructure for Resilience, Interconnectivity and Security by Satellite (IRIS²) is a separate EU infrastructure program under a concession involving the SpaceRISE consortium, led by SES, Eutelsat and Hispasat. In August 2026 the Commission announced a revised main constellation of 348 satellites, 330 in LEO and 18 in MEO, with first launches targeted for 2029. Quoting the 2024 plan of 290 without its vintage misses the revision. Quoting 348 as an operational fleet misses the nature of the decision. [@POOL; @EU24; @EU26]
+The European Union Governmental Satellite Communications program (EU GOVSATCOM) pools capacity that member governments make available to authorized users. Infrastructure for Resilience, Interconnectivity and Security by Satellite (IRIS²) is a separate EU infrastructure program under a concession involving the SpaceRISE consortium, led by SES, Eutelsat and Hispasat. The concession identifies who will build and operate the infrastructure. [Chapter 4](04-architectures-and-strategic-trends.md#multi-orbit-networks-and-hybrid-ownership) gives the revised constellation plan. [@POOL; @EU24; @EU26]
 
 ## 5.3 The broadband operators
 
@@ -64,7 +62,7 @@ China’s communications portfolio includes long-established broadcast and mobil
 | Name or family | How to identify the system |
 | -------------------- | ----------------------------------------------------------- |
 | Guowang / China SatNet | Guowang, often translated as “national network,” is associated with China Satellite Network Group. Some launch notices identify low-orbit satellite-internet batches without giving the marketing name. Preserve the label actually published when attributing a specific launch. [@SATNET; @CN29] |
-| Qianfan / SpaceSail / Thousand Sails | Separate Shanghai-backed broadband effort. Shanghai reported an application test in early 2025. China’s Ministry of Industry and Information Technology (MIIT) reported 256 Qianfan satellites in September 2026. A service trial and an orbital inventory answer different questions about the network. [@SH; @QF; @SATNET] |
+| Qianfan / SpaceSail / Thousand Sails | Shanghai-backed broadband network. Its operator’s service demonstrations and the Ministry of Industry and Information Technology’s fleet reports document different stages in bringing customers online. [@SH; @QF; @SATNET] |
 | Tiantong / China Telecom | A mobile satellite communications family. The China Academy of Space Technology (CAST) appears as spacecraft developer and China Telecom as the ground-side service organization. A report about a satellite-capable handset can concern this GEO mobile network rather than a new LEO broadband project. [@CT] |
 | Zhongxing / Tianlian | China Satcom (China Satellite Communications Co.) reports on television distribution using Zhongxing 9B. The operator’s name is distinct from China SatNet. Tianlian is China’s space data-relay family, relevant when the customer is another spacecraft. [@CNH; @CSAT] |
 
@@ -84,7 +82,7 @@ Direct-to-device (D2D) covers several distinct products. Start with the device t
 | Iridium Certus / GMDSS | Iridium provides maritime satellite communications. In December 2024 it launched a Certus service integrating Global Maritime Distress and Safety System functions. Dedicated maritime safety equipment and service arrangements distinguish this from consumer SOS messaging. [@IR] |
 | ORBCOMM / SKYWAVE | A January 2026 announcement describes the ST 4000 satellite-cellular industrial device. A customer tracking mobile equipment may buy small, intermittent messages and an integration service, with little interest in consumer broadband throughput. [@IOT] |
 
-Aviation and maritime customers face a similar naming issue. The provider whose portal or antenna an operator buys may combine capacity from multiple networks. Inmarsat’s NexusWave packages GEO Ka-band, LEO, terrestrial Long Term Evolution (LTE) mobile networks where available and L-band connectivity. The product name identifies the experience sold to the shipowner. It cannot identify a single satellite used for every connection. [@NEX]
+Aviation and maritime customers face a similar naming issue. A provider can combine capacity from multiple networks. Inmarsat’s NexusWave packages GEO Ka-band, LEO, terrestrial Long Term Evolution (LTE) mobile networks where available and L-band connectivity. The product name identifies the experience sold to the shipowner. It cannot identify a single satellite used for every connection. [@NEX]
 
 ## 5.6 Ground infrastructure and mission relay
 
@@ -98,4 +96,8 @@ A satellite operator’s most consequential 2026 announcement may concern a faci
 
 ### Why this distinction carries into cislunar space
 
-Queqiao-2 supported Chang’e-6’s lunar far-side mission. NASA’s Lunar Communications Relay and Navigation Systems project (LCRNS) concerns the provision and validation of lunar communications and navigation services, including work with Intuitive Machines. One is a relay with a documented mission use. The other names a service-development effort. For a national-security discussion, the initial questions concern who operates the infrastructure, who may use it, and what commitments the public record establishes about access or continuity. Military tasking authority would require its own evidence, such as a published agreement. The dedicated cislunar part develops the program and policy context. [@S31; @LUNAR; @S34]
+Queqiao-2 supported Chang’e-6’s lunar far-side mission. NASA’s Lunar Communications Relay and Navigation Systems project (LCRNS) concerns the provision and validation of lunar communications and navigation services, including work with Intuitive Machines. One is a relay with a documented mission use. The other names a service-development effort. Access depends on the operator’s agreement with the user. [Chapter 4](04-architectures-and-strategic-trends.md#who-can-use-a-lunar-relay) compares demonstrated relay service with negotiated future access. [@S31; @LUNAR; @S34]
+
+## Summary
+
+Follow the connection from user to operator, spacecraft and ground network. That path explains how a ship can buy one subscription spanning several fleets, how an ally can host another country’s payload, and why a launched satellite may add capacity only after commissioning. Count customers, spacecraft and service commitments separately.

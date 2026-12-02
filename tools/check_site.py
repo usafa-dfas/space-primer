@@ -3,6 +3,7 @@ from collections import Counter
 from functools import partial
 from html.parser import HTMLParser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import csv
 import json
 import re
 import subprocess
@@ -12,6 +13,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 from urllib.request import urlopen
 
 from primer import ROOT
+from terms import term_id
 
 MOUNT = "/space-primer/"
 PDF = "space-primer.pdf"
@@ -34,10 +36,16 @@ class Page(HTMLParser):
         super().__init__()
         self.ids = Counter()
         self.links = set()
+        self.term_links = {}
+        self.classes = set()
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        classes = set(attrs.get("class", "").split())
+        self.classes.update(classes)
+        if tag == "a" and attrs.get("href") and any(c.startswith("term-") for c in classes):
+            self.term_links[attrs["href"]] = classes
         if attrs.get("id"):
             self.ids[attrs["id"]] += 1
         for attribute in ("href", "src"):
@@ -54,6 +62,8 @@ def check_web(address, site):
     for file in sorted(site.rglob("*.html")):
         path = MOUNT + file.relative_to(site).as_posix()
         page = pages[path] = Page(fetch(address + path).decode())
+        if "term-legend" not in page.classes:
+            raise ValueError(f"{path}: missing term color legend")
         if duplicates := [anchor for anchor, count in page.ids.items() if count > 1]:
             raise ValueError(f"{path}: duplicate IDs {', '.join(duplicates)}")
 
@@ -78,12 +88,25 @@ def check_web(address, site):
     for path, page in pages.items():
         for link in sorted(page.links):
             follow(path, link)
+    index = pages[MOUNT + "name-index.html"]
+    with (ROOT / "data/coverage.csv").open(encoding="utf-8-sig", newline="") as stream:
+        expected = {term_id(r["Name"]): "term-" + r["Affiliation"] for r in csv.DictReader(stream)}
+    if missing := expected.keys() - index.ids.keys():
+        raise ValueError("Missing glossary entries: " + ", ".join(sorted(missing)))
+    for page in pages.values():
+        for link, classes in page.term_links.items():
+            anchor = urlsplit(link).fragment
+            if anchor in expected and expected[anchor] not in classes:
+                raise ValueError(f"{link}: unexpected affiliation")
     search = json.loads(fetch(address + MOUNT + "search.json"))
     if not search:
         raise ValueError("The search index is empty.")
     for item in search:
         follow(MOUNT, item["href"])
     for chapter in sorted((ROOT / "chapters").glob("*.md")):
+        page = pages[MOUNT + chapter.stem + ".html"]
+        if not page.term_links or not {"overview", "summary"} <= page.ids.keys():
+            raise ValueError(f"{chapter.name}: missing chapter structure or glossary links")
         if not any(item["href"] == chapter.stem + ".html" and item["text"] for item in search):
             raise ValueError(f"The search index is missing {chapter.name}.")
     pdf = fetch(address + MOUNT + PDF)

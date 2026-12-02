@@ -1,26 +1,30 @@
 # Chapter 4. Architectures and strategic trends
 
-In January 2026 the European Union began providing governmental satellite communications by pooling capacity that its members already had. In August the European Commission described a constellation of 348 satellites whose first launches it expected in 2029. How did service begin before launch? The January milestone belonged to European Union Governmental Satellite Communications (EU GOVSATCOM), which makes capacity available to authorized government users. The August plan belonged to Infrastructure for Resilience, Interconnectivity and Security by Satellite (IRIS²), a separate program to build infrastructure. An official seeking connectivity in 2026 could request pooled capacity. [@POOL; @EU26]
+## Overview
+
+A satellite architecture connects spacecraft, ground infrastructure and users under arrangements that determine who can obtain service. Adding satellites, joining networks in different orbits, or sharing capacity with a partner changes different parts of that arrangement. The European secure-connectivity programs provide a starting example.
+
+European Union Governmental Satellite Communications (EU GOVSATCOM) began pooling capacity for authorized government users in January 2026. Infrastructure for Resilience, Interconnectivity and Security by Satellite (IRIS²) is the separate program to build a constellation. Pooling existing resources let ministries obtain service before the first IRIS² launch. [@POOL; @EU26]
 
 ## 4.1 What proliferates in a proliferated architecture?
 
-A proliferated architecture distributes a function across many spacecraft. The U.S. Space Development Agency (SDA) develops the Proliferated Warfighter Space Architecture (PWSA) in low Earth orbit. Its Transport Layer carries data. Its Tracking Layer supports missile warning and tracking. In October 2026 a single launch delivered 21 Transport satellites, bringing the reported number of Tranche 1 satellites on orbit to 84. A *tranche* is a generation of the architecture. The agency still described initial capability as a 2027 milestone. The count measured deployment. Delivering service also required working ground systems. [@S6; @SDA]
+A proliferated architecture distributes a function across many spacecraft. The U.S. Space Development Agency develops the Proliferated Warfighter Space Architecture in low Earth orbit. Its Transport Layer carries data and its Tracking Layer supports missile warning and tracking. The layers share an acquisition framework, so a total for one generation can include spacecraft performing different jobs. [@S6; @SDA]
 
-China’s Qianfan, also called Thousand Sails, illustrates proliferation for a different customer and purpose. It is a Shanghai-backed broadband network. In January 2025 Shanghai reported an application test. In September 2026 China’s Ministry of Industry and Information Technology reported that the constellation had reached 256 satellites. The test documented an application and the count documented deployment. A prospective customer would also need to know where and when service was available. [@SH; @QF]
+China’s Qianfan broadband constellation applies proliferation to connectivity. More deployed spacecraft can expand the opportunities to serve customers, but service also requires terminals, ground connections and authorization. [Chapter 1](01-current-space-landscape.md#which-chinese-network-does-a-number-describe) gives the dated fleet count and the separate record of an application test. [@SH; @QF]
 
 ## 4.2 Multi-orbit networks and hybrid ownership
 
 *Multi-orbit* describes where a network’s satellites operate. Eutelsat operates geostationary Earth orbit satellites, including spacecraft used for broadcast, and the OneWeb broadband network in low Earth orbit. These fleets appear together in the company’s accounts. Inmarsat’s NexusWave offers a maritime example. It combines connectivity from multiple networks in a single service sold to the ship. A shipowner can find the available connections in the service agreement. [@EUT; @NEX]
 
-The distinction also matters for planned networks. The Commission’s August 2026 IRIS² plan assigned 330 of its 348 satellites to low Earth orbit and 18 to medium Earth orbit. In a December 2026 inventory, all 348 belong in the planned column. [Chapter 5, How allies obtain service](05-communications.md#how-allies-obtain-service) describes the procurement arrangements. [@EU26; @POOL]
+The distinction also matters for planned networks. The Commission’s August 2026 IRIS² plan assigned 330 of its 348 satellites to low Earth orbit and 18 to medium Earth orbit. First launches were targeted for 2029. [Chapter 5, How allies obtain service](05-communications.md#how-allies-obtain-service) describes the procurement arrangements. [@EU26; @POOL]
 
 *Hybrid* can describe who contributes capability. The U.S. Space Force’s April 2024 Commercial Space Strategy described combining government, allied and commercial capabilities. Its Commercial Augmentation Space Reserve (CASR) concept called for arranging commercial access in advance for use during a crisis. A firm could operate its own satellites while the government secured a contractual right to service. To determine what capacity a particular customer could call upon, a reader would need the agreement and its activation terms. The strategy documents the policy objective. [@S49]
 
 ## 4.3 Responsive to which request?
 
-For a ministry seeking capacity already in orbit, response time runs from its request to the first usable connection. For an operator expanding a network, the interval of interest might run from spacecraft delivery until the added capacity reaches customers. An announcement that EU GOVSATCOM began operations dates the opening of the pooled service. Measuring response time for an individual ministry would require its request and fulfillment dates. [@POOL]
+For a ministry seeking capacity already in orbit, response time runs from its request to the first usable connection. Opening a pooled service dates a different event from fulfilling an individual ministry’s request. [@POOL]
 
-SES, the Luxembourg-based satellite operator whose name derives from Société Européenne des Satellites (European Satellite Company), published dates for the second case. O3b mPOWER is its second-generation medium Earth orbit broadband network. O3b means “the other three billion,” referring to people underserved by terrestrial networks. Boeing reported delivery of the final three spacecraft on September 2, 2026. SES reported launch on September 13. Eleven days separated the announcements. In November SES still forecast that customers would receive the extra capacity in mid-2027. Reporting eleven days as the time to expand customer service would stop the clock at launch. [@BOE; @SES; @SESQ]
+For a fleet expansion the clock starts and stops elsewhere. SES reported that additional O3b mPOWER spacecraft had launched, then issued a separate forecast for the date their capacity would become available. A comparison with a request for pooled service needs the same endpoint in both cases, such as the customer’s first usable connection. [@BOE; @SES; @SESQ]
 
 ## 4.4 Who can use a lunar relay?
 
@@ -29,3 +33,7 @@ On the Moon’s far side, the Moon itself blocks a direct radio path to Earth. D
 Lunar Pathfinder offers an example of access negotiated before flight. In October 2026 the European Space Agency described environmental testing of the relay developed with Surrey Satellite Technology Ltd. The U.S. National Aeronautics and Space Administration (NASA) arranged transportation in exchange for access to communications services. The European agency identified 2027 as the launch target. For a mission planner, the agreement explains how NASA expects to gain access. A later commissioning record would establish when that access became usable. [@S37]
 
 Beyond the Moon, a mission credit can name infrastructure on Earth. NASA’s Deep Space Network, managed by its Jet Propulsion Laboratory, operates ground complexes near Goldstone, Madrid and Canberra for communications and tracking. A lunar relay provides a path from a spacecraft that cannot see Earth directly. A deep-space ground network supplies the Earth end of a link. Naming both ends of the link explains the ground network’s contribution to the flight. [@DSN; @LUNAR]
+
+## Summary
+
+Proliferation describes how a function is distributed. Multi-orbit service describes the networks available to a user, and a hybrid arrangement describes who contributes capacity. The evidence for access is an agreement or a service record. The evidence for deployment is a hardware milestone. A useful architecture description identifies both.

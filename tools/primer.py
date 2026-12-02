@@ -13,6 +13,8 @@ import tempfile
 from urllib.parse import urlsplit
 from xml.sax.saxutils import escape
 
+from terms import PALETTE, style_word_copy, term_id
+
 ROOT = Path(__file__).resolve().parents[1]
 KEY = r"[A-Za-z0-9][A-Za-z0-9_-]*"
 CITATION = re.compile(r"\[(@" + KEY + r"(?:\s*;\s*@" + KEY + r")*)\]")
@@ -44,6 +46,11 @@ def read_manuscript():
         text = path.read_text(encoding="utf-8")
         if not text.startswith(f"# Chapter {number}. "):
             raise ValueError(f"Heading and chapter number disagree in {path.name}")
+        sections = re.findall(r"^## (.+)$", text, re.M)
+        if (not text.partition("\n")[2].lstrip().startswith("## Overview\n")
+                or not sections or sections[-1] != "Summary"
+                or any(sections.count(label) != 1 for label in ("Overview", "Summary"))):
+            raise ValueError(f"{path.name}: open with ## Overview and close with ## Summary")
         chapters[number] = (path, text)
     if not chapters:
         raise ValueError("No chapters found")
@@ -114,10 +121,11 @@ def references(keys, sources):
 
 def read_coverage(sources):
     names = set()
+    anchors = set()
     records = []
     with (ROOT / "data" / "coverage.csv").open(encoding="utf-8-sig", newline="") as stream:
         rows = csv.DictReader(stream)
-        for required in ("Name", "Acronym or former name", "Glossary definition", "Evidence keys"):
+        for required in ("Name", "Acronym or former name", "Glossary definition", "Evidence keys", "Affiliation", "Mention variants"):
             if required not in (rows.fieldnames or []):
                 raise ValueError(f"coverage.csv: missing column {required}")
         for row in rows:
@@ -129,6 +137,12 @@ def read_coverage(sources):
             definition = row["Glossary definition"].strip()
             if not definition or definition.casefold() in {name.casefold(), row["Acronym or former name"].strip().casefold()}:
                 raise ValueError(f"coverage.csv:{rows.line_num}: {name!r} needs a glossary definition")
+            if row["Affiliation"] not in PALETTE:
+                raise ValueError(f"coverage.csv:{rows.line_num}: choose a reader affiliation for {name}")
+            anchor = term_id(name)
+            if anchor in anchors:
+                raise ValueError(f"coverage.csv:{rows.line_num}: duplicate glossary bookmark {anchor}")
+            anchors.add(anchor)
             names.add(name.casefold())
             for key in row["Evidence keys"].split("|"):
                 if key.strip() and key.strip() not in sources:
@@ -206,12 +220,10 @@ def build(edition, parts, refs, coverage, pdf, publish):
         md = staging / "space-primer.md"
         docx = staging / "space-primer.docx"
         sections = [text for _, text in parts]
-        if pdf:
-            from web import name_index
-
-            pages = {path: text.splitlines() for path, text in parts}
-            web_index, print_index = name_index(coverage, pages)
-            sections.append(print_index)
+        from web import name_index
+        pages = {path: text.splitlines() for path, text in parts}
+        web_index, print_index = name_index(coverage, pages)
+        sections.append(print_index)
         text = "\n\n".join([*sections, "# Sources", refs]) + "\n"
         md.write_text(text, encoding="utf-8")
         subprocess.run([
@@ -219,12 +231,14 @@ def build(edition, parts, refs, coverage, pdf, publish):
             "--reference-doc", str(ROOT / "tools/reference.docx"),
             "--lua-filter", str(ROOT / "tools/section-breaks.lua"),
             "--lua-filter", str(ROOT / "tools/chapter-links.lua"),
+            "--filter", str(ROOT / "tools/glossary-filter.py"),
             "--metadata", f"title={edition['title']}",
             "--metadata", f"subtitle={edition['subtitle']}",
             "--metadata", f"date=Evidence cutoff {edition['evidence_cutoff']}",
             *(["--toc", "--toc-depth=1", "--metadata", "print-edition=true"] if pdf else []),
             "--output", str(docx)
         ], check=True, cwd=ROOT)
+        style_word_copy(docx, pdf)
         outputs = [md, docx]
         if pdf:
             pdf_path = export_pdf(office, docx)

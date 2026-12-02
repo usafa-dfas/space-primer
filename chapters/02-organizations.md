@@ -1,10 +1,12 @@
 # Chapter 2. The organizations behind the names
 
-Four organizations can describe the same mission and each tell a different, accurate story. The U.S. National Aeronautics and Space Administration (NASA) can celebrate a crew’s return, the European Space Agency (ESA) can report on the vehicle it supplied, a contractor can point to hardware that flew, and a national agency can describe its astronaut’s participation. A faculty member who can identify those relationships can say something more precise than “they worked on Artemis.”
+## Overview
+
+A mission announcement often places a national flag beside a spacecraft and several company logos. Those credits can represent funding, construction, operations, regulation or purchase of a service. Following the responsibilities from a crewed flight to public procurements explains why different organizations can each give an authoritative account of one part of a mission.
 
 ## One mission, several claims on its success
 
-In April 2026 Artemis II took three NASA astronauts and Canadian Space Agency (CSA) astronaut Jeremy Hansen around the Moon and returned them to Earth. NASA led the mission. The European Space Agency supplied Orion’s European Service Module, with Airbus as industrial prime. Canada’s contribution to the crew and Europe’s contribution to the spacecraft are different kinds of participation. A list of countries at the launch would obscure both. [@NASAII; @ESM]
+International missions distribute responsibility for hardware, crew and flight operations among institutions. For Artemis II the U.S. National Aeronautics and Space Administration (NASA) led the flight, the European Space Agency (ESA) supplied the service module, and the Canadian Space Agency (CSA) supplied an astronaut. [@NASAII; @ESM]
 
 | Name in the announcement | What the name tells you in this case |
 | -------------------- | ----------------------------------------------------------- |
@@ -12,7 +14,7 @@ In April 2026 Artemis II took three NASA astronauts and Canadian Space Agency (C
 | ESA / Airbus | A public institution committed European hardware. Its industrial prime was responsible for building the service module with a supplier team. [@ESM] |
 | CSA / Jeremy Hansen | An agency and one of its astronauts. Canada also has a separate industrial and operational history in International Space Station (ISS) robotics through Canadarm2. [@NASAII; @CAN] |
 
-The same reading works for defense and commercial programs. Ask who defined the need, who paid, who built the hardware, who runs it and who receives the service. One organization may occupy several of those roles. The answer may also change between mission phases. The Geostationary Operational Environmental Satellite (GOES) launched under the designation GOES-U. As GOES-19 it subsequently entered service as GOES East. Neither change involved building another satellite. [@GOES]
+The same distinction matters after launch. The organization that commissions a spacecraft can assign it a new operational role. [Chapter 3](03-program-names.md#does-a-new-label-mean-a-new-system) follows one weather satellite through those name changes. [@GOES]
 
 ## 2.1 U.S. military space and intelligence
 
@@ -20,7 +22,7 @@ The U.S. Space Force (USSF) is a military service. U.S. Space Command (USSPACECO
 
 | Organization | Where it appears and why |
 | -------------------- | ----------------------------------------------------------- |
-| Combat Forces Command (CFC) | The Space Force redesignated Space Operations Command (SpOC) as CFC on November 3, 2025. CFC prepares combat-ready space, intelligence, cyber and support forces for employment. Older records use SpOC. [@CFC] |
+| Combat Forces Command (CFC) | The Space Force previously called this field command Space Operations Command (SpOC). CFC prepares combat-ready space, intelligence, cyber and support forces for employment. Older records use SpOC. [@CFC] |
 | Space Systems Command (SSC) | The service field command associated with acquiring and fielding systems and launch services. A National Security Space Launch award or a military satellite procurement commonly carries SSC’s name. [@STAR; @NSSL; @MUOS] |
 | Space Training and Readiness Command (STARCOM) | The field command responsible for activities including training, education, doctrine and test. Its remit explains why its name appears on publications and training activities far removed from a launch contract. [@STAR] |
 | Space Development Agency (SDA) | Associated with the Proliferated Warfighter Space Architecture (PWSA). A layer names a mission function such as transport or tracking. A tranche groups successive deliveries of capability. [@S6; @SDA] |
@@ -29,7 +31,7 @@ A second distinction concerns intelligence. The National Reconnaissance Office (
 
 ## 2.2 Civil agencies, regulators and customers
 
-Weather and land imaging offer two enduring models of U.S. civil space. For the GOES-R series, the National Oceanic and Atmospheric Administration (NOAA) and NASA partnered on acquisition and launch. NOAA declared GOES-19 operational as GOES East on April 7, 2025. For Landsat 9, NASA was responsible for the space segment and launch, while the U.S. Geological Survey operates the mission and manages data acquisition, archiving and distribution. A forecaster seeking GOES service news and a scientist seeking Landsat data therefore start at different agencies. [@GOES; @LAND]
+Weather and land imaging offer two enduring models of U.S. civil space. For the GOES-R series, the National Oceanic and Atmospheric Administration (NOAA) and NASA partnered on acquisition and launch. NOAA issues the operational service announcements. For Landsat 9, NASA was responsible for the space segment and launch, while the U.S. Geological Survey operates the mission and manages data acquisition, archiving and distribution. A forecaster seeking GOES service news and a scientist seeking Landsat data therefore start at different agencies. [@GOES; @LAND]
 
 NASA’s Jet Propulsion Laboratory (JPL) illustrates another institutional form. The California Institute of Technology (Caltech) manages JPL for NASA. When a mission names NASA/JPL-Caltech, the credit ties a federal sponsor to a university-managed laboratory. JPL also manages NASA’s Deep Space Network. The team that provides mission communications can thus be central to the flight without owning the scientific mission it supports. [@JPL; @DSN]
 
@@ -48,11 +50,11 @@ A government customer can buy a spacecraft, a launch, capacity on a network, or 
 
 Under National Security Space Launch (NSSL) Phase 3 Lane 2, the Space Force awarded contracts to SpaceX, United Launch Alliance (ULA) and Blue Origin in April 2025. SSC subsequently published fiscal year 2026 mission assignments. The first announcement identified providers in the acquisition. The second identified particular assignments. Neither announcement alone establishes that a specific payload flew. A mission launch record supplies that evidence. [@NSSL; @ORDER]
 
-The same company may appear on both sides of a supplier relationship. ULA markets Vulcan and identifies Blue Origin as supplier of the BE-4 main-stage engines. Blue Origin also markets New Glenn and holds its own Lane 2 contract. SpaceX supplies launch services while operating Starlink and marketing Starshield to government customers. Rocket Lab illustrates another combination. It is known for launch vehicles and has also won a spacecraft role in SDA’s Tracking Layer. [@S17; @S18; @NSSL; @S21; @SX; @S12; @S14]
+The same company may appear on both sides of a supplier relationship. ULA markets Vulcan and identifies Blue Origin as supplier of the BE-4 main-stage engines. Blue Origin also markets New Glenn and holds its own Lane 2 contract. SpaceX supplies launch services while operating Starlink and marketing Starshield to government customers. Rocket Lab illustrates another combination. It is known for launch vehicles and has also won a spacecraft role in the Space Development Agency’s Tracking Layer. [@S17; @S18; @NSSL; @S21; @SX; @S12; @S14]
 
 ### Buying an architecture in increments
 
-An SDA tranche contains multiple spacecraft and contractors. In October 2026 a Falcon 9 delivered 21 Northrop Grumman-built Tranche 1 Transport satellites. The Space Force’s acquisition executive for missile warning and tracking, supported by SDA, reported that the flight brought the total on orbit to 84 Tranche 1 satellites. Initial capability was anticipated in 2027. The architecture’s Transport Layer moves data, while the Tracking Layer provides missile warning and tracking capabilities. The term “PWSA satellite” alone leaves that function unspecified. [@SDA; @S6]
+The Space Development Agency orders successive generations, called tranches, of its Proliferated Warfighter Space Architecture. A single tranche can include several manufacturers. In October 2026 a Falcon 9 carried 21 Northrop Grumman-built Transport satellites on one launch. That manifest identifies the launch provider, the spacecraft supplier and the layer to which the satellites belong. [@SDA; @S6]
 
 The Space Force’s Commercial Space Strategy and SSC’s Commercial Space Office give a second acquisition vocabulary. Commercial integration can mean procuring an existing service and arranging the conditions under which the government can rely on it. That makes a provider’s service agreement as relevant to the government customer as the spacecraft design. [@S49; @S50]
 
@@ -74,7 +76,7 @@ The Chinese Academy of Sciences (CAS) is another institution. It is a source of 
 
 Two official accounts of the November 9, 2026 launch of China’s 29th low-orbit satellite-internet group highlight different institutions. CNSA’s account credits the Fifth Academy with the satellites and the Eighth Academy with the Long March 12 rocket. The Ministry of Industry and Information Technology (MIIT) reports its frequency coordination and radio licensing. Together these accounts identify an industrial chain and a regulatory authority. Neither supplies a date when a customer could buy broadband from the satellites. [@CN29; @MIIT]
 
-“Group 29” is a batch designation. It does not specify the number of spacecraft in that launch. Nor should it be added to the officially reported fleet size of Qianfan. China Satellite Network Group, also called China SatNet, is associated with the national Guowang broadband effort. The separate Shanghai-backed SpaceSail/Qianfan network is often translated as Thousand Sails. China’s ministry explicitly named Qianfan when it reported a total of 256 satellites on September 16, 2026. These are distinct public claims with different units. [@SATNET; @QF; @CN29]
+“Group 29” is the issuer’s batch designation. A release that credits a manufacturer and launch vehicle may leave the network operator unnamed. [Chapter 1](01-current-space-landscape.md#which-chinese-network-does-a-number-describe) compares that batch with a separate Qianfan fleet count. [@SATNET; @QF; @CN29]
 
 ### More than one route to orbit
 
@@ -96,4 +98,8 @@ Europe can speak through a European Union (EU) institution, an intergovernmental
 | Canada | The Canadian Space Agency is a government partner on the ISS. MDA Space is associated with Canadarm2 and serves as spacecraft prime for commercial operator Telesat’s Lightspeed program. [@CAN; @MDA; @ISS] |
 | African Union | The African Space Agency, inaugurated in Cairo in April 2025, coordinates continental space efforts. Country-level agencies and operators retain their own identities. Its inauguration is an institutional milestone. [@AF] |
 
-In a coalition briefing, start with the deliverable each party supplied. The same government might fund an EU program, contribute capacity to the North Atlantic Treaty Organization (NATO) and procure a national military satellite. Each arrangement assigns a different party responsibility for service. Chapter 5 follows those distinctions into communications. [@S47; @NATO; @UK]
+Different institutions can represent the same country in different agreements. The same government might fund an EU program, contribute capacity to the North Atlantic Treaty Organization (NATO) and procure a national military satellite. Each arrangement assigns a different party responsibility for service. Chapter 5 follows those distinctions into communications. [@S47; @NATO; @UK]
+
+## Summary
+
+Attribution follows responsibility. In a crewed mission the transport provider and the agency supplying an astronaut have different deliverables. In a procurement the buyer and operator may also differ. Identifying who can certify the next milestone gives a reader a practical way to choose among agency, company and regulator accounts.
