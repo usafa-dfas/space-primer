@@ -114,9 +114,21 @@
     "title": "Globalstar · Q3 2026 results and pending Amazon transaction, November 5, 2026",
     "url": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results"
   },
+  "GNSS": {
+    "title": "U.S. National Coordination Office for Space-Based Positioning, Navigation, and Timing · Other global navigation satellite systems",
+    "url": "https://archive.gps.gov/systems/gnss/"
+  },
   "GOES": {
     "title": "NOAA · GOES-19 assumes GOES East operations, April 2025",
     "url": "https://www.noaa.gov/news-release/noaas-goes-19-satellite-now-operational-providing-critical-new-data-to-forecasters"
+  },
+  "GPSAPP": {
+    "title": "U.S. National Coordination Office · GPS timing applications",
+    "url": "https://archive.gps.gov/applications/timing/"
+  },
+  "GPSMOD": {
+    "title": "U.S. National Coordination Office · GPS modernization",
+    "url": "https://archive.gps.gov/systems/gps/modernization/"
   },
   "GSAT": {
     "title": "ISRO · GSAT-N2 mission and NSIL’s demand-driven procurement",
@@ -194,6 +206,10 @@
     "title": "NATO Communications and Information Agency · NSS6G partners",
     "url": "https://www.ncia.nato.int/newsroom/news/luxembourg-and-spain-join-nato-satcom-consortium"
   },
+  "NAVIC": {
+    "title": "Indian Space Research Organisation · Satellite navigation services",
+    "url": "https://www.isro.gov.in/Navigation.html"
+  },
   "NEX": {
     "title": "Viasat / Inmarsat · NexusWave maritime connectivity service",
     "url": "https://www.viasat.com/news/latest-news/maritime/2024/inmarsat-launches-nexuswave-a-game-changing-bonded-network-service-for-maritime-communications/"
@@ -201,6 +217,10 @@
   "NGA": {
     "title": "National Geospatial-Intelligence Agency · Products and services",
     "url": "https://www.nga.mil/resources/Products_%26_Services.html"
+  },
+  "NISTTIME": {
+    "title": "National Institute of Standards and Technology · Radio Station WWVB",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwvb"
   },
   "NRO": {
     "title": "National Reconnaissance Office · Mission partners and customers",
@@ -251,6 +271,10 @@
   "RSS": {
     "title": "Russian Satellite Communications Company · Operator and fleet profile",
     "url": "https://eng.rscc.ru/about/"
+  },
+  "RTX": {
+    "title": "Trimble Positioning Services · RTX correction services",
+    "url": "https://positioningservices.trimble.com/en/rtx"
   },
   "S1": {
     "title": "Satellite Industry Association · 2026 State of the Satellite Industry Report release",
@@ -640,6 +664,10 @@
   "VIA": {
     "title": "Viasat · ViaSat-3 fleet and service milestones",
     "url": "https://www.viasat.com/about/technology/satellite-fleet/viasat-3/"
+  },
+  "WAAS": {
+    "title": "Federal Aviation Administration · Wide Area Augmentation System",
+    "url": "https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/waas"
   },
   "WGS": {
     "title": "USSF Combat Forces Command · Wideband Global SATCOM fact sheet",
