@@ -1,0 +1,30 @@
+# Chapter 8. National security missions
+
+In December 2025 the U.S. Space Development Agency (SDA) awarded contracts for 72 Tracking Layer satellites. In October 2026 another announcement reported 84 satellites on orbit in the first tranche, or acquisition generation, of the agency’s Proliferated Warfighter Space Architecture (PWSA). The tempting subtraction, “12 more satellites than planned,” has no useful meaning. The 72 belonged to a third-generation purchase for a particular mission. The 84 counted first-generation spacecraft on orbit. Both announcements tell a reader something about military space acquisition. Neither number measures how much warning a user received. [@S12; @SDA; @S6]
+
+## 8.1 Which system carries which mission?
+
+| Mission in the briefing | Systems and organizations behind the name |
+| --------------------- | ------------------------------------------------------------- |
+| Military communications | Wideband Global SATCOM (WGS), where SATCOM means satellite communications, carries high-volume traffic for U.S. and partner users. The Mobile User Objective System serves narrowband mobile users. Advanced Extremely High Frequency (AEHF) provides protected communications. Evolved Strategic SATCOM is a modernization program for strategic users. Its 2025 award to Boeing covered the first two satellites. [@WGS; @MUOS; @AEHF; @ESS] |
+| Positioning, navigation, and timing | The U.S. Global Positioning System (GPS) supplies these services to military and civil users. GPS III identifies a spacecraft generation. The military code signal also requires compatible user equipment. [Chapter 6](06-navigation-and-timing.md#what-has-been-modernized) follows that distinction from a launch announcement to the receiver. [@S5; @GPSMOD] |
+| Reconnaissance and intelligence | The National Reconnaissance Office (NRO) develops, acquires, launches, and operates reconnaissance systems. The National Geospatial-Intelligence Agency (NGA) produces intelligence about features and activity in geographic context. An imagery credit can identify the collection provider while a second credit identifies the agency responsible for the analysis. [@NRO; @NGA] |
+| Environmental support | Cloud images and precipitation estimates help government users understand weather that affects transport and other activities. GOES, the Geostationary Operational Environmental Satellite series, serves civil forecasters as well. A military customer’s use of a forecast leaves the satellite’s civil operator, the National Oceanic and Atmospheric Administration, in charge of the spacecraft. [@GOES; @GPMPROD] |
+
+## 8.2 Missile warning and tracking across generations
+
+The Defense Support Program (DSP) used infrared observations for missile warning. Its successor, the Space Based Infrared System (SBIRS), continued that mission. Next Generation Overhead Persistent Infrared (Next Gen OPIR) names a modernization effort. Lockheed Martin identifies the geosynchronous portion of that program in its spacecraft portfolio. A reference to a successor establishes a design lineage. A retirement date for an individual spacecraft or an acceptance date for its replacement needs a separate record. [@S8; @S10]
+
+The PWSA Tracking Layer adds a different acquisition line in low Earth orbit. *Warning* refers to alerting users that an event has occurred. *Tracking* refers to following an object’s motion over time. In a briefing about the December 2025 contracts, Tracking Layer names the mission of the spacecraft being bought. In the same architecture the Transport Layer moves information between users and systems. A transport satellite can contribute to a warning service without carrying the sensor that observed the event. [@S12; @S6; @SDA]
+
+## 8.3 Space domain awareness and attribution
+
+Space domain awareness is the effort to understand objects, activity, and conditions in space. The initials **SDA** can mean either that activity or the Space Development Agency. Consider the Oracle family of cislunar research projects. The U.S. Air Force Research Laboratory described the family’s awareness research in December 2023. In May 2025 it reported a propulsion test for Oracle-M. A faculty member can identify the laboratory, the research objective, and the completed test. Calling this an operational surveillance service would require evidence of a later milestone. [@S40; @S41]
+
+The U.S. Defense Intelligence Agency’s 2022 assessment groups counterspace capabilities into categories that include electronic interference, directed energy, cyber activity, and physical attacks. These are ways an analyst might classify a reported event. An interruption observed by a customer establishes a loss of service. Identifying its cause, attributing it to an actor, and judging intent are separate findings with different evidentiary requirements. The same standard applies when assessing U.S., Chinese, or other national programs. [@DIA]
+
+## 8.4 What does an allied agreement provide?
+
+Space Norway’s Arctic Satellite Broadband Mission carried U.S. Enhanced Polar System–Recapitalization payloads. The two host spacecraft launched in August 2024. The U.S. Space Force reported operational acceptance of the payloads in 2026. Norway’s role as host and the United States’ role in accepting its protected communications payloads explain why both countries appear in the same announcement. A user seeking service would also need to establish its access rights. [@EPS]
+
+Access can be contractual as well. The U.S. Space Force’s April 2024 Commercial Space Strategy described arranging access to commercial capability before a crisis. Resilience in that discussion means sustaining or restoring a service that users depend on. Deterrence concerns another actor’s judgment about the likely value and consequences of disrupting it. The policy documents an intention to strengthen continuity. Evidence that service continued through a particular interruption, or that another government changed its decision, would answer different questions. [@S49; @DIA]
