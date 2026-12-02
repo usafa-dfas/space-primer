@@ -2,14 +2,14 @@
 
 A survey based on public sources covering space organizations, technologies, missions, services, and policy for military astronautics faculty. The reader knows astronautical engineering and wants to recognize the names in a briefing, understand who does what, and ask a better follow-up question.
 
-The current edition contains **Chapter 1, The current space landscape**, **Chapter 2, The organizations behind the names**, and **Chapter 5, Communications systems and operators**. Their evidence cutoff is **December 1, 2026**. The approved plan covers 42 chapters, including a dedicated cislunar and national security part. The remaining chapters are planned work.
+The current edition contains **Chapter 1, The current space landscape**, **Chapter 2, The organizations behind the names**, **Chapter 3, Program names, acronyms and institutional language**, and **Chapter 5, Communications systems and operators**. Their evidence cutoff is **December 1, 2026**. The approved plan covers 42 chapters, including a dedicated cislunar and national security part. The remaining chapters are planned work.
 
 ## Start here
 
 | To do this | Open this file |
 |---|---|
 | Read the exact faculty draft that preceded this repo | [December review PDF](review/2026-12-01/Space_Primer_Chapters_2_and_5.pdf) or [editable review copy](review/2026-12-01/Space_Primer_Chapters_2_and_5.docx) |
-| Make a manuscript change | [Chapter 1](chapters/01-current-space-landscape.md), [Chapter 2](chapters/02-organizations.md), [Chapter 5](chapters/05-communications.md), or [faculty discussion prompts](appendices/faculty-discussion.md) |
+| Make a manuscript change | [Chapter 1](chapters/01-current-space-landscape.md), [Chapter 2](chapters/02-organizations.md), [Chapter 3](chapters/03-program-names.md), [Chapter 5](chapters/05-communications.md), or [faculty discussion prompts](appendices/faculty-discussion.md) |
 | Find the scope of the next chapter | [Approved contents and editorial plan](planning/contents.md) |
 | Look up a publication or record an organization, mission, or system | [Source catalog](data/sources.json) and [coverage register](data/coverage.csv) |
 | See the approved sample’s tone, depth, and format | [Sample PDF](sample/Space_Primer_Sample.pdf), [Word copy](sample/Space_Primer_Sample.docx), and [original sample sources](sample/Space_Primer_Sample_Source.zip) |
