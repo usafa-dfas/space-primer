@@ -72,6 +72,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<link rel="stylesheet" href="terms.css">
 </head>
 
 <body class="nav-sidebar floating quarto-light">
@@ -199,7 +200,28 @@ ul.task-list li input[type="checkbox"] {
   </li>
     </ul>
     </div>
-</nav>
+<div class="quarto-sidebar-footer"><div class="sidebar-footer-item">
+<div class="term-legend">
+<strong>Term colors</strong>
+<ul>
+<li class="term-us-government">
+U.S. government / military
+</li>
+<li class="term-us-industry">
+U.S. industry
+</li>
+<li class="term-allied">
+Allied government / industry
+</li>
+<li class="term-china-russia">
+China / Russia
+</li>
+<li class="term-other">
+Other
+</li>
+</ul>
+</div>
+</div></div></nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -207,10 +229,12 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#landsat-and-nisar-see-different-changes" id="toc-landsat-and-nisar-see-different-changes" class="nav-link active" data-scroll-target="#landsat-and-nisar-see-different-changes">7.1 Landsat and NISAR see different changes</a></li>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#landsat-and-nisar-see-different-changes" id="toc-landsat-and-nisar-see-different-changes" class="nav-link" data-scroll-target="#landsat-and-nisar-see-different-changes">7.1 Landsat and <strong>NISAR</strong> see different changes</a></li>
   <li><a href="#weather-and-climate-products" id="toc-weather-and-climate-products" class="nav-link" data-scroll-target="#weather-and-climate-products">7.2 Weather and climate products</a></li>
   <li><a href="#three-measurements-a-picture-cannot-convey" id="toc-three-measurements-a-picture-cannot-convey" class="nav-link" data-scroll-target="#three-measurements-a-picture-cannot-convey">7.3 Three measurements a picture cannot convey</a></li>
   <li><a href="#reading-the-credit-line-on-an-image" id="toc-reading-the-credit-line-on-an-image" class="nav-link" data-scroll-target="#reading-the-credit-line-on-an-image">7.4 Reading the credit line on an image</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
   </ul>
 </nav>
     </div>
@@ -236,24 +260,29 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><span id="lookup-planetscope"></span></p>
-<p>After a flood, a county may receive a map bearing three dates. One marks the satellite observation, one the processing run, and one the map’s release. For a road that reopened this morning, the first date matters most. Planet, a commercial imagery provider, publishes an example that derives water extent from PlanetScope imagery. The spacecraft recorded reflected light. Someone on the ground selected a scene, identified water in it, and turned that result into a map. A road-closure decision also needs local information about the road. One delivered map thus draws on several kinds of evidence. <a href="https://github.com/planetlabs/notebooks/blob/00efd9e7acdcad32b9948456044a156ace90a213/jupyter-notebooks/use_cases/calculate_water_extent_analysis_ready_planetscope/calculate_water_extent_analysis_ready_planetscope.ipynb">[108]</a></p>
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>Earth observation connects an instrument reading to a decision on the ground. Land imagers, weather satellites and atmospheric sounders can observe the same region and produce very different evidence. A flood map illustrates the importance of knowing who collected a measurement, when it was made, and how an analyst turned it into a product.</p>
+<p><span id="lookup-planet-labs"></span></p>
+<p>A county evaluating a flooded road needs the observation time as well as the map’s release date. <a href="name-index.html#term-planet-labs" class="term-us-industry" title="U.S. industry"><strong>Planet</strong></a>’s example of mapping water extent from <a href="name-index.html#term-planetscope" class="term-us-industry" title="U.S. industry"><strong>PlanetScope</strong></a> imagery shows why. The satellite records reflected light. On the ground an analyst selects a scene and identifies water. Only local information can establish whether the road has since reopened. <a href="https://github.com/planetlabs/notebooks/blob/00efd9e7acdcad32b9948456044a156ace90a213/jupyter-notebooks/use_cases/calculate_water_extent_analysis_ready_planetscope/calculate_water_extent_analysis_ready_planetscope.ipynb">[109]</a></p>
+</section>
 <section id="landsat-and-nisar-see-different-changes" class="level2">
-<h2 class="anchored" data-anchor-id="landsat-and-nisar-see-different-changes">7.1 Landsat and NISAR see different changes</h2>
+<h2 class="anchored" data-anchor-id="landsat-and-nisar-see-different-changes">7.1 Landsat and <a href="name-index.html#term-nisar" class="term-other" title="Other"><strong>NISAR</strong></a> see different changes</h2>
 <p><span id="lookup-nisar"></span></p>
-<p><span id="lookup-landsat-9"></span></p>
-<p>Landsat 9 carries the Operational Land Imager 2 (OLI-2) and the Thermal Infrared Sensor 2 (TIRS-2). A researcher following an irrigated field can examine reflected light for changes in vegetation and thermal observations for changes in surface temperature. The U.S. National Aeronautics and Space Administration (NASA) was responsible for the space segment and launch. The U.S. Geological Survey (USGS) operates the satellite and archives and distributes the observations. For a researcher comparing growing seasons, the public archive and the consistency of the record matter as much as the newest scene. <a href="https://pubs.usgs.gov/fs/2019/3008/fs20193008.pdf#page=1">[24]</a></p>
-<p>NASA and the Indian Space Research Organisation (ISRO) took a different approach with the NASA–ISRO Synthetic Aperture Radar mission (NISAR). Its instruments transmit radio waves and measure the returns. NASA supplied the L-band radar and ISRO supplied the S-band radar. Those letters identify frequency bands. Repeated observations can reveal movement of land or ice, including in areas obscured by clouds. The mission launched in 2025 and began routine science in January 2026. A change map made from two passes describes the interval between them. The time it took to release the map is a separate question. <a href="https://science.nasa.gov/mission/nisar/mission-overview/">[54]</a></p>
+<p><span id="lookup-operational-land-imager-2"></span></p>
+<p>Land managers need consistent observations of the same ground across seasons. <a href="name-index.html#term-landsat-9" class="term-us-government" title="U.S. government / military"><strong>Landsat 9</strong></a> follows a near-polar orbit roughly 705 km above Earth and repeats its ground track every 16 days. It carries the <a href="name-index.html#term-operational-land-imager-2" class="term-us-government" title="U.S. government / military"><strong>Operational Land Imager 2</strong></a> (<a href="name-index.html#term-operational-land-imager-2" class="term-us-government" title="U.S. government / military"><strong>OLI-2</strong></a>) and the <a href="name-index.html#term-thermal-infrared-sensor-2" class="term-us-government" title="U.S. government / military"><strong>Thermal Infrared Sensor 2</strong></a> (<a href="name-index.html#term-thermal-infrared-sensor-2" class="term-us-government" title="U.S. government / military"><strong>TIRS-2</strong></a>). A researcher following an irrigated field can examine reflected light for changes in vegetation and thermal observations for changes in surface temperature. The U.S. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>National Aeronautics and Space Administration</strong></a> (<a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a>) was responsible for the space segment and launch. The <a href="name-index.html#term-u-s-geological-survey" class="term-us-government" title="U.S. government / military"><strong>U.S. Geological Survey</strong></a> (<a href="name-index.html#term-u-s-geological-survey" class="term-us-government" title="U.S. government / military"><strong>USGS</strong></a>) operates the satellite and archives and distributes the observations. For a researcher comparing growing seasons, the public archive and the consistency of the record matter as much as the newest scene. <a href="https://pubs.usgs.gov/fs/2019/3008/fs20193008.pdf#page=1">[24]</a></p>
+<p><a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a> and the <a href="name-index.html#term-indian-space-research--12cdb0f" class="term-other" title="Other"><strong>Indian Space Research Organisation</strong></a> (<a href="name-index.html#term-indian-space-research--12cdb0f" class="term-other" title="Other"><strong>ISRO</strong></a>) took a different approach with the <a href="name-index.html#term-nisar" class="term-other" title="Other"><strong>NASA–ISRO Synthetic Aperture Radar</strong></a> mission (<a href="name-index.html#term-nisar" class="term-other" title="Other"><strong>NISAR</strong></a>). From an orbit about 747 km above Earth, <a href="name-index.html#term-nisar" class="term-other" title="Other"><strong>NISAR</strong></a> observes a given ground track on a 12-day repeat cycle. Its instruments transmit radio waves and measure the returns. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a> supplied the L-band radar and <a href="name-index.html#term-indian-space-research--12cdb0f" class="term-other" title="Other"><strong>ISRO</strong></a> supplied the S-band radar. Those letters identify frequency bands. Repeated observations can reveal movement of land or ice, including in areas obscured by clouds. The mission launched in 2025 and began routine science in January 2026. A change map made from two passes describes the interval between them. The time it took to release the map is a separate question. <a href="https://science.nasa.gov/mission/nisar/mission-overview/">[54]</a></p>
 </section>
 <section id="weather-and-climate-products" class="level2">
 <h2 class="anchored" data-anchor-id="weather-and-climate-products">7.2 Weather and climate products</h2>
 <p><span id="lookup-fengyun"></span></p>
-<p>A forecaster following a developing storm needs frequent views of the same region. The U.S. National Oceanic and Atmospheric Administration (NOAA) assigned GOES-19 to the GOES East role on April 7, 2025. GOES means Geostationary Operational Environmental Satellite. Visible and infrared observations let forecasters follow clouds over successive images. In Europe, the European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT) operates Meteosat spacecraft developed with the European Space Agency. In China, Fengyun names a meteorological satellite family. These names identify the systems behind products that may appear together on a weather desk. <a href="https://www.noaa.gov/news-release/noaas-goes-19-satellite-now-operational-providing-critical-new-data-to-forecasters">[14]</a> <a href="https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/meteosat_third_generation/MTG-I2_completes_Europe_s_latest_weather_trio">[51]</a> <a href="https://english.www.gov.cn/archive/whitepaper/202201/28/content_WS61f35b3dc6d09c94e48a467a.html">[103]</a></p>
+<p>A forecaster following a developing storm needs frequent views of the same region. <a href="name-index.html#term-goes-19" class="term-us-government" title="U.S. government / military"><strong>GOES-19</strong></a>, a <a href="name-index.html#term-geostationary-operatio-74681b4" class="term-us-government" title="U.S. government / military"><strong>Geostationary Operational Environmental Satellite</strong></a> operated by the U.S. <a href="name-index.html#term-national-oceanic-and-a-668c4fe" class="term-us-government" title="U.S. government / military"><strong>National Oceanic and Atmospheric Administration</strong></a> (<a href="name-index.html#term-national-oceanic-and-a-668c4fe" class="term-us-government" title="U.S. government / military"><strong>NOAA</strong></a>), observes from roughly 35,800 km above the equator. Its fixed view lets forecasters follow cloud movement in successive visible and infrared images. In Europe, the <a href="name-index.html#term-eumetsat" class="term-allied" title="Allied government / industry"><strong>European Organisation for the Exploitation of Meteorological Satellites</strong></a> (<a href="name-index.html#term-eumetsat" class="term-allied" title="Allied government / industry"><strong>EUMETSAT</strong></a>) operates Meteosat spacecraft developed with the <a href="name-index.html#term-european-space-agency" class="term-allied" title="Allied government / industry"><strong>European Space Agency</strong></a>. In China, <a href="name-index.html#term-fengyun" class="term-china-russia" title="China / Russia"><strong>Fengyun</strong></a> names a meteorological satellite family. These names identify the systems behind products that may appear together on a weather desk. <a href="https://www.noaa.gov/news-release/noaas-goes-19-satellite-now-operational-providing-critical-new-data-to-forecasters">[14]</a> <a href="https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/meteosat_third_generation/MTG-I2_completes_Europe_s_latest_weather_trio">[51]</a> <a href="https://english.www.gov.cn/archive/whitepaper/202201/28/content_WS61f35b3dc6d09c94e48a467a.html">[104]</a></p>
 <p><span id="lookup-global-precipitation-measurement"></span></p>
-<p>Global Precipitation Measurement (GPM), a U.S.–Japanese mission and international observing effort, draws on multiple satellites. Passive microwave instruments measure naturally emitted radiation that helps scientists estimate rain and snow. NASA distributes both near-real-time precipitation products and climate-oriented products that use more complete supporting data. A flood forecaster may value an early estimate. Someone studying a long-term rainfall trend may prefer a later, consistently processed record. Both can cite GPM and still be using different products. <a href="https://registry.opendata.aws/nasa-gpm/">[109]</a></p>
+<p><a href="name-index.html#term-global-precipitation-m-b908140" class="term-other" title="Other"><strong>Global Precipitation Measurement</strong></a> (<a href="name-index.html#term-global-precipitation-m-b908140" class="term-other" title="Other"><strong>GPM</strong></a>), a U.S.–Japanese mission and international observing effort, draws on multiple satellites. Passive microwave instruments measure naturally emitted radiation that helps scientists estimate rain and snow. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a> distributes both near-real-time precipitation products and climate-oriented products that use more complete supporting data. A flood forecaster may value an early estimate. Someone studying a long-term rainfall trend may prefer a later, consistently processed record. Both can cite <a href="name-index.html#term-global-precipitation-m-b908140" class="term-other" title="Other"><strong>GPM</strong></a> and still be using different products. <a href="https://registry.opendata.aws/nasa-gpm/">[110]</a></p>
 </section>
 <section id="three-measurements-a-picture-cannot-convey" class="level2">
 <h2 class="anchored" data-anchor-id="three-measurements-a-picture-cannot-convey">7.3 Three measurements a picture cannot convey</h2>
+<p>A mineral map, an atmospheric profile and a vessel report can all appear as layers on a geographic display. Their evidence comes from different sources. The inputs are reflected sunlight, the bending of a radio signal, or information broadcast by a vessel.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -263,16 +292,16 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><span id="lookup-earth-surface-mineral-dust-source-investigation">Earth Surface Mineral Dust Source Investigation (EMIT)</span></td>
-<td>NASA’s instrument on the International Space Station measures many adjacent spectral bands. Comparing those spectra with laboratory references lets researchers map surface minerals in dust-producing regions. The mineral identification and its uncertainty are derived products. <a href="https://github.com/nasa/EMIT-Data-Resources/tree/2ae671f128031f7c1c7f97c286294d7655c92ea2">[110]</a></td>
+<td><span id="lookup-earth-surface-mineral-dust-source-investigation"><a href="name-index.html#term-earth-surface-mineral--b929506" class="term-us-government" title="U.S. government / military"><strong>Earth Surface Mineral Dust Source Investigation</strong></a> (<a href="name-index.html#term-earth-surface-mineral--b929506" class="term-us-government" title="U.S. government / military"><strong>EMIT</strong></a>)</span></td>
+<td><a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a>’s instrument on the <a href="name-index.html#term-international-space-station" class="term-other" title="Other"><strong>International Space Station</strong></a> measures many adjacent spectral bands. Comparing those spectra with laboratory references lets researchers map surface minerals in dust-producing regions. The mineral identification and its uncertainty are derived products. <a href="https://github.com/nasa/EMIT-Data-Resources/tree/2ae671f128031f7c1c7f97c286294d7655c92ea2">[111]</a></td>
 </tr>
 <tr class="even">
-<td><span id="lookup-global-navigation-satellite-system-radio-occultation">Global navigation satellite system radio occultation (GNSS-RO)</span></td>
-<td>A receiver observes how the atmosphere bends a navigation satellite’s signal as it passes near Earth’s limb. The Earth Radio Occultation archive includes vertical profiles of atmospheric properties, indexed by mission and processing center. The useful observation here is a profile through the atmosphere. <a href="https://github.com/gnss-ro/aws-opendata">[111]</a></td>
+<td><span id="lookup-global-navigation-satellite-system-radio-occultation"><a href="name-index.html#term-global-navigation-sate-5843808" class="term-other" title="Other"><strong>Global navigation satellite system radio occultation</strong></a> (<a href="name-index.html#term-global-navigation-sate-5843808" class="term-other" title="Other"><strong>GNSS-RO</strong></a>)</span></td>
+<td>A receiver observes how the atmosphere bends a navigation satellite’s signal as it passes near Earth’s limb. The Earth Radio Occultation archive includes vertical profiles of atmospheric properties, indexed by mission and processing center. The useful observation here is a profile through the atmosphere. <a href="https://github.com/gnss-ro/aws-opendata">[112]</a></td>
 </tr>
 <tr class="odd">
-<td><span id="lookup-automatic-identification-system">Automatic Identification System (AIS)</span></td>
-<td>Equipped vessels broadcast identification, position, and voyage information by radio. A satellite receiver can collect these transmissions for maritime monitoring. A point on the resulting map is a report from a transmitter. Establishing the presence of an unreported vessel would require another observation. <a href="https://www.navcen.uscg.gov/automatic-identification-system-overview">[112]</a></td>
+<td><span id="lookup-automatic-identification-system"><a href="name-index.html#term-automatic-identificati-f9c3cb1" class="term-other" title="Other"><strong>Automatic Identification System</strong></a> (<a href="name-index.html#term-automatic-identificati-f9c3cb1" class="term-other" title="Other"><strong>AIS</strong></a>)</span></td>
+<td>Equipped vessels broadcast identification, position, and voyage information by radio. A satellite receiver can collect these transmissions for maritime monitoring. A point on the resulting map is a report from a transmitter. Establishing the presence of an unreported vessel would require another observation. <a href="https://www.navcen.uscg.gov/automatic-identification-system-overview">[113]</a></td>
 </tr>
 </tbody>
 </table>
@@ -280,7 +309,11 @@ ul.task-list li input[type="checkbox"] {
 <section id="reading-the-credit-line-on-an-image" class="level2">
 <h2 class="anchored" data-anchor-id="reading-the-credit-line-on-an-image">7.4 Reading the credit line on an image</h2>
 <p><span id="lookup-vantor"></span></p>
-<p>A map credited to USGS may use data from a spacecraft whose development NASA managed. A PlanetScope scene may come with a commercial license, while a water-extent layer derived from the scene also reflects its analyst’s choices. Vantor, the name adopted by Maxar Intelligence in October 2025, is associated with WorldView imagery and spatial intelligence products. The name change matters when comparing a recent product with an older contract. For any of these cases, record the collection provider, the observation time, and the author of the interpretation. Those three details tell a later reader whom to ask about the measurement, its currency, or the conclusion drawn from it. <a href="https://pubs.usgs.gov/fs/2019/3008/fs20193008.pdf#page=1">[24]</a> <a href="https://github.com/planetlabs/notebooks/blob/00efd9e7acdcad32b9948456044a156ace90a213/jupyter-notebooks/use_cases/calculate_water_extent_analysis_ready_planetscope/calculate_water_extent_analysis_ready_planetscope.ipynb">[108]</a> <a href="https://vantor.com/blog/vantor-rebrands-from-maxar-intelligence-unveils-ai-powered-platform/">[113]</a></p>
+<p>A map credited to <a href="name-index.html#term-u-s-geological-survey" class="term-us-government" title="U.S. government / military"><strong>USGS</strong></a> may use data from a spacecraft whose development <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a> managed. A <a href="name-index.html#term-planetscope" class="term-us-industry" title="U.S. industry"><strong>PlanetScope</strong></a> scene may come with a commercial license, while a water-extent layer derived from the scene also reflects its analyst’s choices. <a href="name-index.html#term-vantor" class="term-us-industry" title="U.S. industry"><strong>Vantor</strong></a>, the name adopted by <a href="name-index.html#term-vantor" class="term-us-industry" title="U.S. industry"><strong>Maxar Intelligence</strong></a> in October 2025, is associated with WorldView imagery and spatial intelligence products. The name change matters when comparing a recent product with an older contract. The contract and the image metadata together identify what the provider promised and what was delivered. <a href="https://pubs.usgs.gov/fs/2019/3008/fs20193008.pdf#page=1">[24]</a> <a href="https://github.com/planetlabs/notebooks/blob/00efd9e7acdcad32b9948456044a156ace90a213/jupyter-notebooks/use_cases/calculate_water_extent_analysis_ready_planetscope/calculate_water_extent_analysis_ready_planetscope.ipynb">[109]</a> <a href="https://vantor.com/blog/vantor-rebrands-from-maxar-intelligence-unveils-ai-powered-platform/">[114]</a></p>
+</section>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>An image can document light reflected from a surface, radar can reveal movement between passes, and a navigation signal can yield an atmospheric profile. Each product has an observation time, a processing history and a responsible producer. Those details determine whether it can answer a forecaster’s immediate question or support a long-term comparison.</p>
 
 
 </section>

@@ -1,0 +1,10 @@
+.term-us-government, a.term-us-government:visited, .term-us-government a {color: #174C95; font-weight: 700}
+.term-us-industry, a.term-us-industry:visited, .term-us-industry a {color: #176633; font-weight: 700}
+.term-allied, a.term-allied:visited, .term-allied a {color: #69348A; font-weight: 700}
+.term-china-russia, a.term-china-russia:visited, .term-china-russia a {color: #A02929; font-weight: 700}
+.term-other, a.term-other:visited, .term-other a {color: #000000; font-weight: 700}
+.term-legend { margin: 1rem 0; padding: .75rem 0; border-top: 1px solid #ccc; font-size: .85rem; text-align: left }
+.term-legend ul { list-style: none; padding: 0; margin: .35rem 0 0 }
+.term-legend li { margin: .15rem 0 }
+a[class*="term-"] { text-decoration: none }
+a[class*="term-"]:hover, a[class*="term-"]:focus-visible { text-decoration: underline }
