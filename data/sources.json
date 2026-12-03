@@ -1397,5 +1397,105 @@
     "title": "Vast · Haven commercial space station program",
     "url": "https://www.vastspace.com/haven-1",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LMPLAT": {
+    "title": "Lockheed Martin · Satellite platforms portfolio",
+    "url": "https://www.lockheedmartin.com/en-us/products/satellite-platforms.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "BOEPLAT": {
+    "title": "Boeing · 702 satellite family",
+    "url": "https://www.boeing.com/space/boeing-satellite-family",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AIRPLAT": {
+    "title": "Airbus · Eurostar telecommunications satellites",
+    "url": "https://www.airbus.com/en/products-services/space/telecom/eurostar",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ONESAT": {
+    "title": "Airbus · OneSat reconfigurable satellites",
+    "url": "https://www.airbus.com/en/products-services/space/telecom/onesat",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NGPLAT": {
+    "title": "Northrop Grumman · GEOStar satellites",
+    "url": "https://www.northropgrumman.com/space/geostar-satellites",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACEBUS": {
+    "title": "ESA · Spacebus Neo",
+    "url": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Spacebus_Neo",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GALIND": {
+    "title": "ESA · Galileo industrial partners",
+    "url": "https://www.esa.int/Applications/Satellite_navigation/Galileo",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ONEWEBMAKE": {
+    "title": "Airbus · OneWeb satellites",
+    "url": "https://www.airbus.com/en/products-services/space/telecom/oneweb",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DFH": {
+    "title": "China Academy of Space Technology · Spacecraft products",
+    "url": "https://www.cast.cn/english/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SAST": {
+    "title": "Shanghai Academy of Spaceflight Technology · Institutional and product information",
+    "url": "https://www.sast.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "IAMCAS": {
+    "title": "Innovation Academy for Microsatellites, Chinese Academy of Sciences",
+    "url": "https://english.microsate.cas.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISROBUS": {
+    "title": "ISRO · U R Rao Satellite Centre",
+    "url": "https://www.isro.gov.in/URSC.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DS2000": {
+    "title": "Mitsubishi Electric · DS2000 satellite platform",
+    "url": "https://www.mitsubishielectric.com/bu/space/satellite/platform/ds2000.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RESH": {
+    "title": "Reshetnev · Spacecraft manufacturer",
+    "url": "https://www.iss-reshetnev.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "BCT": {
+    "title": "Blue Canyon Technologies · Spacecraft platforms",
+    "url": "https://www.bluecanyontech.com/spacecraft",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "YORK": {
+    "title": "York Space Systems · Spacecraft and mission capabilities",
+    "url": "https://www.yorkspacesystems.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RKLBSPACE": {
+    "title": "Rocket Lab · Space systems",
+    "url": "https://www.rocketlabusa.com/space-systems/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GOM": {
+    "title": "GomSpace · Nanosatellite platforms and products",
+    "url": "https://gomspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AAC": {
+    "title": "AAC Clyde Space · Spacecraft and mission products",
+    "url": "https://www.aac-clyde.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CUBESPEC": {
+    "title": "Cal Poly CubeSat Laboratory · CubeSat Design Specification",
+    "url": "https://www.cubesat.org/cubesatinfo",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

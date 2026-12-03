@@ -92,6 +92,12 @@ Boeing manufactures O3b mPOWER spacecraft for SES and also supplies military sys
 
 Choose one company operating across several sectors and trace its role in each. Does it supply a component, build a spacecraft, operate a network or sell a processed service? Which capability remains with the customer if the industrial provider changes? This comparison helps connect the institutional survey to the mission chapters without repeating a company history in each one.
 
+## Manufacturers and platform portfolios {#discussion-manufacturing}
+
+Chapter 10 connects manufacturers, platform families and operators. Compare a large configurable GEO platform, spacecraft manufactured for the producer's own broadband network, and an agency constellation bought from multiple suppliers. Which party integrates the payload, accepts each spacecraft and sustains the service? How does repeated production change the value of configuration control and supplier continuity? [@BOEPLAT; @SX; @S6]
+
+For CAPSTONE, distinguish Advanced Space's mission role, Tyvak's spacecraft and Rocket Lab's launch and transfer contribution. What error would result from assigning the launch provider's spacecraft brand to every payload it carries? A useful industrial account follows the actual workshare. [@CAPSTONE]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

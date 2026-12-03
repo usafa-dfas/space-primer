@@ -73,7 +73,9 @@ Ku-band has an extensive terminal and service ecosystem spanning television dist
 
 ## K-, Ka-, Q/V- and W-band {#spectrum-ka-higher}
 
-Higher microwave frequencies support substantial bandwidth and narrow beams, but bring stronger concerns about rain attenuation, atmospheric absorption and pointing. Operators use suitable modulation and coding, power management, gateway diversity and network design to meet availability goals. The amount of spectrum assigned and reused matters alongside frequency; a higher carrier frequency alone does not establish a higher delivered data rate. [@ESABANDS]
+Higher microwave frequencies support substantial bandwidth and narrow beams, but bring stronger concerns about rain attenuation, atmospheric absorption and pointing. Operators use suitable modulation and coding, power management, gateway diversity and network design to meet availability goals. Reconfigurable payload and platform offerings such as Boeing 702X and Airbus OneSat connect frequency planning to an operator’s changing coverage needs; supported hardware and authorizations still bound that flexibility. [@BOEPLAT; @ONESAT]
+
+The amount of spectrum assigned and reused matters alongside frequency; a higher carrier frequency alone does not establish a higher delivered data rate. [@ESABANDS]
 
 | Band or designation | Nominal range or common convention | Significant uses and examples |
 |---|---|---|
