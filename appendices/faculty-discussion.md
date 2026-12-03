@@ -1,17 +1,101 @@
 # Questions for faculty discussion
 
-## What does it mean for an ally to have access?
+## Overview
 
-Compare the United Kingdom’s Skynet, U.S. Enhanced Polar System–Recapitalization (EPS-R) payloads aboard Norwegian spacecraft, and the North Atlantic Treaty Organization’s sixth-generation satellite communications service arrangement (NSS6G). In the first case, a national program includes contracts for hardware and service delivery. In the second, host and payload have distinct sponsors. In the third, the alliance obtains national capacity. Which party could speak authoritatively about a spacecraft delivery, an accepted payload or the availability of service under an agreement? [@UK; @EPS; @NATO]
+A useful discussion of space programs connects capabilities to institutions, users and evidence. The chapters provide a survey of the major sectors; this guide identifies the comparisons that reveal whether a reader understands how those sectors fit together. It is organized around the manuscript's subjects and recurring judgments, rather than around isolated launch events. The questions support faculty conversation, briefing preparation and editorial review. They do not require subsystem design or numerical sizing.
 
-## Which numbers belong on the same slide?
+The common standard is a defensible explanation: identify the mission, distinguish the responsible parties, describe the capability available at the edition cutoff and explain why it matters. Use the chapter profiles and source catalog to separate established service from a demonstration, funded development or announced ambition. A good answer can acknowledge uncertainty while still explaining the architecture.
 
-SES, the Luxembourg-based operator named for Société Européenne des Satellites, reported that three satellites for its O3b mPOWER broadband network launched in one September flight. SpaceX reported 13.6 million consumer service lines at quarter end. China’s Ministry of Industry and Information Technology (MIIT) reported 256 Qianfan satellites in September. The European Commission described a planned main constellation of 348. If a colleague wants to compare commercial reach, what evidence about geography, availability and paying customers would make a comparison defensible? [@SES; @SX; @SXDEF; @QF; @EU26]
+## Interpreting the space landscape {#discussion-landscape}
 
-## Does a recognizable name identify the customer?
+Chapter 1 distinguishes the volume of activity from its strategic significance. A large broadband fleet, a small set of navigation satellites and one uniquely capable science observatory cannot be ranked meaningfully by spacecraft count alone. Industry revenue, launch mass, customers served and mission continuity each describe a different part of the landscape. [@S1; @S5; @WEBBM]
 
-Boeing supplied the last O3b mPOWER satellites to SES and holds military spacecraft contracts. Intelsat General Communications received a Protected Tactical SATCOM – Global (PTS-G) satellite communications contract after SES purchased Intelsat. MDA Space supplied Canadian robotics and builds spacecraft for Telesat. For each, which name would you use to look up the latest evidence of service to the end user? [@BOE; @MUOS; @PTSG; @S26; @CAN; @MDA]
+Which measures would make sense for comparing commercial communications, Earth observation and national-security programs? Where would market revenue omit a capability whose importance is primarily public or strategic? How would the assessment change if the question concerned industrial capacity, operational dependence or freedom of action during disruption?
+
+A strong discussion should distinguish the space segment from launch, terminals, ground networks and downstream services. It should also recognize national ecosystems outside the United States and China. Europe, Japan, India and other participants contribute capabilities whose significance may lie in a specialized service or international partnership rather than the largest fleet.
+
+## Institutions, ownership and operating authority {#discussion-institutions}
+
+Chapter 2 separates mission sponsors, acquisition organizations, manufacturers, operators, regulators and end users. These roles can be held by different entities even when a program has one familiar name. The United States Space Force is a military service; United States Space Command is a combatant command. A commercial spacecraft manufacturer does not automatically control the service delivered by its customer. [@S3; @S8; @S50]
+
+For a selected program, who sets the requirement, owns the hardware, operates the spacecraft, authorizes user access and controls the data or network? Which organization would be authoritative about a contract award, operational acceptance or service interruption? When a company changes ownership or a command changes its name, which responsibilities actually move?
+
+Use Combat Forces Command and its former Space Operations Command name to discuss why a reference needs both current identities and searchable historical terms. Then compare a public mission purchased as hardware with a government mission purchased as a commercial service. The point is to identify authority and dependence, not to assume that one contractual model fits every mission. [@CFC; @S49]
+
+## Names, milestones and comparable evidence {#discussion-evidence}
+
+Chapter 3 treats names and milestones as evidence that needs interpretation. A program can retain its name through several generations; a spacecraft can launch before its payload is accepted; a company can report subscriptions rather than people or terminals. A source's date, counting unit and scope are part of the claim. [@SXDEF; @GPSMOD; @S6]
+
+### Which numbers belong on the same slide?
+
+SES reported a three-spacecraft O3b mPOWER launch, SpaceX reported 13.6 million consumer service lines at the end of the third quarter of 2026, China's Ministry of Industry and Information Technology reported 256 Qianfan spacecraft in September, and the European Commission described a planned 348-spacecraft main constellation for IRIS². These are respectively deployment, customer-account, fleet and design measures. [@SES; @SX; @SXDEF; @QF; @EU26]
+
+What additional evidence would make a comparison of operational reach defensible? How would geography, service authorization, capacity, user terminals and commissioning change the interpretation? A useful briefing should label the quantities separately instead of letting one impressive number stand for every aspect of capability.
+
+## Architecture and dependence {#discussion-architecture}
+
+Chapter 4 explains why an architecture is more than its spacecraft. Proliferation, distributed payloads, hosted instruments, optical crosslinks and multi-orbit service can change failure modes and acquisition practices. They can also create dependence on shared gateways, software, industrial suppliers or user terminals. [@S6; @S23; @S49]
+
+Compare a large GEO communications spacecraft, a proliferated LEO network and a mixed-orbit service. Which functions are distributed, and which remain concentrated? What evidence would establish that a new terminal or crosslink capability is usable by an operational customer? Does rapid spacecraft replenishment address the most consequential bottleneck in each architecture?
+
+The orbit and spectrum appendices help bound these questions. Lower altitude changes propagation and geometry; it does not automatically provide continuous service. A different frequency can change link characteristics without changing ownership, access policy or ground-network vulnerability.
+
+## Communications services and allied access {#discussion-communications}
+
+Chapter 5 surveys consumer broadband, managed enterprise capacity, mobility, military communications and relay services. Starlink, OneWeb, O3b mPOWER and ViaSat-3 serve overlapping markets through different orbit, capacity and distribution arrangements. A comparison should begin with the user's need and operating geography. [@SX; @EUT; @SES; @VIA]
+
+What makes O3b mPOWER's MEO service significant for a customer that also has access to LEO and GEO networks? Which differences concern latency, capacity placement, terminal operation or managed-service support? Where do national licensing and available gateways limit an otherwise global-looking constellation?
+
+### What does it mean for an ally to have access?
+
+Compare the United Kingdom's Skynet, U.S. Enhanced Polar System–Recapitalization payloads hosted on Norwegian spacecraft, and the North Atlantic Treaty Organization's sixth-generation satellite communications service arrangement. One involves a national program, another separates spacecraft host from payload sponsor, and another provides access to participating nations' capacity. [@UK; @EPS; @NATO]
+
+Which party can allocate service, attest to payload acceptance or describe access during competing demands? The phrase “allied satellite” is insufficient unless the discussion explains ownership, control and the agreement connecting the user to the capability.
+
+## Navigation and trustworthy time {#discussion-navigation}
+
+Chapter 6 distinguishes global constellations, regional systems, augmentation, complementary signals, clocks and emerging lunar infrastructure. GPS, Galileo, BeiDou and GLONASS provide independent system architectures, but a user receives only the signals its equipment supports. Augmentation can improve a particular service without creating another global navigation constellation. [@GNSS; @S47; @WAAS]
+
+Which problem is a proposed alternative solving: signal availability, geometry, accuracy, integrity, interference resistance or timing continuity? How would one distinguish a LEO navigation demonstration from a mature service with compatible receivers and sustained operations? Why does a precise clock remain valuable even when it is not attached to a navigation satellite?
+
+Use lunar navigation to distinguish experimental evidence from service coverage. Receiving Earth navigation signals at lunar distance is a substantial demonstration; it does not alone establish continuous coverage for a far-side surface user. What relay, local infrastructure, time reference and interoperability evidence would support a broader claim? [@NAVSURV51; @NAVSURV57; @NAVSURV65]
+
+## Earth observation as a measurement portfolio {#discussion-earth-observation}
+
+Chapter 7 organizes Earth observation around measurements and products. Landsat and Sentinel-2 provide calibrated optical records; NISAR and Sentinel-1 measure through radar; GOES and polar weather systems support different sampling needs; commercial companies offer detail, revisit and specialized data services. [@LAND; @COPERNICUS; @S46; @GOES; @JPSS]
+
+For a specified public or military information need, what observable is required, at what geographic scale and with what timeliness? Would a single sharp image answer the question, or is a long calibrated time series essential? How would clouds, darkness, revisit and access rights alter the choice of source?
+
+A useful comparison should distinguish spatial resolution from measurement accuracy and revisit from product delivery. Discuss where commercial observations supplement public infrastructure and where continuity, calibration or open distribution make a public mission difficult to replace with occasional commercial purchases.
+
+## National security and mission assurance {#discussion-security}
+
+Chapter 8 surveys communications, navigation, intelligence, missile warning, domain awareness and the ground organizations that turn observations into action. The same commercial service can support civilian and military users without becoming interchangeable with a protected national system. Public information also has limits: an orbit or unclassified program label does not establish a classified sensor's performance. [@NRO; @NGA; @S10; @S49]
+
+What information must move from a sensor to an authorized user before it produces an operational effect? Where does the architecture depend on data processing, dissemination, command authority and trained personnel? How do allied and commercial contributions change capacity or access without necessarily transferring sovereign control?
+
+Compare resilience measures by the disruption they address. Additional spacecraft, alternate communications paths, diversified providers and a terrestrial timing reference solve different problems. A credible account should connect a measure to continuity of a mission rather than using “resilient” as an unexplained program adjective.
+
+## Science, exploration and sustained human activity {#discussion-exploration}
+
+Chapter 9 surveys observatories, solar and planetary missions, lunar exploration and crewed platforms. Webb and Hubble observe complementary spectral regions; an orbiter, rover and sample-return mission produce different kinds of planetary evidence; a crewed laboratory is a continuing operational enterprise rather than a single launch achievement. [@WEBBM; @HUBBLE; @CURIOSITY; @OSIRISREX; @ISS]
+
+What makes a mission scientifically distinctive: sensitivity, wavelength, destination, returned samples, duration or access to a previously unmeasured environment? How do launch, cruise, commissioning and primary science operations change what can reasonably be claimed about its contribution?
+
+For lunar and human-spaceflight initiatives, distinguish a demonstrated vehicle, a recurring service and a planned destination. Which infrastructure must persist between missions? How do international agreements, communications, logistics and surface access shape the program alongside spacecraft capability? The same questions help assess commercial station plans and competing national exploration portfolios. [@S48; @S34; @S38; @S44; @CMSA]
+
+## Industry roles and cross-sector relationships {#discussion-industry}
+
+### Does a recognizable name identify the customer?
+
+Boeing manufactures O3b mPOWER spacecraft for SES and also supplies military systems. Intelsat General Communications received a Protected Tactical SATCOM–Global contract after SES acquired Intelsat. MDA Space supplies Canadian robotics and manufactures spacecraft for Telesat. The familiar company name alone does not identify the buyer, end user or operational authority. [@BOE; @MUOS; @PTSG; @S26; @CAN; @MDA]
+
+Choose one company operating across several sectors and trace its role in each. Does it supply a component, build a spacecraft, operate a network or sell a processed service? Which capability remains with the customer if the industrial provider changes? This comparison helps connect the institutional survey to the mission chapters without repeating a company history in each one.
+
+## Summary
+
+The recurring questions concern mission purpose, responsible institutions, demonstrated capability and evidence. Compare systems using matching definitions and dates; connect orbit and spectrum to a service; distinguish a successful milestone from sustained operations. A coherent account explains both the distinctive contribution of a major system and the surrounding infrastructure that allows it to matter.
 
 ## Feedback on this draft
 
-For a faculty review, identify one name you could now place in a briefing and one relationship that still took a second reading. Flag any program that warrants a longer profile or belongs in the wider reference directory. The aim is to set the right level of detail for the remaining mission chapters.
+For faculty review, identify missing mission categories or major systems, an explanation that remains too thin, and any current-status claim needing better evidence. Check that the name index defines each unfamiliar acronym independently and points to a useful passage. Prioritize corrections that change a reader's understanding of a sector over additional isolated milestones. This editorial section is excluded from the published edition.

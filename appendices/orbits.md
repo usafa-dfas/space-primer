@@ -131,7 +131,7 @@ Sun–Earth L1 and L2 lie about 1.5 million km from Earth, respectively toward a
 
 A **heliocentric orbit** is centered on the Sun. Parker Solar Probe uses a highly elliptical solar trajectory for close encounters; Solar Orbiter combines solar observation with an evolving viewing geometry. Planetary cruise missions also travel on solar trajectories between encounters. A gravity assist changes the trajectory relative to the Sun by exchanging momentum with a planet; it does not make every encounter an orbital capture. [@PARKER; @SOLARORBITER; @NASABSF]
 
-Once captured, a mission may be described by the target body's orbit: Juno at Jupiter and Mars Reconnaissance Orbiter at Mars illustrate planetary observation from orbit, while New Horizons exemplifies a flyby trajectory. The region, central body and mission phase should accompany any altitude or “orbit” label. Science return depends as much on instruments and encounter opportunities as on the distance traveled. [@JUNO; @MARSROVER; @NEWHORIZONS]
+Once captured, a mission may be described by the target body's orbit: Juno at Jupiter and Mars Express at Mars illustrate planetary observation from orbit, while New Horizons exemplifies a flyby trajectory. The region, central body and mission phase should accompany any altitude or “orbit” label. Science return depends as much on instruments and encounter opportunities as on the distance traveled. [@JUNO; @MARSEXPRESS; @NEWHORIZONS]
 
 ## Summary
 
