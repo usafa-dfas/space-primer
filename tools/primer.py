@@ -125,7 +125,7 @@ def read_coverage(sources):
     records = []
     with (ROOT / "data" / "coverage.csv").open(encoding="utf-8-sig", newline="") as stream:
         rows = csv.DictReader(stream)
-        for required in ("Name", "Acronym or former name", "Glossary definition", "Evidence keys", "Affiliation", "Mention variants"):
+        for required in ("Name", "Acronym or former name", "Glossary definition", "Evidence keys", "Affiliation", "Mention variants", "Reference passage"):
             if required not in (rows.fieldnames or []):
                 raise ValueError(f"coverage.csv: missing column {required}")
         for row in rows:
@@ -144,6 +144,13 @@ def read_coverage(sources):
                 raise ValueError(f"coverage.csv:{rows.line_num}: duplicate glossary bookmark {anchor}")
             anchors.add(anchor)
             names.add(name.casefold())
+            if reference := row["Reference passage"].strip():
+                if not re.fullmatch(r"appendices/[\w-]+\.md#[a-z][\w-]*", reference):
+                    raise ValueError(f"coverage.csv:{rows.line_num}: invalid reference passage {reference!r}")
+                filename, section = reference.split("#", 1)
+                path = ROOT / filename
+                if not path.is_file() or not re.search(r"^#{1,6} .+\{#" + re.escape(section) + r"\}", path.read_text(encoding="utf-8"), re.M):
+                    raise ValueError(f"coverage.csv:{rows.line_num}: missing reference section {reference!r}")
             for key in row["Evidence keys"].split("|"):
                 if key.strip() and key.strip() not in sources:
                     raise ValueError(f"coverage.csv:{rows.line_num}: unknown source {key.strip()}")

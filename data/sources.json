@@ -11,6 +11,10 @@
     "title": "U.S. Coast Guard Navigation Center · Automatic Identification System overview",
     "url": "https://www.navcen.uscg.gov/automatic-identification-system-overview"
   },
+  "ALPHASATQV": {
+    "title": "ESA · Alphasat experimental payloads",
+    "url": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Alphasat/Experimental_payloads"
+  },
   "AMZ": {
     "title": "Amazon · November 24, 2026 Ariane 6 mission and Amazon Leo fleet milestone",
     "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-ariane-space"
@@ -23,9 +27,21 @@
     "title": "Apple · Emergency SOS ground infrastructure and Globalstar partnership",
     "url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-made-possible-by-450m-apple-investment/"
   },
+  "ARTEMISIORB": {
+    "title": "NASA · Artemis I mission",
+    "url": "https://www.nasa.gov/mission/artemis-i/"
+  },
+  "ASBMORB": {
+    "title": "Space Norway · Arctic Satellite Broadband Mission",
+    "url": "https://spacenorway.com/what-we-do/satellite-systems/asbm/"
+  },
   "AST": {
     "title": "AST SpaceMobile · BlueBird and Vodafone Ireland demonstration, March 2026",
     "url": "https://ast-science.com/faqs/"
+  },
+  "BDSORB": {
+    "title": "China Satellite Navigation Office · BeiDou system",
+    "url": "http://en.beidou.gov.cn/SYSTEMS/System/"
   },
   "BOE": {
     "title": "Boeing · Final O3b mPOWER spacecraft delivery, September 2, 2026",
@@ -37,6 +53,10 @@
   "CAN": {
     "title": "Canadian Space Agency · Canadarm2 and MDA Space",
     "url": "https://www.asc-csa.gc.ca/eng/news/articles/2026/2026-06-10-joint-issue-on-canadarm2.asp"
+  },
+  "CAPSTONE": {
+    "title": "NASA · CAPSTONE lunar orbit demonstration",
+    "url": "https://www.nasa.gov/mission/capstone/"
   },
   "CAST": {
     "title": "China Academy of Space Technology · Institute and spacecraft programs",
@@ -57,6 +77,10 @@
   "CLIPPER": {
     "title": "NASA · Europa Clipper mission",
     "url": "https://science.nasa.gov/mission/europa-clipper/"
+  },
+  "CLOUDSAT": {
+    "title": "NASA · CloudSat mission",
+    "url": "https://science.nasa.gov/mission/cloudsat/"
   },
   "CMSA": {
     "title": "China Manned Space Agency · Agency responsibilities",
@@ -98,6 +122,10 @@
     "title": "NASA / JPL · Deep Space Network and its ground complexes",
     "url": "https://www.jpl.nasa.gov/missions/dsn/"
   },
+  "DSNBANDS": {
+    "title": "NASA / JPL · Deep Space Network Telecommunications Link Design Handbook, 810-005",
+    "url": "https://deepspace.jpl.nasa.gov/dsndocs/810-005/"
+  },
   "EDRS": {
     "title": "ESA · Europe’s SpaceDataHighway enters service",
     "url": "https://www.esa.int/Newsroom/Press_Releases/Start_of_service_for_Europe_s_SpaceDataHighway"
@@ -109,6 +137,18 @@
   "EPS": {
     "title": "U.S. Space Force · EPS-R operational acceptance, 2026",
     "url": "https://www.spaceforce.mil/News/Article-Display/Article/4439987/us-space-forces-eps-r-achieves-operational-acceptance-extending-secure-arctic-s/"
+  },
+  "ESABANDS": {
+    "title": "ESA · Satellite frequency bands",
+    "url": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Satellite_frequency_bands"
+  },
+  "ESAENV": {
+    "title": "ESA · Mitigating space debris and disposal orbits",
+    "url": "https://www.esa.int/Space_Safety/Space_Debris/Mitigating_space_debris"
+  },
+  "ESAORB": {
+    "title": "ESA · Types of orbits",
+    "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
   },
   "ESM": {
     "title": "ESA · European Service Module for Artemis II",
@@ -138,6 +178,18 @@
     "title": "Federal Communications Commission · Supplemental coverage from space, 2024",
     "url": "https://docs.fcc.gov/public/attachments/DOC-401208A1.pdf#page=1"
   },
+  "FERMI": {
+    "title": "NASA · Fermi Gamma-ray Space Telescope",
+    "url": "https://science.nasa.gov/mission/fermi/"
+  },
+  "GALORB": {
+    "title": "ESA · Galileo constellation",
+    "url": "https://www.esa.int/Applications/Satellite_navigation/Galileo/Galileo_constellation"
+  },
+  "GATEWAYORB": {
+    "title": "NASA · Gateway orbit",
+    "url": "https://www.nasa.gov/reference/gateway-orbit/"
+  },
   "GENELAB": {
     "title": "NASA GeneLab · Spaceflight biological data processing and analysis methods",
     "url": "https://github.com/nasa/GeneLab_Data_Processing"
@@ -153,6 +205,10 @@
   "GOES": {
     "title": "NOAA · GOES-19 assumes GOES East operations, April 2025",
     "url": "https://www.noaa.gov/news-release/noaas-goes-19-satellite-now-operational-providing-critical-new-data-to-forecasters"
+  },
+  "GPMBANDS": {
+    "title": "NASA · GPM Microwave Imager",
+    "url": "https://gpm.nasa.gov/missions/GPM/GMI"
   },
   "GPMPROD": {
     "title": "NASA · Global Precipitation Measurement project precipitation datasets and processing descriptions",
@@ -206,6 +262,10 @@
     "title": "Iridium · Certus Global Maritime Distress and Safety System service, 2024",
     "url": "https://investor.iridium.com/2024-12-11-Global-Maritime-Safety-Enters-New-Era-with-the-Launch-of-Iridium-Certus-GMDSS"
   },
+  "IRORBIT": {
+    "title": "Iridium · Satellite network",
+    "url": "https://www.iridium.com/network/"
+  },
   "ISS": {
     "title": "NASA · International Space Station partners and responsibilities",
     "url": "https://www.nasa.gov/reference/international-space-station/"
@@ -213,6 +273,10 @@
   "ITU": {
     "title": "International Telecommunication Union · Satellite filing FAQs, March 2025",
     "url": "https://www.itu.int/en/ITU-R/Documents/FAQs%20on%20ITU%20satellite%20Fillings-March%202025.pdf#page=1"
+  },
+  "ITUV431": {
+    "title": "ITU-R V.431 · Frequency and wavelength band nomenclature",
+    "url": "https://www.itu.int/rec/R-REC-V.431/en"
   },
   "JPL": {
     "title": "NASA / JPL-Caltech · JPL prime contract update",
@@ -238,6 +302,10 @@
     "title": "Lockheed Martin · First AEHF satellite integration and industrial roles",
     "url": "https://news.lockheedmartin.com/2007-06-18-Major-Integration-Milestone-Achieved-on-Lockheed-Martin-Built-Advanced-Military-Communications-Satellite"
   },
+  "LRO": {
+    "title": "NASA · Lunar Reconnaissance Orbiter mission",
+    "url": "https://science.nasa.gov/mission/lro/"
+  },
   "LUNAR": {
     "title": "State Council of China / Xinhua · Chang’e-6 mission timeline, June 2024",
     "url": "https://english.www.gov.cn/news/202406/25/content_WS667abca9c6d0868f4e8e88ba.html"
@@ -254,6 +322,10 @@
     "title": "MIIT · Spectrum coordination for group 29, November 2026 (Chinese)",
     "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_1f66f736c54b4b8cb31c123429f7ffb9.html"
   },
+  "MOLNIYA": {
+    "title": "NASA Earth Observatory · Catalog of Earth satellite orbits",
+    "url": "https://earthobservatory.nasa.gov/features/OrbitsCatalog"
+  },
   "MTG": {
     "title": "ESA · Meteosat Third Generation and MTG-I2 industrial partners",
     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/meteosat_third_generation/MTG-I2_completes_Europe_s_latest_weather_trio"
@@ -262,9 +334,25 @@
     "title": "SSC · MUOS service-life extension procurement, June 24, 2026",
     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4525473/space-force-extends-muos-constellation-to-support-worldwide-tactical-communicat"
   },
+  "NASABSF": {
+    "title": "NASA · Basics of Space Flight: planetary orbits",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/"
+  },
+  "NASAEMS": {
+    "title": "NASA · The electromagnetic spectrum",
+    "url": "https://science.nasa.gov/ems/"
+  },
   "NASAII": {
     "title": "NASA · Artemis II crew returns from lunar flyby, April 2026",
     "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+  },
+  "NASALAGR": {
+    "title": "NASA · What is a Lagrange point?",
+    "url": "https://science.nasa.gov/resource/what-is-a-lagrange-point/"
+  },
+  "NASAOPTICAL": {
+    "title": "NASA · Laser communications",
+    "url": "https://www.nasa.gov/communicating-with-missions/lasercomms/"
   },
   "NATO": {
     "title": "NATO Communications and Information Agency · NSS6G partners",
@@ -304,6 +392,10 @@
     "title": "U.S. Government Accountability Office · Spectrum management, GAO-26-107873",
     "url": "https://files.gao.gov/reports/GAO-26-107873/index.html"
   },
+  "ONEWEBORB": {
+    "title": "Eutelsat · OneWeb low Earth orbit constellation",
+    "url": "https://www.eutelsat.com/en/satellites/leo-constellation.html"
+  },
   "ORDER": {
     "title": "Space Systems Command · FY2026 NSSL Phase 3 Lane 2 mission assignments",
     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4348694/space-systems-command-releases-national-security-space-launch-phase-3-lane-2-fy"
@@ -335,6 +427,10 @@
   "QF": {
     "title": "MIIT · Qianfan constellation reaches 256 satellites, September 2026 (Chinese)",
     "url": "https://wap.miit.gov.cn/jgsj/wgj/gzdt/art/2026/art_a4aec69757804c2eaae54fac94337f41.html"
+  },
+  "QZSSORB": {
+    "title": "Cabinet Office of Japan · Quasi-Zenith Satellite System overview",
+    "url": "https://qzss.go.jp/en/overview/services/sv01_what.html"
   },
   "REG": {
     "title": "Office of Space Commerce · Guide to U.S. commercial space regulation",
@@ -685,6 +781,14 @@
     "sample_date_label": "October 10, 2026",
     "sample_evidence_note": "84 T1 spacecraft on orbit at the stated milestone; initial warfighting capability described as beginning in 2027."
   },
+  "SENTORB": {
+    "title": "ESA · Copernicus Sentinel missions",
+    "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Overview4"
+  },
+  "SENTRAD": {
+    "title": "ESA · Sentinel-1 instrument",
+    "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Instrument"
+  },
   "SES": {
     "title": "SES · Final three mPOWER satellites launched, September 13, 2026",
     "url": "https://www.ses.com/news/press-release/sess-final-three-o3b-mpower-satellites-successfully-launched"
@@ -696,6 +800,10 @@
   "SH": {
     "title": "Shanghai government · SpaceSail application test, January 2025",
     "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250106/f4afba36ecb44cca985213d119bff155.html"
+  },
+  "SOHO": {
+    "title": "NASA · Solar and Heliospheric Observatory",
+    "url": "https://science.nasa.gov/mission/soho/"
   },
   "SPAIN": {
     "title": "Hisdesat · SpainSat NG III construction contract, July 31, 2026 (Spanish)",

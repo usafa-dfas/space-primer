@@ -49,6 +49,9 @@ def stylesheet():
 .term-legend li { margin: .15rem 0 }
 a[class*="term-"] { text-decoration: none }
 a[class*="term-"]:hover, a[class*="term-"]:focus-visible { text-decoration: underline }
+@media (max-width: 767px) {
+  main table.table { display: block; max-width: 100%; overflow-x: auto }
+}
 """
 
 
@@ -82,6 +85,31 @@ def style_word_copy(docx, printable):
                         node = props.appendChild(styles.createElement("w:color"))
                         node.setAttribute("w:val", color)
                 data = styles.toxml(encoding="utf-8")
+            elif item.filename == "word/document.xml":
+                document = minidom.parseString(data)
+                ends = {node.getAttribute("w:id"): node
+                        for node in document.getElementsByTagName("w:bookmarkEnd")}
+                for start in list(document.getElementsByTagName("w:bookmarkStart")):
+                    # Pandoc wraps a whole section in a body-level bookmark.
+                    # LibreOffice can export its destination at the section's
+                    # end. Place a point bookmark at the heading instead.
+                    if start.parentNode.nodeName != "w:body":
+                        continue
+                    heading = start.nextSibling
+                    while heading and heading.nodeType == heading.TEXT_NODE:
+                        heading = heading.nextSibling
+                    if not heading or heading.nodeName != "w:p":
+                        continue
+                    styles = heading.getElementsByTagName("w:pStyle")
+                    if not styles or not styles[0].getAttribute("w:val").startswith("Heading"):
+                        continue
+                    end = ends[start.getAttribute("w:id")]
+                    first = next((child for child in heading.childNodes if child.nodeName != "w:pPr"), None)
+                    start.parentNode.removeChild(start)
+                    end.parentNode.removeChild(end)
+                    heading.insertBefore(start, first)
+                    heading.insertBefore(end, first)
+                data = document.toxml(encoding="utf-8")
             target.writestr(item, data)
     replacement.replace(docx)
 
@@ -93,9 +121,12 @@ def normalize(text):
 class TermMatcher:
     def __init__(self, records):
         self.entries = {}
+        self.references = {}
         labels = set()
         for record in records:
             name = record["Name"]
+            if reference := record.get("Reference passage", "").strip():
+                self.references[term_id(name)] = reference
             variants = [name, *aliases(record), *record["Mention variants"].split("|")]
             for label in set(v.strip() for v in variants if v.strip()):
                 key = normalize(label)
@@ -109,9 +140,16 @@ class TermMatcher:
             literal = re.escape(label.translate(str.maketrans("’‑–", "'--")))
             literal = literal.replace(r"\ ", r"\s+").replace("'", "['’]").replace(r"\-", "[-‑–]")
             # Preserve acronym case, including mixed-case short forms such as SpOC.
-            sensitive = " " not in label or label.isupper()
+            sensitive = label.isupper() or (" " not in label and any(c.isupper() for c in label))
             patterns.append(literal if sensitive else f"(?i:{literal})")
         self.pattern = re.compile(r"(?<!\w)(?:" + "|".join(patterns) + r")(?!\w)")
+
+    def link_target(self, anchor, web, in_index=False):
+        """Use the authoritative reference passage in both editions when set."""
+        if reference := self.references.get(anchor):
+            path, section = reference.split("#", 1)
+            return (Path(path).stem + ".html" if web else "") + "#" + section
+        return ("name-index.html#" if web and not in_index else "#") + anchor
 
     def matches(self, text):
         for match in self.pattern.finditer(text):

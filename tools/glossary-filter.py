@@ -18,7 +18,7 @@ def linked_text(text, matcher, web):
         label = {"t": "Strong", "c": text_nodes(match[0])}
         if not web:
             label = {"t": "Span", "c": [["", [], [["custom-style", style_name(group)]]], [label]]}
-        target = ("name-index.html#" if web else "#") + anchor
+        target = matcher.link_target(anchor, web)
         result.append({"t": "Link", "c": [attr, [label], [target, PALETTE[group][0]]]})
         cursor = match.end()
     result.extend(text_nodes(text[cursor:]))

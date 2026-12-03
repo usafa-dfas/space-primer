@@ -82,7 +82,7 @@ def definition_text(detail, matcher, current_name, web):
         style = f".term-{group}" if web else f'custom-style="{style_name(group)}"'
         label = f"[{label}]{{{style}}}"
         if anchor != term_id(current_name):
-            label = f"[{label}](#{anchor})"
+            label = f"[{label}]({matcher.link_target(anchor, web, in_index=True)})"
         parts.append(label)
         end = match.end()
     parts.append(markdown_label(detail[end:]))
@@ -101,7 +101,7 @@ def name_index(records, pages):
     entries = []
     anchors = defaultdict(dict)
     used_ids = set()
-    available = [item for chapter in candidates.values() for item in chapter]
+    available = [(path, *passage) for path, lines in pages.items() for passage in passages(lines)]
     ordered = sorted(records, key=lambda record: record["Name"].casefold())
     for record in ordered:
         name = record["Name"].strip()
@@ -113,7 +113,10 @@ def name_index(records, pages):
         preferred = [item for number in chapters for item in candidates.get(number, [])]
         match = destination(name, terms, preferred) or destination(name, terms, available)
         href = None
-        if match:
+        if reference := record.get("Reference passage", "").strip():
+            filename, section = reference.split("#", 1)
+            href = f"{Path(filename).stem}.qmd#{section}"
+        elif match:
             path, index, kind = match
             slug = "-".join(words(name).split()) or "entry"
             # Group names found in the same passage under its first anchor.
@@ -136,7 +139,9 @@ def name_index(records, pages):
         label = f"{name} ({alias_text})" if alias_text else name
         detail = record["Glossary definition"].strip()
         entries.append((name, label, detail, href, record, True))
-        for term in terms:
+        # Reference concepts have one definition containing the full name and
+        # abbreviations. Both remain searchable without duplicating the entry.
+        for term in ([] if reference else terms):
             if words(term) != words(name):
                 entries.append((term, f"{term} — {name}", detail, href, record, False))
 
@@ -153,7 +158,7 @@ def name_index(records, pages):
     sections = ["# Name and acronym index {.unnumbered}", "",
                 "Names, abbreviations, and former names from the coverage register. "
                 "Linked entries open the relevant passage or chapter."]
-    printed = ["# Name and acronym index", "", "Names, abbreviations, and former names in alphabetical order. Chapter numbers identify where to read more."]
+    printed = ["# Name and acronym index", "", "Names, abbreviations, and former names in alphabetical order. Chapter numbers and appendix labels identify where to read more."]
     key = " · ".join(f'[**{label}**]{{custom-style="{style_name(group)}"}}'
                      for group, (label, _) in PALETTE.items())
     printed.extend(["", "Term colors in this edition", "", key])
@@ -179,7 +184,16 @@ def name_index(records, pages):
         anchor = " #" + term_id(record["Name"]) if canonical else ""
         print_label = f'[**{label}**]{{{anchor} custom-style="{style_name(group)}"}}'
 
-        locator = f" (Chapter {int(href.split('-', 1)[0])})" if href else ""
+        locator = ""
+        if href:
+            stem = href.split(".", 1)[0]
+            source = next(path for path in pages if path.stem == stem)
+            if source.parent.name == "chapters":
+                locator = f" (Chapter {int(stem.split('-', 1)[0])})"
+            else:
+                locator = f" ({stem.replace('-', ' ').capitalize()} appendix)"
+                if record.get("Reference passage"):
+                    print_label = f"[{print_label}](#{href.split('#', 1)[1]})"
         printed.append(f"- {print_label}{locator} — {definition_text(detail, matcher, record['Name'], False)}")
         if href:
             label = f"[**{label}**]({href})"
@@ -236,6 +250,10 @@ def build_site(output, pdf, edition, pages, refs, index):
             f"- [{markdown_label(title)}]({path.stem}.qmd)"
             for path, title in titles.items() if path.parent.name == "chapters"
         )
+        appendix_links = "\n".join(
+            f"- [{markdown_label(title)}]({path.stem}.qmd)"
+            for path, title in titles.items() if path.parent.name == "appendices"
+        )
         cutoff = edition["evidence_cutoff"]
         title = json.dumps(f"# {edition['title']} {{.unnumbered}}")
         (staging / "index.qmd").write_text(
@@ -244,6 +262,7 @@ def build_site(output, pdf, edition, pages, refs, index):
             f"**Evidence cutoff** {cutoff}\n\n"
             f'[Download printable PDF]({PDF}){{.btn .btn-primary download="{PDF}"}}\n\n'
             f"## Written chapters\n\n{chapter_links}\n\n"
+            f"## Reference appendices\n\n{appendix_links}\n\n"
             "[Name and acronym index](name-index.qmd) · [Sources](sources.qmd)\n",
             encoding="utf-8",
         )

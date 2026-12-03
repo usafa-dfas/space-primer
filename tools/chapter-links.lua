@@ -1,8 +1,9 @@
--- Manuscript links name a sibling chapter and a section. The print edition
--- combines chapters into one document, while Pages serves a file per chapter.
+-- Chapters and appendices share manuscript links. Print combines them into
+-- one document; the web edition flattens manuscript files into one directory.
 function Link(link)
-  local chapter, section = link.target:match("^(%d+[%w%-_]*)%.md(#.+)$")
-  if not chapter then return end
+  local path, section = link.target:match("^([%w%./_%-]+)%.md(#.+)$")
+  if not path then return end
+  local chapter = path:match("([^/]+)$")
   if FORMAT == "docx" then
     link.target = section
   elseif FORMAT:match("html") then

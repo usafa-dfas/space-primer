@@ -41,7 +41,7 @@ For a new publication, add an entry to `data/sources.json` with a unique key, a 
 
 The coverage register supplies the name and acronym index in both editions. Give every record a stand-alone **Glossary definition**. Spell out the short form, identify its role, and distinguish historical names and brands. Its **Evidence keys** field refers to the source catalog. Separate multiple keys with a vertical bar. Keep the older sample and December-draft source-number columns as a historical crosswalk. Those numbers refer to the corresponding archived document. For new records, fill the descriptive fields and evidence keys. The sample fields can remain empty. The checker verifies keys locally. An editor verifies the underlying claim against the publication.
 
-Chapter terms link to individual glossary definitions in HTML and PDF. The sidebar legend identifies affiliations, and the print index includes the same key. The register’s **Affiliation** and **Mention variants** fields control this presentation. See [the authoring rules](AGENTS.md) for classification, system specifications, chapter overviews and summaries.
+Chapter terms link to individual glossary definitions in HTML and PDF. Orbit and spectrum terms link directly to the [orbit appendix](appendices/orbits.md) or [electromagnetic-spectrum appendix](appendices/electromagnetic-spectrum.md), using the register’s **Reference passage** field (`appendices/filename.md#explicit-section-id`). These concepts have one glossary entry containing both the full name and abbreviations. The sidebar legend identifies affiliations, and the print index includes the same key. The register’s **Affiliation** and **Mention variants** fields control this presentation. See [the authoring rules](AGENTS.md) for classification, system specifications, chapter overviews and summaries.
 
 ## Build a reading copy
 
@@ -54,13 +54,14 @@ python tools/primer.py build --pdf
 
 The first command writes `build/space-primer.md` and `build/space-primer.docx`. The second writes both files and `build/space-primer.pdf`. A Word-only build clears any previous generated PDF to avoid presenting a stale copy. New exports use flowing pagination suited to an expanding manuscript. The original December review copy remains available above. [Pandoc installation](https://pandoc.org/installing.html) · [LibreOffice downloads](https://www.libreoffice.org/download/download-libreoffice/)
 
-To rebuild the web edition and its downloadable PDF, install Quarto and run `python tools/primer.py publish`. Run `python tools/check_site.py` with Poppler installed to verify the result. The site is generated in `build/web/`. GitHub Pages serves the contents of the `gh-pages` branch.
+To rebuild the web edition and its downloadable PDF, install Quarto and run `python tools/primer.py publish`. Run `python tools/check_site.py` with Poppler installed to verify the result. The reference-link regression checks run with `python -m unittest discover -s tests`. The site is generated in `build/web/`. GitHub Pages serves the contents of the `gh-pages` branch.
 
 ## Add a chapter
 
 1. Take the chapter number and scope from the contents plan. Add a file such as `chapters/29-cislunar-landscape.md` with a first heading beginning `# Chapter 29. `. The build discovers chapters by filename and sorts them numerically. Files in `appendices/` follow alphabetically.
 2. Develop the major players in prose, then use concise comparisons for the broader field. Add source keys and coverage records with the chapter. The cislunar part has separate chapters for the landscape, missions, infrastructure, national security, and governance.
-3. Run the checker and review the rendered document when the change affects layout. The included GitHub workflow also runs the offline check on pushes and pull requests.
+3. Review all appendices alongside the chapter. Update orbit and spectrum examples, definitions, faculty prompts and coverage records affected by the new material. Keep the explicit reference section IDs stable.
+4. Run the checker and review the rendered document when the change affects layout. The included GitHub workflow also runs the offline check on pushes and pull requests.
 
 The edition date is in `edition.json`. Move the cutoff as an editorial decision when evidence has been refreshed. Each historical milestone keeps its own date.
 

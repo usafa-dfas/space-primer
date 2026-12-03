@@ -15,7 +15,7 @@ Satellite communications (SATCOM) serves four broad markets. Fixed services conn
 | Geostationary Earth orbit (GEO) | About 35,800 km above the equator | Persistent regional coverage supports broadcast, fixed links, mobility and military networks. Major operators include SES, Eutelsat, Viasat and national providers. [@EUT; @VIA; @WGS] |
 | Highly elliptical orbit | Altitude varies substantially through the orbit | Long dwell over northern regions supports polar communications. Space Norway’s Arctic Satellite Broadband Mission carries allied and U.S. payloads. [@EPS] |
 
-Spectrum helps identify a service. L-band is prominent in mobile and maritime connectivity. C-, Ku- and Ka-band systems serve fixed and broadband markets, with X-band and military Ka-band important to WGS. Available bandwidth, terminal design, weather and interference conditions shape the service a particular network offers. End-to-end latency also includes routing and processing beyond the space link. [@NEX; @EUT; @VIA; @WGS]
+Spectrum helps identify a service. L-band is prominent in mobile and maritime connectivity. C-band, Ku-band and Ka-band systems serve fixed and broadband markets, with X-band and military Ka-band important to WGS. Available bandwidth, terminal design, weather and interference conditions shape the service a particular network offers. End-to-end latency also includes routing and processing beyond the space link. [@NEX; @EUT; @VIA; @WGS]
 
 ## 5.2 The broadband operators {#the-broadband-operators}
 

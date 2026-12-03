@@ -326,8 +326,10 @@ Readers should be able to:
 | J | Standards and interoperability families |
 | K | Cost and market reference tables |
 | L | Source guide, bibliography, methodology, and revision history |
+| M | Orbit families and operating regions: geometry, altitudes, uses and significant systems |
+| N | Electromagnetic spectrum: band conventions, service uses and significant systems |
 
-The engineering glossary and quantitative-reference appendix belong in the companion text. Expand specialized military, industrial, and policy terms here.
+The orbit and spectrum reference appendices provide recognition-level specifications and mission context, with direct links from chapter terminology. Keep these and the other published appendices synchronized with chapter development. Detailed derivations, design procedures and quantitative exercises remain in the engineering companion.
 
 ## 5. Coverage and profile rules
 

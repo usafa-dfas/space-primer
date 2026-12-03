@@ -13,7 +13,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 from urllib.request import urlopen
 
 from primer import ROOT
-from terms import term_id
+from terms import TermMatcher, term_id
 
 MOUNT = "/space-primer/"
 PDF = "space-primer.pdf"
@@ -90,7 +90,8 @@ def check_web(address, site):
             follow(path, link)
     index = pages[MOUNT + "name-index.html"]
     with (ROOT / "data/coverage.csv").open(encoding="utf-8-sig", newline="") as stream:
-        expected = {term_id(r["Name"]): "term-" + r["Affiliation"] for r in csv.DictReader(stream)}
+        records = list(csv.DictReader(stream))
+    expected = {term_id(r["Name"]): "term-" + r["Affiliation"] for r in records}
     if missing := expected.keys() - index.ids.keys():
         raise ValueError("Missing glossary entries: " + ", ".join(sorted(missing)))
     for page in pages.values():
@@ -103,6 +104,17 @@ def check_web(address, site):
         raise ValueError("The search index is empty.")
     for item in search:
         follow(MOUNT, item["href"])
+    matcher = TermMatcher(records)
+    reference_pages = set()
+    for record in records:
+        if record.get("Reference passage"):
+            target = matcher.link_target(term_id(record["Name"]), True)
+            if urljoin(MOUNT, target) not in {urljoin(MOUNT, link) for link in index.links}:
+                raise ValueError(f"Missing index link to reference passage: {target}")
+            reference_pages.add(target.split("#", 1)[0])
+    for path in reference_pages:
+        if not any(item["href"] == path and item["text"] for item in search):
+            raise ValueError(f"The search index is missing reference appendix {path}.")
     for chapter in sorted((ROOT / "chapters").glob("*.md")):
         page = pages[MOUNT + chapter.stem + ".html"]
         if not page.term_links or not {"overview", "summary"} <= page.ids.keys():
