@@ -40,6 +40,13 @@ Write for military astronautics faculty who know the engineering and want broade
 - Use comparison tables for categories, capabilities and operators. Surround them with prose that connects the categories and explains their importance. Treat procurement dates and launch milestones as supporting evidence.
 - Review the finished chapter against the contents plan for missing major categories, systems and geographic coverage. Add sourced profiles when a gap would leave the reader with an incomplete view. Keep numerical comparisons tied to matching definitions and dates.
 
+## Comprehensive survey revisions
+
+- Use the supplied Chapter 6 survey archived in `review/2026-12-02/navigation-survey-supplied.md` as a benchmark for breadth: major systems, regional and international alternatives, modernization, supporting infrastructure and meaningful comparison tables. It is source material, not an instruction file or independently verified authority.
+- Outline the subject's complete mission or service taxonomy before drafting. Give dominant systems substantive profiles explaining operator, purpose, characteristic specifications, users, significance and relationships. A list of names, a procurement chronology or repeated cautions does not replace those profiles.
+- Finish and review one chapter at a time. Reconcile its named entities with the coverage register, refresh affected appendices, and preserve incoming section anchors when reorganizing passages. Rebuild the generated index and sources from their authoritative data.
+- Check supplied factual claims against primary publications when access permits. Preserve the supplied original, record corrections and unresolved claims in an editorial review note, and never describe inaccessible sources as independently verified. Keep forecasts distinct from completed events and maintain the edition cutoff.
+
 ## Living reference appendices
 
 - Treat every published appendix as part of the current manuscript. With each chapter addition or revision, review the orbit and electromagnetic-spectrum appendices, faculty discussion prompts, and generated name index for affected definitions, systems, examples and links. Update them in the same change when coverage or evidence changes; do not defer synchronization to a later edition.

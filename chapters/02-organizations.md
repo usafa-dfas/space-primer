@@ -57,6 +57,8 @@ Internationally, the International Telecommunication Union (ITU) provides the fr
 
 ## 2.4 Manufacturers, launch providers and commercial operators {#what-the-government-bought}
 
+[]{#launch-as-a-service} []{#buying-an-architecture-in-increments}
+
 ### The spacecraft and payload industrial base
 
 Major spacecraft suppliers participate across mission sectors. Lockheed Martin has substantial national-security and exploration portfolios. Boeing builds communications spacecraft and contributes to human-spaceflight infrastructure. Northrop Grumman supplies spacecraft, payloads and related systems across military, civil and commercial programs. Airbus and Thales Alenia Space are central to European telecommunications, exploration and institutional missions. MDA Space combines robotics with spacecraft and constellation manufacturing. Their importance lies in integration experience, specialized production capabilities, supplier networks and long relationships with major customers. [@LM; @S10; @BOE; @ESM; @MTG; @MDA]
@@ -89,6 +91,8 @@ The People’s Liberation Army (PLA) structure announced in April 2024 includes 
 CASC, CASIC, CAST and CAS have similar English initials but different institutional meanings. Their relationships affect who designs hardware, places an order, operates a system and reports a scientific result. The scale of the state industrial groups also means that one corporate name can encompass several academies and product lines rather than a single manufacturing establishment. [@S28; @CAST; @KZ; @S31]
 
 ## 2.6 China’s operators and commercial sector {#reading-a-chinese-launch-announcement}
+
+[]{#more-than-one-route-to-orbit} []{#a-link-to-the-cislunar-survey}
 
 China Satellite Network Group, commonly called China SatNet, is associated with the national Guowang satellite-internet initiative. Qianfan is a separate Shanghai-backed constellation associated with the SpaceSail name. China Satcom operates communications services using established satellite families, while China Telecom provides ground-side service connections for Tiantong mobile communications. These organizations occupy the operator and distribution portions of the sector rather than simply manufacturing spacecraft. [@SATNET; @QF; @CSAT; @CT]
 

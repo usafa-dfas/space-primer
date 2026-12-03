@@ -113,6 +113,8 @@ The space segment is only one part of military usability. Terminals, network con
 
 ## 5.6 Allied systems and shared access {#how-allies-obtain-service}
 
+[]{#europe-has-two-current-secure-connectivity-stories}
+
 Allies obtain satellite communications through several models: national spacecraft, hosted payloads, capacity purchases, multinational participation and pooled service arrangements. These models differ in control, industrial participation and dependence on partners. They can coexist within one country’s portfolio. [@UK; @EPS; @NATO]
 
 | Program or arrangement | Principal participants | Institutional and service significance |
@@ -145,6 +147,8 @@ Direct-to-device (D2D) services seek to connect handsets through satellite and t
 Internet of Things services connect equipment, cargo and remote infrastructure. Satellite-cellular modules can switch among available networks, giving customers a broader operating area without requiring high-rate broadband at every device. ORBCOMM’s SKYWAVE products illustrate this market. These services are strategically relevant because widely distributed infrastructure can depend on small, repeated messages for monitoring and logistics. [@IOT]
 
 ## 5.8 Ground infrastructure, data relay and lunar communications {#ground-infrastructure-and-mission-relay}
+
+[]{#why-this-distinction-carries-into-cislunar-space}
 
 The communications chain includes user terminals, gateways, terrestrial backhaul, network management and customer support. Hughes’ JUPITER ground platform illustrates the importance of gateway and terminal technology to delivering satellite service. A carrier or government customer may obtain a managed connection whose underlying space and ground elements come from several suppliers. [@HUG; @NEX]
 
