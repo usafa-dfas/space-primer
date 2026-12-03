@@ -21,7 +21,9 @@ The examples below show why different missions share a region and why apparently
 
 An orbit description should first name the **central body** and the reference for its distances. A 400 km Earth orbit and a 400 km lunar orbit have very different periods and environmental conditions. For an ellipse, **perigee** and **apogee** are the closest and farthest points from Earth; **perilune** and **apolune** are the corresponding lunar terms. A quoted “orbit of 500 by 40,000 km” usually gives the two altitudes, whereas a semimajor axis is measured from the central body's center. [@NASABSF]
 
-The classical orbital elements describe size through semimajor axis, shape through eccentricity, plane tilt through inclination, and orientation through the right ascension of the ascending node and argument of periapsis. A position along the orbit and an epoch make that description time-specific. These elements are useful identifiers rather than a substitute for a mission description: two spacecraft can have similar altitudes but different access to a target because their planes and positions differ. [@NASABSF]
+The classical orbital elements describe size through semimajor axis, shape through eccentricity, plane tilt through inclination, and orientation through the right ascension of the ascending node and argument of periapsis. A position along the orbit and an epoch make that description time-specific. Exchanged trajectories also need declared frames and time systems; CCSDS Orbit Ephemeris Messages provide one standardized representation discussed in Chapter 13. [@CCSDSPUB]
+
+These elements are useful identifiers rather than a substitute for a mission description: two spacecraft can have similar altitudes but different access to a target because their planes and positions differ. [@NASABSF]
 
 For a reader comparing programs, four additional distinctions are particularly useful:
 

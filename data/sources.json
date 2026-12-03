@@ -1707,5 +1707,95 @@
     "title": "NASA JPL · F Prime flight software",
     "url": "https://fprime.jpl.nasa.gov/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CCSDS": {
+    "title": "Consultative Committee for Space Data Systems · Mission and publications",
+    "url": "https://public.ccsds.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CCSDSPUB": {
+    "title": "CCSDS · Published recommended standards and practices",
+    "url": "https://public.ccsds.org/Publications/AllPubs.aspx",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASA-STANDARDS": {
+    "title": "NASA · Technical Standards System",
+    "url": "https://standards.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASA-SE": {
+    "title": "NASA · Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2",
+    "url": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PPOD": {
+    "title": "Cal Poly · CubeSat deployment and P-POD information",
+    "url": "https://www.cubesat.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NRCSD": {
+    "title": "NASA · NanoRacks CubeSat Deployer investigation",
+    "url": "https://www.nasa.gov/mission/station/research-explorer/investigation/?#id=910",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EXOPOD": {
+    "title": "Exolaunch · EXOpod CubeSat deployers",
+    "url": "https://exolaunch.com/exopod.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CSLI": {
+    "title": "NASA · CubeSat Launch Initiative",
+    "url": "https://www.nasa.gov/kennedy/launch-services-program/cubesat-launch-initiative/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "F9GUIDE": {
+    "title": "SpaceX · Falcon user's guide",
+    "url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DTN": {
+    "title": "NASA · Delay/Disruption Tolerant Networking",
+    "url": "https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "IETF9171": {
+    "title": "IETF · RFC 9171 Bundle Protocol Version 7, January 2022",
+    "url": "https://www.rfc-editor.org/rfc/rfc9171.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISO-SPACE": {
+    "title": "ISO · TC 20/SC 14 Space systems and operations",
+    "url": "https://www.iso.org/committee/46614.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISO24113": {
+    "title": "ISO · ISO 24113:2023 Space systems — Space debris mitigation requirements",
+    "url": "https://www.iso.org/standard/83494.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISO19683": {
+    "title": "ISO · ISO 19683:2017 Space systems — Design qualification and acceptance tests of small spacecraft and units",
+    "url": "https://www.iso.org/standard/65744.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GEVS": {
+    "title": "NASA · GSFC-STD-7000 General Environmental Verification Standard",
+    "url": "https://standards.nasa.gov/standard/gsfc/gsfc-std-7000",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "IDSS": {
+    "title": "International Docking System Standard · Interface Definition Document",
+    "url": "https://www.internationaldockingstandard.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CONFERS": {
+    "title": "Consortium for Execution of Rendezvous and Servicing Operations · Principles and practices",
+    "url": "https://satelliteconfers.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TRL": {
+    "title": "NASA · Technology Readiness Levels",
+    "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

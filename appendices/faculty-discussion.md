@@ -110,6 +110,12 @@ Chapter 12 connects technologies to mission environments. Compare the roughly 11
 
 Use Webb's sunshield and MIRI cooling to trace an instrument requirement into a complete spacecraft capability. Then identify which claims about a reusable software framework concern inherited infrastructure and which still require verification of the mission application. [@WEBBTHERMAL; @CFS; @FPRIME]
 
+## Standards, interoperability and heritage {#discussion-standards}
+
+Chapter 13 distinguishes shared specifications from accepted implementations. Compare a CubeSat envelope, a CCSDS message format and a docking interface. What additional configuration, test and operational agreements are needed before the systems can cooperate? Which claims would be supported by an interface demonstration, and which require sustained flight service? [@CUBESPEC; @CCSDSPUB; @IDSS]
+
+Ask a supplier to make a “flight proven” statement precise: which hardware and software, environment, duration, duty cycle and result support it? Discuss how a changed component or manufacturing process affects that evidence. A useful comparison connects heritage to the intended mission rather than treating it as an unqualified label. [@NASA-SE; @GEVS]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
