@@ -2,7 +2,7 @@
 
 ## Overview
 
-Satellite navigation supplies position, velocity and precise time to transport, surveying, telecommunications, finance and military operations. GPS, BeiDou, Galileo and GLONASS provide global services, supplemented by regional constellations, correction networks and terrestrial references. Their significance comes from the many systems that use a common position or clock as an input, including users who never see a navigation display.
+Satellite navigation supplies position, velocity and precise time to transport, surveying, telecommunications, finance and military operations. The Global Positioning System (GPS), BeiDou, Galileo and GLONASS provide global services, supplemented by regional constellations, correction networks and terrestrial references. Their significance comes from the many systems that use a common position or clock as an input, including users who never see a navigation display.
 
 ## 6.1 Global and regional navigation constellations {#which-constellation-does-a-receiver-use}
 
@@ -11,11 +11,11 @@ Global navigation satellite system (GNSS) is the general term for these constell
 | Name in a briefing | Who provides it and what the name tells you |
 | ----------------------- | ------------------------------------------------------------- |
 | GPS | The U.S. Space Force operates the global navigation and timing service. Its public signals underpin extensive civil use, while military modernization supports authorized users. [@GPSORB; @GNSS; @S5] |
-| BeiDou (BDS) | China provides the BeiDou Navigation Satellite System. Its 2022 space white paper records completion and commissioning of the third-generation system, BDS-3, in 2020. An older regional-service description can therefore understate the geographical scope. [@S30; @GNSS] |
-| Galileo | The European Union owns Galileo. The EU Agency for the Space Programme manages service provision, and the European Space Agency contributes to system development. A Galileo service notice and a spacecraft development announcement can consequently come from different institutions. [@S47] |
+| BeiDou (BDS) | China provides the BeiDou Navigation Satellite System. Its third-generation system, BDS-3, completed global commissioning in 2020, as recorded in the 2022 space white paper. [@S30; @GNSS] |
+| Galileo | The European Union owns Galileo. The EU Agency for the Space Programme manages service provision, and the European Space Agency contributes to system development. These roles separate ownership, service management and development. [@S47] |
 | GLONASS | Russia provides the Global Navigation Satellite System. GLONASS abbreviates the Russian name *Globalnaya navigatsionnaya sputnikovaya sistema*. It is a separate global constellation that a suitably equipped receiver can use alongside GPS. [@GNSS] |
 
-India’s Navigation with Indian Constellation (NavIC) serves India and its surrounding region. Japan’s Quasi-Zenith Satellite System (QZSS) provides regional positioning signals and augmentation services. In a receiver brochure, support for either name is worth reading alongside the geographic service area and the receiver model. A feature intended for use in Japan may have little bearing on a customer buying the same model elsewhere. [@GNSS; @NAVIC]
+India’s Navigation with Indian Constellation (NavIC) serves India and its surrounding region. Japan’s Quasi-Zenith Satellite System (QZSS) provides regional positioning signals and augmentation services. Their regional geometry and services complement the global constellations. [@GNSS; @NAVIC]
 
 ## 6.2 Applications and strategic dependence {#applications-and-strategic-dependence}
 
@@ -25,7 +25,7 @@ GPS’s medium Earth orbit architecture places satellites near 20,200 km altitud
 
 ## 6.3 Augmentation and alternative timing {#what-does-the-customer-buy}
 
-Once a receiver has a navigation signal, its user may still need better accuracy or a timely alert about signal quality. Consider the Wide Area Augmentation System (WAAS), operated by the U.S. Federal Aviation Administration. Reference stations at surveyed locations monitor GPS signals. The service broadcasts corrections and information about whether users can rely on those signals. For an aircraft using an approved approach, timely notice that a signal should be excluded is part of the service. A WAAS receiver still uses GPS. Counting WAAS as another independent global constellation would count the underlying navigation service twice. [@WAAS]
+Augmentation improves accuracy and provides alerts about signal quality. The U.S. Federal Aviation Administration’s Wide Area Augmentation System (WAAS) uses surveyed reference stations to monitor GPS and broadcasts corrections and integrity information. For aircraft, timely notice that a signal should be excluded is essential to approved approaches. WAAS augments GPS rather than supplying an independent navigation constellation. [@WAAS]
 
 Trimble CenterPoint RTX (Real-Time eXtended) supplies commercial corrections for compatible receivers, supporting precise positioning applications. Its role is to improve a position derived from satellite observations. Terrestrial time broadcasts provide another kind of resource. The U.S. National Institute of Standards and Technology operates WWVB, a radio time and frequency service. Independent clocks and terrestrial references are important where uninterrupted timing must continue through satellite reception problems. [@RTX; @NISTTIME]
 
