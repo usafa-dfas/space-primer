@@ -872,5 +872,340 @@
   "ZQ": {
     "title": "State Council Information Office / Xinhua · Zhuque-2E Y6 mission, June 2026",
     "url": "https://english.scio.gov.cn/chinavoices/2026-06/10/content_118540657.html"
+  },
+  "NAVSURV01": {
+    "title": "www.airandspaceforces.com · Global GNSS constellations: GPS",
+    "url": "https://www.airandspaceforces.com/weapons/gps/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV02": {
+    "title": "www.esa.int · Global GNSS constellations: Galileo",
+    "url": "https://www.esa.int/Applications/Satellite_navigation/Galileo/ESA_procures_four_new_Galileo_Second_Generation_satellites",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV03": {
+    "title": "news.cgtn.com · Global GNSS constellations: BeiDou",
+    "url": "https://news.cgtn.com/news/2026-08-01/China-s-BeiDou-Navigation-Satellite-System-completes-in-orbit-upgrade-1PfkEk924Kc/p.html",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV04": {
+    "title": "en.wikipedia.org · Global GNSS constellations: GLONASS",
+    "url": "https://en.wikipedia.org/wiki/GLONASS-K",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV05": {
+    "title": "investors.lockheedmartin.com · GPS (United States): Lockheed Martin",
+    "url": "https://investors.lockheedmartin.com/node/52761/pdf",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV06": {
+    "title": "www.dote.osd.mil · GPS (United States): first IIIF launch is planned for FY27 with operational acceptance in FY28",
+    "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2025/af/2025gps.pdf",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV07": {
+    "title": "www.spaceforce.mil · GPS (United States): terminated the OCX next-generation control segment on 17 April 2026",
+    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4465024/ussf-terminates-program-for-the-global-positioning-system-next-generation-opera/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV08": {
+    "title": "www.airandspaceforces.com · GPS (United States): AEP-M, with about $199 million awarded to Lockheed Martin",
+    "url": "https://www.airandspaceforces.com/space-force-new-gps-ground-architecture-plan/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV09": {
+    "title": "files.gao.gov · GPS (United States): GAO continues to track",
+    "url": "https://files.gao.gov/reports/GAO-27-107676/index.html",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV10": {
+    "title": "www.euspa.europa.eu · Galileo (European Union): L14 placed satellites 33 and 34 in orbit on 17 Dec 2025",
+    "url": "https://www.euspa.europa.eu/eu-space-programme/galileo/galileo-launch-14",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV11": {
+    "title": "www.esa.int · Galileo (European Union): July 2026",
+    "url": "https://www.esa.int/Applications/Satellite_navigation/Ground_Control_to_Galileo_Second_Generation",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV12": {
+    "title": "www.arianespace.com · Galileo (European Union): L17 and L18 on Ariane 6",
+    "url": "https://www.arianespace.com/?p=1358",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV13": {
+    "title": "english.spacechina.com · BeiDou (China): better than 0.3 m horizontal and 0.6 m vertical",
+    "url": "https://english.spacechina.com/n17212/c4567024/content.html",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV14": {
+    "title": "cislunarspace.cn · BeiDou (China): next-generation test satellite launched on 25 Jul 2026",
+    "url": "https://cislunarspace.cn/en/space-news/2026/07/2026-07-25-next-gen-beidou-test-satellite-launch/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV15": {
+    "title": "cntechpost.com · BeiDou (China): about three pilot satellites are planned around 2027",
+    "url": "https://cntechpost.com/2026/03/13/china-to-upgrade-beidou-satellite-network-boost-navigation-services",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV16": {
+    "title": "satnews.com · BeiDou (China): mixed high, medium and low Earth orbit constellation",
+    "url": "https://satnews.com/2024/12/02/china-set-to-build-next-generation-beidou-system/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV17": {
+    "title": "www.rocketlaunch.live · GLONASS (Russia): 24 Aug 2026",
+    "url": "https://www.rocketlaunch.live/launch/kosmos-glonass-k1-no",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV18": {
+    "title": "keeptrack.space · GLONASS (Russia): 17 Sep 2026",
+    "url": "https://keeptrack.space/launch/2026-216",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV19": {
+    "title": "space.skyrocket.de · GLONASS (Russia): Aug 2023 and Mar 2025",
+    "url": "https://space.skyrocket.de/doc%5Fsdat/uragan-k2.htm",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV20": {
+    "title": "home.csis.u-tokyo.ac.jp · GLONASS (Russia): small-satellite renewal that makes L1OC/L2OC CDMA open signals fully operational by 2035",
+    "url": "https://home.csis.u-tokyo.ac.jp/~dinesh/GNSS_Train_files/202501/PresentationMaterials/02_GLONASS.pdf",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV21": {
+    "title": "global.jaxa.jp · Regional navigation systems: QZSS / Michibiki",
+    "url": "https://global.jaxa.jp/press/2026/08/20260811-1_e.html",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV22": {
+    "title": "www.siasat.com · Regional navigation systems: NavIC / IRNSS",
+    "url": "https://www.siasat.com/isros-gslv-places-nvs-03-satellite-in-orbit-modi-congratulates-3567508/amp/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV23": {
+    "title": "www.korea.net · Regional navigation systems: KPS",
+    "url": "https://www.korea.net/NewsFocus/Sci-Tech/view?articleId=303352",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV24": {
+    "title": "space.com · QZSS (Japan): 11 Aug 2026",
+    "url": "https://space.com/space-exploration/launches-spacecraft/japan-h3-rocket-launch-navigation-satellite-michibiki-7",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV25": {
+    "title": "www.ll.mit.edu · QZSS (Japan): US Space Force space-domain-awareness payload built by MIT Lincoln Laboratory",
+    "url": "https://www.ll.mit.edu/news/us-space-force-and-japan-successfully-launch-us-sovereign-space-domain-awareness-payload",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV26": {
+    "title": "theregister.com · QZSS (Japan): only partly complete",
+    "url": "https://theregister.com/science/2026/08/11/japan-kind-of-completes-its-sovereign-satnav-constellation/5285838",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV27": {
+    "title": "theprint.in · NavIC (India): NVS-02 failure in 2025",
+    "url": "https://theprint.in/india/navigation-satellite-nvs-03-ready-for-launch-jitendra-singh/3006373/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV28": {
+    "title": "www.chronicleindia.in · NavIC (India): NVS-03 launched on 30 Oct 2026",
+    "url": "https://www.chronicleindia.in/current-affairs/18465-isro-launches-nvs-03-navigation-satellite",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV29": {
+    "title": "www.business-standard.com · NavIC (India): NVS-04 and NVS-05 are in advanced build",
+    "url": "https://www.business-standard.com/india-news/india-isro-navic-nvs-03-launch-three-more-satellites-leo-collision-risk-gaganyaan-bas-126080600396_1.html",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV30": {
+    "title": "www.asiae.co.kr · KPS (South Korea): slipped 20 months to Sep 2029",
+    "url": "https://www.asiae.co.kr/en/article/2025051510145926719",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV31": {
+    "title": "www.seoulz.com · KPS (South Korea): first satellite's critical design review on 20–22 Oct 2026",
+    "url": "https://www.seoulz.com/news/kasa-completes-critical-design-review-first-kps-navigation-satellite",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV32": {
+    "title": "www.euspa.europa.eu · Satellite-based augmentation systems (SBAS): EGNOS",
+    "url": "https://www.euspa.europa.eu/sites/default/files/documents/02_EGNOS.pdf",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV33": {
+    "title": "pre-egnos.gsc-europa.eu · Satellite-based augmentation systems (SBAS): all 25 host-country site contracts signed by Sep 2026",
+    "url": "https://pre-egnos.gsc-europa.eu/node/11947",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV34": {
+    "title": "www.koreatimes.co.kr · Satellite-based augmentation systems (SBAS): KASS",
+    "url": "https://www.koreatimes.co.kr/www/tech/2022/06/133_331505.html",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV35": {
+    "title": "www.ga.gov.au · Satellite-based augmentation systems (SBAS): SouthPAN",
+    "url": "https://www.ga.gov.au/sbas",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV36": {
+    "title": "australianaviation.com.au · Satellite-based augmentation systems (SBAS): Lockheed Martin and GMV completed its critical design review",
+    "url": "https://australianaviation.com.au/2025/07/southpan-passes-final-review-before-testing/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV37": {
+    "title": "insidegnss.com · Satellite-based augmentation systems (SBAS): scheduled for 2026 launches",
+    "url": "https://insidegnss.com/?p=191365",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV38": {
+    "title": "insidegnss.com · Satellite-based augmentation systems (SBAS): DFMC service expected around 2028",
+    "url": "https://insidegnss.com/?p=188705",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV39": {
+    "title": "www.iridium.com · LEO and alternative PNT: Iridium PNT",
+    "url": "https://www.iridium.com/iridium-pnt",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV40": {
+    "title": "www.barchart.com · LEO and alternative PNT: PNT ASIC chip commercially available since 14 Jul 2026",
+    "url": "https://www.barchart.com/story/news/3269707/iridium-announces-commercial-availability-of-iridium-pnt-asic-bringing-resilient-gnss-protection-to-devices-worldwide",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV41": {
+    "title": "www.satellitetoday.com · LEO and alternative PNT: Pulsar",
+    "url": "https://www.satellitetoday.com/technology/2026/10/23/xona-prepares-to-start-navigation-service-in-beta-with-recent-launch-and-250m-raise/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV42": {
+    "title": "www.xonaspace.com · LEO and alternative PNT: FCC full-constellation authorization Aug 2026",
+    "url": "https://www.xonaspace.com/news/fcc-authorization",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV43": {
+    "title": "www.gpsworld.com · LEO and alternative PNT: TrustPoint",
+    "url": "https://www.gpsworld.com/?p=113893",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV44": {
+    "title": "satnews.com · LEO and alternative PNT: first C-band GNSS antenna with Calian, Oct 2026",
+    "url": "https://satnews.com/2026/10/14/trustpoint-and-calian-deliver-industrys-first-mass-market-ready-c-band-gnss-antenna/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV45": {
+    "title": "www.esa.int · LEO and alternative PNT: Celeste (LEO-PNT)",
+    "url": "https://www.esa.int/Applications/Navigation/ESA_s_Celeste_broadcasts_first_navigation_signal_from_low_Earth_orbit",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV46": {
+    "title": "keeptrack.space · LEO and alternative PNT: CentiSpace",
+    "url": "https://keeptrack.space/launch/2026-060",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV47": {
+    "title": "kr-asia.com · LEO and alternative PNT: Geely Future Mobility Constellation",
+    "url": "https://kr-asia.com/chinas-answer-to-starlink-geespace-completes-first-satellite-constellation",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV48": {
+    "title": "www.l3harris.com · LEO and alternative PNT: NTS-3",
+    "url": "https://www.l3harris.com/newsroom/editorial/2026/09/one-year-nts-3-delivering-future-resilient-pnt",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV49": {
+    "title": "satnews.com · LEO and alternative PNT: Resilient GPS (R-GPS)",
+    "url": "https://satnews.com/2026/02/05/space-force-may-be-done-with-r-gps-but-congress-isnt/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV50": {
+    "title": "breakingdefense.com · Notes on the main efforts: pause in GPS IIIF procurement",
+    "url": "https://breakingdefense.com/2026/01/as-space-force-wraps-up-gps-iii-launches-worried-lawmakers-push-for-more-anti-jam-capability/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV51": {
+    "title": "www.esa.int · Space timing and clock programs: ACES",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/ACES_finds_its_home_in_orbit",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV52": {
+    "title": "cnes.fr · Space timing and clock programs: CNES completed PHARAO in-flight acceptance at the end of Jun 2026",
+    "url": "https://cnes.fr/en/node/2957",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV53": {
+    "title": "www.esa.int · Space timing and clock programs: OpSTAR",
+    "url": "https://www.esa.int/ga/articles/introducing-opstar",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV54": {
+    "title": "www.janes.com · Space timing and clock programs: TEMPO.Space / KAIROS",
+    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/australia-launches-optical-frequency-comb-to-support-pnt-research",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV55": {
+    "title": "navisp.esa.int · Space timing and clock programs: GOACE",
+    "url": "https://navisp.esa.int/project/details/408/show",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV56": {
+    "title": "www.nasa.gov · Space timing and clock programs: Coordinated Lunar Time (LTC)",
+    "url": "https://www.nasa.gov/communicating-with-missions/scan-enabling-moon-to-mars",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV57": {
+    "title": "www.nasa.gov · Lunar and cislunar navigation: LunaNet",
+    "url": "https://www.nasa.gov/?p=902753",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV58": {
+    "title": "ntrs.nasa.gov · Lunar and cislunar navigation: 2028–29",
+    "url": "https://ntrs.nasa.gov/api/citations/20250003163/downloads/LANS%20Interop%20Demo-SpOps2025%20ID429%20v4Final.pdf",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV59": {
+    "title": "www.nasa.gov · Lunar and cislunar navigation: LCRNS / Near Space Network lunar relay",
+    "url": "https://www.nasa.gov/?p=1019881",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV60": {
+    "title": "aviationweek.com · Lunar and cislunar navigation: first launch now projected for early 2027",
+    "url": "https://aviationweek.com/space/space-exploration/intuitive-machines-lunar-communication-satellite-launch-plans-change",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV61": {
+    "title": "esa.int · Lunar and cislunar navigation: Moonlight",
+    "url": "https://esa.int/Newsroom/Press_Releases/ESA_launches_Moonlight_to_establish_lunar_communications_and_navigation_infrastructure",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV62": {
+    "title": "www.esa.int · Lunar and cislunar navigation: Lunar Pathfinder",
+    "url": "https://www.esa.int/Applications/Satellite_navigation/Introducing_NovaMoon",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV63": {
+    "title": "www.planetary.org · Lunar and cislunar navigation: Queqiao constellation",
+    "url": "https://www.planetary.org/space-missions/queqiao-2-chinas-bridge-for-lunar-exploration",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV64": {
+    "title": "www.newcastleherald.com.au · Lunar and cislunar navigation: basic constellation around 2040",
+    "url": "https://www.newcastleherald.com.au/story/8173560/china-to-build-satellite-system-for-space-exploration/",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV65": {
+    "title": "www.gps.gov · Lunar and cislunar navigation: tracked GPS and Galileo for more than 111 hours in 2025",
+    "url": "https://www.gps.gov/sites/default/files/2026-04/Parker%202026-04_CGSIC_NASA_v1.0.pdf",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV66": {
+    "title": "engineeringnews.co.za · Cross-cutting trends, threats and what to watch: 67% rise in GNSS jamming and a 193% rise in spoofing incidents in 2025 versus 2023",
+    "url": "https://engineeringnews.co.za/print-version/iata-highlights-current-significant-threats-to-civil-aviation-2026-03-10",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "NAVSURV67": {
+    "title": "www.lrt.lt · Cross-cutting trends, threats and what to watch: from several hundred to more than 3,000 per month",
+    "url": "https://www.lrt.lt/en/news-in-english/19/2862230/gps-jamming-incidents-reported-by-pilots-continue-in-lithuania-regulator-says",
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
   }
 }
