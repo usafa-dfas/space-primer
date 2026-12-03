@@ -1557,5 +1557,155 @@
     "title": "NASA · Environmental Control and Life Support System",
     "url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ECSS": {
+    "title": "ECSS · European space standards",
+    "url": "https://ecss.nl/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASAEEE": {
+    "title": "NASA NEPP · Electronic parts and radiation effects",
+    "url": "https://nepp.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASAPOWER": {
+    "title": "NASA · Small spacecraft technology: power",
+    "url": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPECTRO": {
+    "title": "Spectrolab · Space solar cells",
+    "url": "https://www.spectrolab.com/solar.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AZUR": {
+    "title": "AZUR SPACE · Space solar cells",
+    "url": "https://www.azurspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ROSA": {
+    "title": "Redwire · Roll-Out Solar Array",
+    "url": "https://redwirespace.com/capabilities/rosa/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "IROSANASA": {
+    "title": "NASA · ISS roll-out solar arrays",
+    "url": "https://www.nasa.gov/mission/international-space-station/space-station-solar-arrays/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MMRTG": {
+    "title": "NASA · Multi-Mission Radioisotope Thermoelectric Generator",
+    "url": "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/types-of-rps/mmrtg/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RPS": {
+    "title": "NASA · Radioisotope power systems",
+    "url": "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FISSION": {
+    "title": "NASA · Fission surface power",
+    "url": "https://www.nasa.gov/space-technology-mission-directorate/fission-surface-power/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASAPROP": {
+    "title": "NASA · Small spacecraft technology: propulsion",
+    "url": "https://www.nasa.gov/smallsat-institute/sst-soa/in-space_propulsion/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ARPROP": {
+    "title": "L3Harris · Aerojet Rocketdyne space propulsion",
+    "url": "https://www.l3harris.com/all-capabilities/space-propulsion",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ARIANEPROP": {
+    "title": "ArianeGroup · Spacecraft propulsion",
+    "url": "https://www.ariane.group/en/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GPIM": {
+    "title": "NASA · Green Propellant Infusion Mission",
+    "url": "https://www.nasa.gov/mission/green-propellant-infusion-mission-gpim/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ECAPS": {
+    "title": "ECAPS · High Performance Green Propulsion",
+    "url": "https://www.ecaps.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASAEP": {
+    "title": "NASA · Electric propulsion",
+    "url": "https://www.nasa.gov/centers-and-facilities/glenn/electric-propulsion/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SAFRANEP": {
+    "title": "Safran · Spacecraft electric propulsion",
+    "url": "https://www.safran-group.com/products-services/spacecraft-electric-propulsion",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SMART1": {
+    "title": "ESA · SMART-1",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/SMART-1",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AEPS": {
+    "title": "NASA · Gateway Power and Propulsion Element",
+    "url": "https://www.nasa.gov/reference/gateway-power-and-propulsion-element/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "T6": {
+    "title": "ESA · BepiColombo electric propulsion",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "BUSEK": {
+    "title": "Busek · Electric propulsion products",
+    "url": "https://www.busek.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASATHERMAL": {
+    "title": "NASA · Small spacecraft technology: thermal control",
+    "url": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "WEBBTHERMAL": {
+    "title": "NASA · Webb sunshield and cooling",
+    "url": "https://science.nasa.gov/mission/webb/webbs-spacecraft/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ATTITUDE": {
+    "title": "NASA · Small spacecraft technology: guidance navigation and control",
+    "url": "https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SODERN": {
+    "title": "Sodern · Star trackers",
+    "url": "https://sodern.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HONEYSPACE": {
+    "title": "Honeywell · Space products",
+    "url": "https://aerospace.honeywell.com/us/en/learn/industries/space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RAD": {
+    "title": "BAE Systems · Radiation-hardened electronics",
+    "url": "https://www.baesystems.com/en-us/product/radiation-hardened-electronics",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MICROSPACE": {
+    "title": "Microchip · Space products",
+    "url": "https://www.microchip.com/en-us/solutions/aerospace-and-defense/space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CFS": {
+    "title": "NASA · core Flight System",
+    "url": "https://cfs.gsfc.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FPRIME": {
+    "title": "NASA JPL · F Prime flight software",
+    "url": "https://fprime.jpl.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

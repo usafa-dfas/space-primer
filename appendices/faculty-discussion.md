@@ -104,6 +104,12 @@ Chapter 11 distinguishes an instrument's observable from the delivered product. 
 
 For a robotic or human-support payload, identify the physical task and its interfaces rather than an image specification. What makes a manipulator useful across changing tasks, and what evidence distinguishes a life-support experiment from equipment accepted for routine habitation? [@CAN; @ECLSS]
 
+## Enabling technology and demonstrated capability {#discussion-enabling}
+
+Chapter 12 connects technologies to mission environments. Compare the roughly 110-watt initial electrical output of a rover's MMRTG, a deployable station array and a solar-powered electric transfer vehicle. Which differences concern energy source, generation, storage, heat and mission duration? Why does a flight-proven component still need configuration and environmental evidence for a different mission? [@MMRTG; @IROSANASA; @T6]
+
+Use Webb's sunshield and MIRI cooling to trace an instrument requirement into a complete spacecraft capability. Then identify which claims about a reusable software framework concern inherited infrastructure and which still require verification of the mission application. [@WEBBTHERMAL; @CFS; @FPRIME]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
