@@ -11,7 +11,7 @@ Sequence and status:
 - Orbit, spectrum and faculty-discussion appendices: rewritten sequentially and synchronized with all nine chapters.
 - Name index: expanded to 400 records; removed a duplicate PNT concept, added missing system and institutional definitions, and recomputed chapter coverage. Orbit and spectrum reference destinations remain authoritative.
 - Sources: existing keys and historical records preserved; added source records for new profiles and retained supplied navigation links with provenance.
-- Final review: structural checks and seven existing tests pass. Clean HTML/PDF build, browser inspection, PDF pagination and deployment are in progress.
+- Final review: structural checks, seven existing tests, clean HTML/PDF build, subpath links/download checks, desktop/mobile navigation and WGS/SpOC search checks pass. PDF tables and term colors/bookmarks were inspected. Final pagination cleanup and Pages publication follow those checks.
 
 Source limitations: fresh external primary-source retrieval has previously been blocked by environment policy. Imported survey links preserve their original publishers and are marked as supplied, not independently revalidated. Dynamic claims and forecasts require careful attribution. The supplied survey’s December 2 authorship date does not advance the December 1 edition cutoff. No post-cutoff event is knowingly incorporated. Corrections distinguish QZSS SLAS from MSAS, system time from UTC, navigation demonstrations from guaranteed services, and planned from operational capabilities.
 

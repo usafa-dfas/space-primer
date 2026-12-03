@@ -41,4 +41,4 @@ GOACE remains a supplied project designation whose letter-by-letter expansion co
 
 ## Validation
 
-The manuscript checker and seven existing regression tests pass. A clean checkout build, subpath/link/search checks, browser inspection, print layout inspection and Pages deployment are recorded in the final task report after completion. Generated artifacts remain outside the source branch.
+The manuscript checker and seven existing regression tests pass. A clean checkout builds HTML and PDF; the site checker validates 15 HTML pages, 35 linked paths, 153 search entries and the PDF download under `/space-primer/`. Browser checks confirm WGS and SpOC search, orbit/spectrum passage links, plain sidebar titles and 390-pixel mobile layout. Print review covers the military communications table, navigation/augmentation/clock tables and spectrum tables, plus US Letter size, contents destinations, page numbers, 400 glossary bookmarks and affiliation-colored links. A final pagination cleanup shortens the discussion summary to avoid a two-line continuation page. Deployment status is reported after publication. Generated artifacts remain outside the source branch.

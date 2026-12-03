@@ -94,7 +94,7 @@ Choose one company operating across several sectors and trace its role in each. 
 
 ## Summary
 
-The recurring questions concern mission purpose, responsible institutions, demonstrated capability and evidence. Compare systems using matching definitions and dates; connect orbit and spectrum to a service; distinguish a successful milestone from sustained operations. A coherent account explains both the distinctive contribution of a major system and the surrounding infrastructure that allows it to matter.
+Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
 
 ## Feedback on this draft
 
