@@ -1797,5 +1797,15 @@
     "title": "NASA · Technology Readiness Levels",
     "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PLAT1300": {
+    "title": "Maxar Space Systems · 1300 spacecraft platform lineage",
+    "url": "https://www.maxar.com/space-systems",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SAFT": {
+    "title": "Saft · Space batteries",
+    "url": "https://saft.com/market-sectors/aviation-aerospace-defense/space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

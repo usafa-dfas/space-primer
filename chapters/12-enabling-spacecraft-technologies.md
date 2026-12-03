@@ -30,6 +30,8 @@ Spectrolab, a Boeing subsidiary, and Germany's AZUR SPACE are recognizable suppl
 
 Redwire's Roll-Out Solar Array (ROSA) uses a compactly stowed flexible array deployed into a larger structure. The ISS Roll-Out Solar Arrays (iROSA) augment station power and illustrate an operational application of the technology. Their significance is packaging and deployment of substantial collecting area, rather than a new energy source. Mission-specific installations have different dimensions, cell populations and outputs, so an ISS performance figure should not be assigned to every ROSA product. [@ROSA; @IROSANASA]
 
+Saft is a major European supplier of spacecraft batteries, illustrating a different industrial role from solar-cell manufacture. Battery specifications include stored energy, cycle life, charge management and the mission thermal environment; a cell chemistry name alone does not establish service life. [@SAFT]
+
 Large communications payloads make power generation and heat rejection central commercial capabilities. Small spacecraft instead operate within tighter volume and deployment constraints, while distributed constellations can allocate functions across many vehicles. Neither approach eliminates the need for eclipse energy or end-of-life margin. For long-lived products, continued availability of cells, batteries and qualified assembly processes can be as consequential as a new laboratory efficiency record.
 
 ## 12.3 Radioisotope and nuclear power {#enabling-nuclear-power}
@@ -54,7 +56,7 @@ Chemical and electric systems are often complementary. A spacecraft can use chem
 
 Electric propulsion uses electrical energy to accelerate propellant. Hall thrusters and gridded ion engines provide high propellant efficiency with relatively low thrust, making them valuable where accumulated maneuver capability matters more than an immediate large acceleration. Power availability, operating time and thruster lifetime shape the useful mission envelope. A long electric orbit-raising phase can affect when an operator begins earning service revenue. [@NASAEP]
 
-Safran's PPS Hall-thruster family is prominent in European spacecraft; the PPS1350 flew on ESA's SMART-1 lunar mission, while larger products address communications-platform demand. Aerojet Rocketdyne's Hall systems and its Advanced Electric Propulsion System (AEPS) work connect U.S. commercial and exploration applications. AEPS is associated with the planned Gateway Power and Propulsion Element, a different maturity statement from a routinely operating lunar facility. [@SAFRANEP; @SMART1; @AEPS]
+Safran's PPS family—named from the French Propulseur Plasma Stationnaire, or stationary plasma thruster— is prominent in European spacecraft; the PPS1350 flew on ESA's SMART-1 lunar mission, while larger products address communications-platform demand. Aerojet Rocketdyne's Hall systems and its Advanced Electric Propulsion System (AEPS) work connect U.S. commercial and exploration applications. AEPS is associated with the planned Gateway Power and Propulsion Element, a different maturity statement from a routinely operating lunar facility. [@SAFRANEP; @SMART1; @AEPS]
 
 QinetiQ's T6 gridded ion thrusters power BepiColombo's solar-electric transfer capability. Four engines are carried, with operations using selected engines according to mission needs rather than all four firing continuously. The Mercury cruise illustrates how electric propulsion combines with planetary encounters and other spacecraft systems; the thruster is one part of the transfer architecture. [@T6; @BEPICOLOMBO]
 
@@ -78,7 +80,7 @@ Mechanisms deploy arrays and antennas, steer instruments and support docking or 
 
 ## 12.8 Computing, radiation tolerance and software {#enabling-computing}
 
-Space computers provide command handling, control, instrument processing and fault management. BAE Systems' RAD750 and RAD5545 identify radiation-hardened processor families, while Microchip supplies radiation-tolerant field-programmable gate arrays and other space electronics. A field-programmable gate array (FPGA) implements configurable digital logic; it is not simply another name for a general-purpose processor. Spacecraft often combine several device classes. [@RAD; @MICROSPACE]
+Space computers provide command handling, control, instrument processing and fault management. BAE Systems' RAD750 and RAD5545 are radiation-hardened processor product designations, while Microchip supplies radiation-tolerant field-programmable gate arrays and other space electronics. A field-programmable gate array (FPGA) implements configurable digital logic; it is not simply another name for a general-purpose processor. Spacecraft often combine several device classes. [@RAD; @MICROSPACE]
 
 Radiation can cause cumulative degradation and single-event effects. Hardening, shielding, error correction, redundancy and recovery software address different mechanisms. A commercial processor can be useful within an appropriately designed mission, but its terrestrial performance rating does not establish radiation behavior or mission assurance. Conversely, a slower qualified processor can be appropriate for deterministic control while separate hardware handles data-intensive payload tasks. [@NASAEEE]
 

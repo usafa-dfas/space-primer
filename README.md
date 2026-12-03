@@ -12,6 +12,7 @@ The current edition contains Chapters 1–13, from **The current space landscape
 | Make a manuscript change | [Markdown chapters in reading order](chapters/) or [faculty discussion prompts](appendices/faculty-discussion.md) |
 | Find the scope of the next chapter | [Approved contents and editorial plan](planning/contents.md) |
 | Look up a publication or record an organization, mission, or system | [Source catalog](data/sources.json) and [coverage register](data/coverage.csv) |
+| Review Part III scope and source limitations | [Part III review](planning/part-iii-review.md) |
 | See the navigation survey used as the comprehensive-rewrite benchmark | [Supplied survey](review/2026-12-02/navigation-survey-supplied.md) and [rewrite/evidence review](planning/survey-rewrite-review.md) |
 | See the approved sample’s tone, depth, and format | [Sample PDF](sample/Space_Primer_Sample.pdf), [Word copy](sample/Space_Primer_Sample.docx), and [original sample sources](sample/Space_Primer_Sample_Source.zip) |
 | See the authoring guidance Codex reads | [AGENTS.md](AGENTS.md) |

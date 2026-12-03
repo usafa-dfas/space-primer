@@ -63,6 +63,12 @@ SBIRS and Next Generation Overhead Persistent Infrared identify major U.S. warni
 
 Spectrometers separate incoming light into wavelength intervals to identify composition and physical conditions. Sentinel-5P's Tropospheric Monitoring Instrument (TROPOMI) supports atmospheric trace-gas observations. NASA's Earth Surface Mineral Dust Source Investigation (EMIT) maps mineral signatures and has also demonstrated greenhouse-gas plume observations. Dedicated retrieval algorithms, calibration and observation conditions connect spectra to reported quantities. A hyperspectral sensor is not automatically capable of every gas or mineral measurement. [@SENT5P; @EMIT]
 
+### National instrument portfolios
+
+China's Gaofen imaging missions, Fengyun meteorological payloads and BeiDou navigation payloads illustrate a national instrument portfolio spanning optical, infrared, microwave and timing functions. CAST and other national institutes participate in development, while the user and operator differ by program. India's ISRO supplies optical and radar payloads across its resource-monitoring families and the S-band instrument for NISAR. Japan contributes precipitation radar, ocean and atmospheric measurements and planetary instruments; its GOSAT greenhouse-gas program is a major spectroscopy application. [@S30; @CAST; @ISROEO; @S46; @GPMINST; @GOSAT]
+
+These portfolios matter as industrial capabilities as well as collections of missions. Detector manufacture, calibration facilities, radio-frequency electronics and instrument integration support successive programs. Similar wavelength or radar-band labels do not establish common hardware provenance or equal performance; profiles should identify the actual instrument and evidence available for it.
+
 ## 11.6 Navigation signals and space clocks {#payload-navigation}
 
 Navigation payloads combine atomic frequency standards, signal generation, antennas and associated control. Their broadcasts must be interpreted using precise orbit and time information. GPS modernization adds civil signals and military capabilities, while Galileo combines open service with authentication, high-accuracy corrections and restricted governmental services. These offerings differ in waveform, data and access as well as spacecraft hardware. Chapter 6 surveys the constellations and user services. [@GPSMOD; @S47]

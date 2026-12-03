@@ -40,6 +40,10 @@ Northrop Grumman's portfolio spans large observatories, national-security spacec
 
 These firms can compete as primes on one procurement and cooperate through payloads or components on another. AEHF, for example, combines Lockheed Martin spacecraft work with Northrop Grumman payload contributions. Corporate names on a mission should therefore be connected to their actual workshare. [@AEHF]
 
+### The 1300 commercial platform lineage
+
+The 1300 platform is another major commercial GEO lineage, associated historically with Space Systems/Loral and subsequently Maxar Space Systems. Its importance is the accumulated communications-fleet experience and the range of payload configurations built around the architecture. Historical spacecraft credits retain those supplier names even when corporate ownership or branding changes. The 1300 designation identifies the product lineage, not a universal spacecraft mass or an operator's network. It belongs alongside 702, Eurostar and Spacebus when tracing the industrial heritage of large commercial communications fleets. [@PLAT1300]
+
 ## 10.3 European platform portfolios {#manufacturer-europe}
 
 Airbus's Eurostar family serves large communications satellites. Eurostar Neo, developed within Europe's telecommunications industrial framework, emphasizes electric propulsion and a configurable high-capacity platform. OneSat is a separate product line designed around in-orbit reconfiguration of coverage, capacity and frequency plans. Reconfiguration can help an operator adapt to changing markets; it does not turn every previously launched Eurostar into a OneSat or remove spectrum and terminal constraints. [@AIRPLAT; @ONESAT; @S23]
