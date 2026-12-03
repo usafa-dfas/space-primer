@@ -2,117 +2,164 @@
 
 ## Overview
 
-Satellite communications provides broadband, broadcast distribution, mobile connectivity, safety messaging, military communications and links to other spacecraft. The sector combines large low Earth orbit constellations, established geostationary fleets, medium Earth orbit broadband and specialized polar systems. This survey organizes the principal operators by architecture and market, then covers military networks, regional providers, user equipment and relay infrastructure.
+Satellite communications (SATCOM) connects users, networks and spacecraft when terrestrial infrastructure cannot provide the required reach, mobility or continuity. Its markets include household and enterprise broadband, television and media distribution, aircraft and maritime connectivity, mobile voice and messaging, industrial telemetry, military communications and mission data relay. These markets share spacecraft and radio technology but differ in terminals, capacity, coverage, regulation, customers and service commitments.
 
-## 5.1 Orbital regimes, services and spectrum {#orbital-regimes-services-and-spectrum}
+The sector is organized around several complementary infrastructures. Large low Earth orbit (LEO) constellations support expanding broadband and mobile services. Geostationary Earth orbit (GEO) fleets provide persistent regional capacity and established broadcast, mobility and government networks. O3b mPOWER occupies a distinctive medium Earth orbit (MEO) position for managed high-throughput services. Highly elliptical systems extend communications at high northern latitudes. Terrestrial gateways, user equipment and network management connect all of these architectures to actual customers.
 
-Satellite communications (SATCOM) serves four broad markets. Fixed services connect homes, businesses and terrestrial networks. Mobile services connect aircraft, ships and people beyond terrestrial coverage. Government networks support military and civil operations. Data-relay services connect spacecraft to Earth. Their requirements differ in capacity, latency, coverage, terminals and continuity. [@EUT; @VIA; @NEX; @WGS; @TDRS]
+This survey first establishes the services and architectures, then develops the major commercial operators, regional networks, military systems and specialized markets. Detailed orbital and frequency conventions are maintained in the reference appendices; the emphasis here is what the principal systems do and why they matter.
 
-| Orbit | Approximate altitude or geometry | Role and principal systems |
-| ---------------- | -------------------------- | --------------------------------------------- |
-| Low Earth orbit (LEO) | Hundreds to roughly 2,000 km | Shorter propagation paths support interactive connectivity. Large fleets and handovers sustain coverage. Starlink and OneWeb serve broadband markets, while Iridium and Globalstar support mobile and specialized services. [@SX; @EUT; @IR; @GLOB] |
-| Medium Earth orbit (MEO) | O3b mPOWER operates near 8,000 km | Broader footprints than lower orbits with shorter propagation paths than GEO. SES uses this regime for high-throughput enterprise, mobility and government links. [@SES; @BOE] |
-| Geostationary Earth orbit (GEO) | About 35,800 km above the equator | Persistent regional coverage supports broadcast, fixed links, mobility and military networks. Major operators include SES, Eutelsat, Viasat and national providers. [@EUT; @VIA; @WGS] |
-| Highly elliptical orbit | Altitude varies substantially through the orbit | Long dwell over northern regions supports polar communications. Space Norway’s Arctic Satellite Broadband Mission carries allied and U.S. payloads. [@EPS] |
+## 5.1 Services, orbital regimes and spectrum {#orbital-regimes-services-and-spectrum}
 
-Spectrum helps identify a service. L-band is prominent in mobile and maritime connectivity. C-band, Ku-band and Ka-band systems serve fixed and broadband markets, with X-band and military Ka-band important to WGS. Available bandwidth, terminal design, weather and interference conditions shape the service a particular network offers. End-to-end latency also includes routing and processing beyond the space link. [@NEX; @EUT; @VIA; @WGS]
+### The principal service markets
 
-## 5.2 The broadband operators {#the-broadband-operators}
+Fixed satellite services connect premises, remote sites and terrestrial networks. Broadcast distributes the same content to many receiving locations. Mobility serves aircraft, ships and vehicles whose connections must follow changing geography. Mobile satellite services support voice, messaging, safety and low-rate data with relatively compact equipment. Military systems add mission-specific access, protection, terminal and command requirements. Data-relay services connect other spacecraft rather than primarily serving users on Earth. [@EUT; @VIA; @IR; @WGS; @TDRS]
 
-Starlink is a major driver of the shift toward mass-market low Earth orbit broadband. SpaceX combines launch, spacecraft production, terminals and network operations, enabling repeated deployment and direct consumer sales as well as enterprise services. It reported 13.6 million consumer service lines at September 30, 2026. Amazon Leo, formerly Project Kuiper, is an expanding alternative whose November 24 launch brought its reported deployment to more than 430 satellites. Its importance lies in adding another large supplier of broadband infrastructure and terminals. [@SX; @SXDEF; @AMZ; @S24; @AMZPRE]
+| Market | Typical customer | Important service distinction |
+|---|---|---|
+| Household and small-enterprise broadband | Individual subscriber or local business | Affordability, installation, data service and coverage at a particular address. |
+| Enterprise and telecommunications backhaul | Carrier, government or large organization | Managed capacity, availability, network integration and service commitments. |
+| Broadcast and media distribution | Broadcaster, platform or distribution network | Efficient delivery of common content to many sites. |
+| Aviation and maritime connectivity | Airline, shipowner or service integrator | Continuous operation across routes, suitable terminals and authorized geographic access. |
+| Mobile and safety communications | Individual, emergency organization or transport operator | Reachability, compact equipment, safety certification and reliable low-rate service. |
+| Military communications | Armed force or government network | Mission access, interoperability, protection and integration with operational equipment. |
+| Spacecraft relay | Mission operator | Contact opportunities, data latency, tracking and compatibility with mission radios or optical terminals. |
 
-Eutelsat OneWeb emphasizes enterprise, mobility and government connectivity through partners, complementing Eutelsat’s geostationary business. Telesat Lightspeed is another enterprise-oriented development, with MDA Space supplying spacecraft and Canadian landing stations forming part of its ground network. These systems give institutional customers additional procurement choices and opportunities to integrate space links into existing networks. [@EUT; @MDA; @TELS]
+### Orbit and link characteristics
 
-| Operator and names a reader may hear | Portfolio and market significance |
-| -------------------- | ----------------------------------------------------------- |
-| Eutelsat / OneWeb | One operator combines a GEO fleet, including a substantial broadcast business, with the OneWeb LEO constellation. Distribution partners and enterprise customers are prominent in its connectivity business. Its multi-orbit portfolio serves both established media distribution and growing enterprise connectivity markets. [@EUT] |
-| SES / Intelsat / O3b mPOWER | SES completed its Intelsat acquisition in July 2025. Intelsat survives in program and subsidiary names, including a U.S. government contract. O3b mPOWER is SES’s MEO network. The combined GEO and MEO portfolio spans media, mobility, enterprise and government markets. [@S26; @PTSG; @SES] |
-| Viasat / Inmarsat | ViaSat-3 is a high-capacity GEO fleet. Its second flight unit launched in 2025 and entered service in 2026. Inmarsat’s NexusWave maritime offering combines connectivity from multiple networks. A ship’s subscription can draw on more than one satellite family. [@VIA; @NEX] |
-| Telesat / Lightspeed | Canadian operator Telesat selected MDA Space as spacecraft prime. Telesat’s 2026 announcement of landing stations in Quebec and Saskatchewan records progress on the ground network. The planned network targets institutional connectivity through a space and ground architecture developed together. [@MDA; @TELS] |
+LEO spacecraft have shorter propagation paths but move rapidly relative to a ground user. Continuous service requires multiple spacecraft, handovers and coordinated coverage. GEO spacecraft remain near a fixed longitude in the user’s sky and provide broad regional footprints, supporting stable pointing and broadcast distribution. MEO can combine wider footprints than LEO with less propagation delay than GEO. Highly elliptical orbits provide long dwell over northern service regions that have unfavorable geometry to equatorial GEO satellites. [@ESAORB; @EUT; @SES; @EPS]
 
-## 5.3 O3b mPOWER in the market {#o3b-mpower-in-the-market}
+Latency is an end-to-end network characteristic. Orbital distance contributes to propagation time, but routing, gateway location, processing and terrestrial connections also matter. Similarly, satellite capacity does not directly determine the rate available to every user: spectrum, terminal capability, traffic demand and resource allocation shape delivered performance. These distinctions explain why operators sell different service classes over the same fleet. [@NEX; @HUG; @SESQ]
 
-O3b mPOWER occupies an important position between low Earth orbit broadband and geostationary capacity. At roughly 8,000 km, its satellites combine broad service footprints with shorter propagation paths than geostationary systems. This makes the network significant for telecommunications backhaul, government users, ships and aircraft that need substantial managed capacity. SES operates the system and Boeing builds its 702X spacecraft. [@BOE; @SES; @SESQ]
+L-band is prominent in mobile and maritime services. C-band, Ku-band and Ka-band support major fixed and broadband markets; X-band and military Ka-band are important to WGS. Frequency affects available bandwidth, antenna design, weather sensitivity and coordination requirements. A band name alone does not establish military protection, geographic authorization or a particular throughput. The [spectrum reference](../appendices/electromagnetic-spectrum.md#spectrum-conventions) distinguishes nominal letter bands from actual service allocations. [@ESABANDS; @WGS]
 
-SES takes its name from Société Européenne des Satellites (European Satellite Company). O3b means “the other three billion,” referring to populations underserved by terrestrial connectivity. mPOWER identifies the second generation. Service began in 2024, and spacecraft 11–13 launched in September 2026 with their added capacity forecast for mid-2027. [@SES; @SESQ]
+## 5.2 Major broadband and geostationary operators {#the-broadband-operators}
 
-## 5.4 China and regional operators {#china-and-regional-operators}
+### SpaceX Starlink
 
-China’s communications portfolio includes long-established broadcast and mobile satellite programs as well as new LEO broadband networks. National and regional initiatives pursue broadband capacity alongside established mobile, broadcast and spacecraft-relay services. Their different sponsors and customers make them distinct parts of China’s telecommunications infrastructure. [@CNH; @CT; @SATNET; @QF]
+Starlink is a major driver of the shift toward mass-market LEO broadband. SpaceX combines spacecraft production, launch, terminals, software and network operations, allowing deployment and service growth to be managed within one company. The constellation uses multiple orbital shells at several hundred kilometres altitude. Its markets include households, enterprises, mobility and government users, with different equipment and commercial arrangements. [@SX; @S15]
 
-| Name or family | Operator, service and significance |
-| -------------------- | ----------------------------------------------------------- |
-| Guowang / China SatNet | Guowang, often translated as “national network,” is associated with China Satellite Network Group. The national initiative provides a major state-backed path toward large-scale LEO broadband infrastructure. [@SATNET; @CN29] |
-| Qianfan / SpaceSail / Thousand Sails | Shanghai-backed broadband network. Its deployment and service demonstrations represent a separate route to large-scale connectivity, alongside the national Guowang initiative. [@SH; @QF; @SATNET] |
-| Tiantong / China Telecom | A mobile satellite communications family. The China Academy of Space Technology (CAST) appears as spacecraft developer and China Telecom as the ground-side service organization. Its GEO architecture extends mobile connectivity beyond terrestrial coverage, serving a different market from high-capacity LEO broadband. [@CT] |
-| Zhongxing / Tianlian | China Satcom (China Satellite Communications Co.) reports on television distribution using Zhongxing 9B. The operator’s name is distinct from China SatNet. Tianlian is China’s space data-relay family, relevant when the customer is another spacecraft. [@CNH; @CSAT] |
+The company reported 13.6 million consumer service lines at September 30, 2026. A service line is an account-related measure, not a count of individual people, terminals in every market or satellites. Its significance is evidence of a large recurring-service business supported by a continually replenished space and ground network. Starshield is a separate SpaceX offering for government customers that draws on related technologies; it should not be treated as simply another consumer subscription label. [@SXDEF; @S21]
 
-Congressional testimony in 2024 identified Fenghuo and Shentong as likely Chinese People’s Liberation Army (PLA) designations associated with military communications satellites publicly listed under ChinaSat names. The witness labeled those associations as assessments. A public launch name by itself is insufficient to infer military control or identify an operational user. [@PLACom]
+### Eutelsat and OneWeb
 
-Regional fleets serve identifiable customers that global totals obscure. India’s GSAT-N2, also called GSAT-20, is a high-throughput mission of NewSpace India Limited (NSIL) designed for broadband and in-flight connectivity across India. In Russia, the Russian Satellite Communications Company (RSCC) lists Express satellites and services for broadcasting and data. In the United Arab Emirates, Space42’s reporting uses Yahsat and Thuraya names in its satellite communications business. These regional providers support national connectivity, broadcasting and specialized mobile markets alongside the global operators. [@GSAT; @RSS; @UAE]
+Eutelsat combines an established GEO fleet with the OneWeb LEO constellation. Its GEO business includes media distribution and connectivity, while OneWeb emphasizes enterprise, mobility and government service through partners. OneWeb’s first-generation spacecraft operate near 1,200 km, giving the network a different footprint and constellation geometry from lower-altitude broadband systems. [@EUT; @ONEWEBORB]
+
+The combination is important because customers can obtain services associated with more than one orbital regime through a single corporate group and its distribution relationships. It does not mean that every terminal or subscription can switch freely between fleets. Integration depends on equipment, network management and the particular service offering. Eutelsat’s consolidated financial results also combine businesses with different growth, customer and operating characteristics. [@EUT]
+
+### Amazon Leo
+
+Amazon Leo, formerly Project Kuiper, is a developing LEO broadband network intended to supply consumer, enterprise and institutional connectivity. Its importance lies in adding another large supplier with resources to develop spacecraft, terminals and a global distribution ecosystem. Amazon’s enterprise preview identifies terminal and service offerings, while launch announcements document the build-out of the space segment. [@S24; @AMZPRE]
+
+The November 24, 2026 launch brought the company’s reported deployment to more than 430 satellites. That is a dated deployment measure within a larger planned network, not evidence that the complete design constellation or every intended service region was operational. As with other broadband systems, customer access depends on ground infrastructure, authorization and compatible equipment as well as spacecraft in orbit. [@AMZ]
+
+### SES and Intelsat
+
+SES is a major operator across GEO and MEO communications. Its name derives from Société Européenne des Satellites. The July 2025 completion of its Intelsat acquisition expanded a portfolio serving media, enterprise, mobility and government markets. Intelsat remains visible in subsidiary and program names, including U.S. government contracting, so corporate ownership and the named legal provider should be distinguished. [@S26; @PTSG]
+
+SES’s significance is the combination of broad geostationary capacity, established institutional customers and a dedicated MEO broadband system. GEO satellites continue to support persistent regional and broadcast services, while O3b mPOWER addresses managed capacity with different propagation and coverage characteristics. The MEO system deserves its own profile because it is a distinctive service architecture rather than simply a smaller version of a LEO constellation. [@SES; @SESQ]
+
+### Viasat and Inmarsat
+
+Viasat supplies broadband capacity and equipment across fixed, aviation, maritime and government markets. ViaSat-3 is its high-capacity GEO satellite family. Its second flight unit launched in 2025 and entered service in 2026, illustrating the distinction between hardware deployment and usable commercial capacity. Inmarsat adds an established mobility and safety-services heritage to the wider portfolio. [@VIA; @NEX]
+
+NexusWave combines connectivity from multiple networks into a managed maritime offering. For the ship operator, the relevant product is the delivered connection, equipment, support and service commitment, not ownership of a particular spacecraft. This integration model is important as customers seek continuity across routes and different types of available capacity. [@NEX]
+
+### Telesat Lightspeed
+
+Telesat is a Canadian operator developing Lightspeed as an enterprise-oriented LEO network. MDA Space supplies the spacecraft, while terrestrial landing stations and network infrastructure form part of the deployment. Its 2026 announcements concerning sites in Quebec and Saskatchewan document ground-network development rather than the start of commercial constellation service. [@MDA; @TELS]
+
+Lightspeed’s significance is additional supplier choice for institutional connectivity and a substantial spacecraft-manufacturing program. Its service model, manufacturing arrangements and development status distinguish it from established consumer broadband networks. Planned capacity should remain separate from the inventory already accepted for service. [@TELS; @MDA]
+
+## 5.3 O3b mPOWER and the MEO service niche {#o3b-mpower-in-the-market}
+
+**O3b mPOWER occupies a distinctive strategic niche between LEO broadband and GEO capacity.** Operating near 8,000 km, its spacecraft combine relatively broad service footprints with shorter propagation paths than geostationary systems. SES uses this architecture for substantial managed capacity serving telecommunications backhaul, governments, ships, aircraft and other institutional customers. The relevant comparison is a complete managed service, including terminals and ground integration, rather than the satellite’s altitude in isolation. [@SES; @BOE; @SESQ]
+
+Boeing builds the 702X spacecraft. The system’s digital payload and capacity-management approach support allocation of resources to different service demands. This is significant for customers that require concentrated capacity, predictable service and integration with larger networks. It complements rather than erases the roles of high-volume LEO connectivity and persistent GEO coverage. [@BOE; @SES]
+
+O3b means “the other three billion,” referring to people underserved by terrestrial connectivity; mPOWER identifies the second generation. Commercial service began in 2024. Spacecraft 11–13 launched in September 2026, with their added capacity forecast for mid-2027 in SES’s November results. The network was already operating while these additional spacecraft moved through launch and commissioning. [@SES; @SESQ]
+
+## 5.4 China and other regional operators {#china-and-regional-operators}
+
+China’s communications portfolio spans established GEO broadcast and mobile services, spacecraft relay and new LEO broadband networks. The coexistence of these systems is important: a satellite-capable handset, a television distribution service and a satellite-internet launch can involve entirely different operators and architectures. [@CNH; @CT; @SATNET]
+
+| System or operator | Architecture and role | Why it matters |
+|---|---|---|
+| Guowang / China SatNet | National satellite-internet initiative associated with China Satellite Network Group | A major state-backed route to large-scale LEO broadband infrastructure. |
+| Qianfan / SpaceSail / Thousand Sails | Separate Shanghai-backed LEO broadband initiative | Adds another industrial and service-development pathway; MIIT reported 256 satellites in September 2026. |
+| Tiantong / China Telecom | GEO mobile satellite communications; CAST appears as spacecraft developer and China Telecom as service organization | Extends mobile connectivity beyond terrestrial coverage using a different architecture from LEO broadband. |
+| China Satcom / Zhongxing | Established communications and broadcast services | Supplies regional capacity and media distribution through an operator distinct from China SatNet. |
+| Tianlian | Spacecraft data-relay family | Supports missions whose communications customer is another spacecraft. |
+
+Guowang and Qianfan have different institutional relationships and should not be merged into one deployment count. China Satcom’s similarly translated name can also be confused with China SatNet, despite their different portfolios. The principal distinction is among network development, established regional services and mission relay. [@SATNET; @QF; @CSAT; @CT]
+
+China’s military communications portfolio includes systems publicly associated with the Fenghuo and Shentong names. Congressional testimony in 2024 described likely relationships between these designations and satellites publicly listed under ChinaSat names. Those associations were assessments, not proof that every spacecraft carrying a commercial-looking designation had the same military role. Public evidence should identify the source of such judgments. [@PLACom]
+
+Other regional operators remain significant alongside the largest global networks. India’s GSAT-N2, also called GSAT-20, is a NewSpace India Limited high-throughput mission for broadband and in-flight connectivity over India. Russia’s Russian Satellite Communications Company operates the Express fleet for broadcast and data services. In the United Arab Emirates, Space42’s portfolio includes Yahsat and Thuraya names associated with fixed and mobile communications. These providers connect national requirements and regional markets to the broader satellite industry. [@GSAT; @RSS; @UAE]
 
 ## 5.5 U.S. military communications families {#u.s.-military-communications-families}
 
-Three labels recur in military satellite communications (MILSATCOM). Wideband links carry high volumes of traffic. Narrowband networks support mobile users with voice and data. Protected communications emphasize continued service under demanding conditions. A reference to protection alone still leaves open the user community and whether the discussion concerns strategic or tactical service. [@WGS; @MUOS; @AEHF; @PTSG]
+Military satellite communications (MILSATCOM) is a portfolio of complementary services. Wideband networks carry high volumes of information; narrowband systems support users with mobile or constrained equipment; protected systems emphasize continuity under specified threats and operating conditions. Strategic and tactical users can have different requirements even within the protected category. Commercial services supplement this portfolio but do not automatically reproduce its specialized access and protection features. [@WGS; @MUOS; @AEHF; @S49]
 
-| System or program | Users, lineage and status |
-| -------------------- | ----------------------------------------------------------- |
-| Wideband Global SATCOM (WGS) | A geosynchronous wideband network for U.S. and partner users, providing X- and Ka-band services. Boeing appears as a spacecraft supplier. A 2026 multinational agreement illustrates the enduring partner stake in the system. [@WGS; @WGSP; @BOE] |
-| Mobile User Objective System (MUOS) | Global narrowband voice and data for mobile users. In June 2026 Space Systems Command (SSC) awarded Boeing a $2.0 billion contract to design and build space vehicles 6 and 7. These are service-life extension procurements for an existing network. [@MUOS] |
-| Advanced Extremely High Frequency (AEHF) | Lockheed Martin built this successor to Milstar with payloads from Northrop Grumman. Its geosynchronous spacecraft provide protected communications for national leadership and military users. [@AEHF; @LM] |
-| Evolved Strategic SATCOM (ESS) | Strategic communications modernization associated with nuclear command, control and communications. SSC awarded Boeing $2.8 billion for the first two satellites in 2025. The award records a procurement milestone. [@ESS] |
-| Protected Tactical SATCOM – Global (PTS-G) | A protected tactical program. In June 2026 SSC awarded Viasat and Intelsat General Communications contracts totaling $437.7 million for the first two spacecraft, including launch and checkout in the contract scope. [@PTSG] |
+| System or program | Architecture and principal role | Supplier, modernization or service context |
+|---|---|---|
+| Wideband Global SATCOM (WGS) | GEO X-band and Ka-band wideband communications for U.S. and partner users | Boeing is a spacecraft supplier; multinational participation gives the system an enduring allied dimension. [@WGS; @WGSP] |
+| Mobile User Objective System (MUOS) | GEO narrowband communications for mobile users with compatible equipment | An established service with spacecraft life-extension procurement; SSC awarded Boeing work on spacecraft 6 and 7 in June 2026. [@MUOS] |
+| Advanced Extremely High Frequency (AEHF) | GEO protected communications for strategic and tactical users, succeeding Milstar | Lockheed Martin built spacecraft with Northrop Grumman payload contributions. [@AEHF; @LM] |
+| Evolved Strategic SATCOM (ESS) | Strategic protected-communications modernization | SSC awarded Boeing initial spacecraft work in 2025; an acquisition award is not operational acceptance. [@ESS] |
+| Protected Tactical SATCOM – Global (PTS-G) | Protected tactical communications development | Initial June 2026 awards to Viasat and Intelsat General Communications cover spacecraft and associated work. [@PTSG] |
+| Enhanced Polar System–Recapitalization (EPS-R) | Protected communications payloads on highly elliptical host spacecraft | Hosted by Space Norway’s ASBM, extending service at northern latitudes. [@EPS] |
 
-Comparing contract values requires matching the work purchased. PTS-G includes launch and checkout, while the MUOS contract covers design, development, integration and test support. [@PTSG; @MUOS]
+The space segment is only one part of military usability. Terminals, network control, access authorization, training and interoperability determine whether a unit can employ the available capacity. A new spacecraft generation can coexist with older terminals, and a protected waveform is useful only where the complete communications chain supports it. Modernization therefore concerns the network and user population as well as satellite replacement. [@AEHF; @WGS; @PTSG]
 
-## 5.6 How allies obtain service {#how-allies-obtain-service}
+## 5.6 Allied systems and shared access {#how-allies-obtain-service}
 
-A government can obtain capacity by buying spacecraft, pooling existing networks or flying its payload on another operator’s platform. Space Norway’s Arctic Satellite Broadband Mission (ASBM) uses two highly elliptical orbits to serve northern latitudes. The two host spacecraft launched in August 2024 carrying U.S. Enhanced Polar System–Recapitalization (EPS-R) payloads. The Space Force reported operational acceptance in 2026. Space Norway’s mission name identifies the host system. EPS-R identifies the U.S. protected military communications payloads and mission. A single spacecraft can support distinct customers with different acceptance authorities. [@EPS]
+Allies obtain satellite communications through several models: national spacecraft, hosted payloads, capacity purchases, multinational participation and pooled service arrangements. These models differ in control, industrial participation and dependence on partners. They can coexist within one country’s portfolio. [@UK; @EPS; @NATO]
 
-| Name in allied reporting | Institutional relationship |
-| -------------------- | ----------------------------------------------------------- |
-| Skynet | UK military satellite communications. Airbus builds Skynet 6A. The Babcock-led team holds the service-delivery contract, including operation and support activities. A satellite procurement and a contract to run services sit within the same national program. [@UK] |
-| Syracuse IV / SpainSat NG | France’s defense procurement agency, the Direction générale de l’armement (DGA), names Syracuse 4A and 4B in its ground-station procurement. Spain’s Hisdesat announced a construction contract for SpainSat NG III, the third SpainSat New Generation spacecraft, with Airbus and Thales Alenia Space in July 2026. “III” here identifies a particular spacecraft within SpainSat NG. [@SYR; @SPAIN] |
-| NATO SATCOM Services 6th Generation (NSS6G) | The North Atlantic Treaty Organization (NATO) obtains satellite communications capacity from member nations. The NATO Communications and Information Agency identifies France, Italy, the UK and the U.S. as original providers and Luxembourg and Spain as later participants. Distinguish the alliance customer from its contributing nations. [@NATO] |
+| Program or arrangement | Principal participants | Institutional and service significance |
+|---|---|---|
+| Skynet | United Kingdom; Airbus and service contractors | A national military communications program combining spacecraft acquisition, ground infrastructure and service delivery. |
+| Syracuse IV | France and its defense procurement and industrial organizations | National protected military communications with spacecraft and ground modernization. |
+| SpainSat NG | Spain, Hisdesat and European industry | Government and military communications; spacecraft-generation and ground-service work remain distinct. |
+| NATO NSS6G | Participating nations and NATO communications authorities | Alliance access to national capacity rather than a separate NATO-owned global fleet. |
+| ASBM / EPS-R | Norway and hosted-payload customers, including the United States | High-latitude service through a shared spacecraft architecture. |
+| EU GOVSATCOM | European Union and participating capacity providers | Pooled or arranged access to existing governmental communications resources. |
+| IRIS² | European Union and SpaceRISE industrial consortium | A developing multi-orbit secure-connectivity infrastructure implemented through a concession. |
 
-### Europe has two current secure-connectivity stories
+Skynet 6 illustrates the distinction between buying spacecraft and buying operations or support. Airbus builds Skynet 6A, while a Babcock-led team holds service-delivery responsibilities. France’s Syracuse IV and Spain’s SpainSat NG similarly involve spacecraft, ground equipment and service organizations whose names appear at different stages. [@UK; @SYR; @SPAIN]
 
-The European Union Governmental Satellite Communications program (EU GOVSATCOM) pools capacity that member governments make available to authorized users. Infrastructure for Resilience, Interconnectivity and Security by Satellite (IRIS²) is a separate EU infrastructure program under a concession involving the SpaceRISE consortium, led by SES, Eutelsat and Hispasat. The concession identifies who will build and operate the infrastructure. [Chapter 4](04-architectures-and-strategic-trends.md#multi-orbit-networks-and-hybrid-ownership) gives the revised constellation plan. [@POOL; @EU24; @EU26]
+EU GOVSATCOM and IRIS² address related needs through different mechanisms. GOVSATCOM brings capacity and access arrangements together; IRIS² develops new infrastructure. The Commission’s August 2026 implementation description assigned 330 of 348 planned satellites to LEO and 18 to MEO, with first launches targeted for 2029. These are planning figures and targets, not an operating-fleet inventory. [@POOL; @EU26]
 
-## 5.7 Handsets, safety services and small messages {#handsets-safety-services-and-small-messages}
+## 5.7 Mobile, direct-to-device, safety and industrial services {#handsets-safety-services-and-small-messages}
 
-Direct-to-device (D2D) covers several distinct products. Start with the device the user has, whether it requires a cellular carrier relationship, and what can actually be transmitted. A demonstrated video call, a retail messaging service and a marine distress alert are three different achievements. The FCC’s 2024 supplemental coverage from space framework provides U.S. regulatory context for satellite partnerships with terrestrial licensees. [@FCC; @AST; @CELL; @IR]
+Mobile satellite communications remains important where modest data volumes, reachability and suitable equipment matter more than broadband capacity. Iridium’s near-polar LEO network supports maritime and other mobile services, including certified safety offerings. Inmarsat’s established mobility portfolio serves shipping and aviation. Globalstar supports mobile and specialized connectivity, including infrastructure used by Apple’s emergency satellite service. [@IR; @NEX; @APL]
 
-| User sees | Who supplies the service and what the evidence establishes |
-| -------------------- | ----------------------------------------------------------- |
-| T-Satellite | T-Mobile and SpaceX’s Starlink partner to reach compatible phones beyond terrestrial coverage. T-Mobile documents messaging and selected satellite-enabled apps. Check the carrier’s supported services and devices before attributing an ordinary cellular feature to the satellite link. [@CELL] |
-| AST SpaceMobile / BlueBird | AST works with mobile network operators to connect conventional handsets. A March 2026 Vodafone Ireland video call used a BlueBird satellite. This was a named demonstration with a specific partner, device use case and market. [@AST] |
-| Emergency SOS via satellite | Apple’s emergency service uses Globalstar satellites and ground stations. Where an emergency center needs an intermediary, a relay center can pass along the message. Globalstar’s November 2026 statement described its Amazon acquisition as pending with a 2027 closing expected. [@APL; @GLOB] |
-| Iridium Certus / GMDSS | Iridium provides maritime satellite communications. In December 2024 it launched a Certus service integrating Global Maritime Distress and Safety System functions. Dedicated maritime safety equipment and service arrangements distinguish this from consumer SOS messaging. [@IR] |
-| ORBCOMM / SKYWAVE | A January 2026 announcement describes the ST 4000 satellite-cellular industrial device. A customer tracking mobile equipment may buy small, intermittent messages and an integration service, with little interest in consumer broadband throughput. [@IOT] |
+Direct-to-device (D2D) services seek to connect handsets through satellite and terrestrial mobile partnerships. The phrase covers several capabilities, from emergency messaging to selected applications and broader data-service ambitions. SpaceX’s Starlink Direct to Cell and T-Mobile’s T-Satellite offering connect satellite capacity to a carrier relationship. AST SpaceMobile develops large-aperture satellite technology for links to conventional handsets and has demonstrated calls with partner networks. Demonstrated service, carrier availability and full network deployment remain separate milestones. [@CELL; @AST; @FCC]
 
-Aviation and maritime customers face a similar naming issue. A provider can combine capacity from multiple networks. Inmarsat’s NexusWave packages GEO Ka-band, LEO, terrestrial Long Term Evolution (LTE) mobile networks where available and L-band connectivity. The product name identifies the experience sold to the shipowner. It cannot identify a single satellite used for every connection. [@NEX]
+| Offering | User experience or application | Important limit on comparison |
+|---|---|---|
+| T-Satellite | Messaging and supported applications through T-Mobile and Starlink | Availability depends on the carrier offering, device and authorization. |
+| AST SpaceMobile / BlueBird | Demonstrated mobile connectivity with partner carriers | A successful call is evidence of a demonstration, not complete continuous coverage. |
+| Emergency SOS via satellite | Emergency messaging using Apple’s interface and Globalstar infrastructure | The service includes ground and response integration, not only a spacecraft link. |
+| ORBCOMM / SKYWAVE | Industrial tracking, equipment monitoring and small-message services | Device power, coverage and integration with terrestrial connectivity can matter more than peak rate. |
 
-## 5.8 Ground infrastructure and mission relay {#ground-infrastructure-and-mission-relay}
+Internet of Things services connect equipment, cargo and remote infrastructure. Satellite-cellular modules can switch among available networks, giving customers a broader operating area without requiring high-rate broadband at every device. ORBCOMM’s SKYWAVE products illustrate this market. These services are strategically relevant because widely distributed infrastructure can depend on small, repeated messages for monitoring and logistics. [@IOT]
 
-A satellite operator’s most consequential 2026 announcement may concern a facility on the ground. Telesat’s Lightspeed landing stations connect its network to terrestrial telecommunications infrastructure. Hughes sells JUPITER, a ground platform that other operators and service providers can use to build networks. The name on the terminal or gateway can therefore differ from the name on the spacecraft and the company named on a customer invoice. [@TELS; @HUG]
+## 5.8 Ground infrastructure, data relay and lunar communications {#ground-infrastructure-and-mission-relay}
 
-| Network | Who communicates with whom |
-| -------------------- | ----------------------------------------------------------- |
-| NASA Tracking and Data Relay Satellites (TDRS) | Spacecraft in low Earth orbit pass data through GEO relay satellites to ground facilities, including White Sands and Guam. Near-continuous contact for supported missions is the service being provided. TDRS refers to the satellites. The Tracking and Data Relay Satellite System (TDRSS) also includes the wider system. [@TDRS] |
-| European Data Relay System (EDRS) | SpaceDataHighway, a partnership between the European Space Agency (ESA) and Airbus, uses a relay in geostationary orbit. A Sentinel Earth-observation satellite can send data over an optical link, making observations available on the ground sooner. The relay transports someone else’s observations. [@EDRS] |
-| NASA Deep Space Network (DSN) | NASA’s Jet Propulsion Laboratory (JPL) manages a ground network with complexes near Goldstone, Madrid and Canberra. When a deep-space mission credits the DSN, that names the communications and tracking infrastructure supporting the mission. [@DSN] |
+The communications chain includes user terminals, gateways, terrestrial backhaul, network management and customer support. Hughes’ JUPITER ground platform illustrates the importance of gateway and terminal technology to delivering satellite service. A carrier or government customer may obtain a managed connection whose underlying space and ground elements come from several suppliers. [@HUG; @NEX]
 
-### Why this distinction carries into cislunar space
+Spacecraft relay serves a different customer. NASA’s Tracking and Data Relay Satellites (TDRS) provide communications paths for supported missions in Earth orbit. Europe’s European Data Relay System (EDRS) uses relay infrastructure, including optical links, to move observations from Earth-observation spacecraft toward ground users. China’s Tianlian performs a spacecraft-relay role within its national portfolio. Such systems increase contact opportunities and reduce dependence on a mission’s direct passes over individual ground stations. [@TDRS; @EDRS; @CNH]
 
-Queqiao-2 supported Chang’e-6’s lunar far-side mission. NASA’s Lunar Communications Relay and Navigation Systems project (LCRNS) concerns the provision and validation of lunar communications and navigation services, including work with Intuitive Machines. One is a relay with a documented mission use. The other names a service-development effort. Access depends on the operator’s agreement with the user. [Chapter 4](04-architectures-and-strategic-trends.md#who-can-use-a-lunar-relay) compares demonstrated relay service with negotiated future access. [@S31; @LUNAR; @S34]
+The Deep Space Network provides tracking and communications for distant missions through geographically distributed ground complexes. Lunar relays add space-based visibility where direct Earth contact is unsuitable or unavailable. Queqiao-2 supported Chang’e-6, while Lunar Pathfinder, Moonlight and NASA’s lunar service procurements pursue additional capabilities. LunaNet addresses interoperability across communications and navigation services rather than one monolithic constellation. [@DSN; @LUNAR; @S37; @S38; @NAVSURV57; @NAVSURV59]
 
-## 5.9 Industry direction {#industry-direction}
+## 5.9 Industry direction and enduring dependencies {#industry-direction}
 
-Operators increasingly combine orbital regimes and terrestrial connections in managed services. Inmarsat’s NexusWave integrates several networks for maritime customers, while Eutelsat combines OneWeb with its geostationary portfolio. Software-controlled capacity and modern ground platforms let providers adapt service to changing traffic and customer locations. Direct-to-device offerings extend satellite use to ordinary phones, while specialized terminals remain central to high-capacity broadband and safety services. [@NEX; @EUT; @BOE; @HUG; @CELL; @AST]
+The principal trends are growing LEO capacity, multi-orbit service integration, direct-to-device partnerships, more adaptable payloads, consolidation among established operators and closer government use of commercial services. These trends broaden customer choice but also increase the importance of terminals, software, distribution agreements and service continuity. A combined corporate portfolio can contain several networks with different technical and contractual boundaries. [@S26; @EUT; @CELL; @S49]
 
-Ownership consolidation also changes the market. SES completed its acquisition of Intelsat in 2025, bringing additional infrastructure and customer relationships into the group. The operating business, service brand and spacecraft family can therefore have different names. This matters when comparing providers’ reach and the services available under a particular contract. [@S26; @PTSG]
+The enduring constraints are equally important. Spectrum and national authorization govern where service can be offered. Gateways and terrestrial links determine how traffic reaches wider networks. Terminals must be affordable, compatible and appropriate to the operating environment. Large fleets require replenishment and safe operations, while GEO and specialized systems depend on long-life hardware and continuing ground support. The communications market is therefore best understood as an end-to-end infrastructure business with multiple architectures and customer classes. [@ITU; @FCC; @HUG; @S2]
 
 ## Summary
 
-Satellite communications is a portfolio of complementary services. Starlink and other low-orbit networks expand interactive broadband, O3b mPOWER supplies managed high-throughput MEO connectivity, and geostationary fleets remain important for broad-area capacity and broadcast. Military protected and narrowband services, polar payloads, mobile safety networks and mission relays address requirements beyond consumer broadband. The operator’s ground network, terminal ecosystem and service commitments determine how customers can use that capability.
+Satellite communications comprises several large, complementary markets. Starlink and other LEO networks expand broadband access; established GEO operators support broadcast, mobility and institutional connectivity; O3b mPOWER supplies a distinctive managed MEO service; regional and polar systems address geographic needs; and military networks provide specialized wideband, narrowband and protected capabilities. Mobile safety, industrial messaging and spacecraft relay remain important alongside consumer broadband.
+
+The significance of a system lies in the service it delivers to particular users. Orbit, spectrum and payload capacity shape that service, but terminals, gateways, licensing, integration and operating commitments determine whether users can obtain it. Comparing these complete offerings is more informative than ranking satellites or operators by one fleet or capacity number.
