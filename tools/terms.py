@@ -12,7 +12,7 @@ PALETTE = {
     "us-industry": ("U.S. industry", "#176633"),
     "allied": ("Allied government / industry", "#69348A"),
     "china-russia": ("China / Russia", "#A02929"),
-    "other": ("Other", "#000000"),
+    "other": ("Other", "#444444"),
 }
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -41,7 +41,7 @@ def legend():
 
 
 def stylesheet():
-    colors = "\n".join(f'.term-{key}, a.term-{key}:visited, .term-{key} a {{color: {color}; font-weight: 700}}'
+    colors = "\n".join(f'.term-{key}, a.term-{key}:visited, .term-{key} a, .term-{key} strong {{color: {color}; font-weight: 400}}'
                        for key, (_, color) in PALETTE.items())
     return colors + """
 .term-legend { margin: 1rem 0; padding: .75rem 0; border-top: 1px solid #ccc; font-size: .85rem; text-align: left }
@@ -86,6 +86,11 @@ def style_word_copy(docx, printable):
                         props = props[0] if props else style.appendChild(styles.createElement("w:rPr"))
                         node = props.appendChild(styles.createElement("w:color"))
                         node.setAttribute("w:val", color)
+                        for tag in ("w:b", "w:bCs"):
+                            for bold in list(props.getElementsByTagName(tag)):
+                                props.removeChild(bold)
+                            bold = props.appendChild(styles.createElement(tag))
+                            bold.setAttribute("w:val", "0")
                 data = styles.toxml(encoding="utf-8")
             elif item.filename == "word/document.xml":
                 document = minidom.parseString(data)

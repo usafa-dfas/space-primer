@@ -15,7 +15,7 @@ def linked_text(text, matcher, web):
         if cursor < match.start():
             result.extend(text_nodes(text[cursor:match.start()]))
         attr = ["", ["term-" + group], []]
-        label = {"t": "Strong", "c": text_nodes(match[0])}
+        label = {"t": "Span", "c": [["", [], []], text_nodes(match[0])]}
         if not web:
             label = {"t": "Span", "c": [["", [], [["custom-style", style_name(group)]]], [label]]}
         target = matcher.link_target(anchor, web)
@@ -34,6 +34,23 @@ def annotate(node, matcher, web):
     if isinstance(node, dict):
         if node.get("t") not in {"Link", "Image", "Code", "CodeBlock", "Math", "RawInline", "RawBlock"} and "c" in node:
             node["c"] = annotate(node["c"], matcher, web)
+            if node.get("t") == "Strong":
+                # Keep editorial emphasis on surrounding prose, but let defined
+                # terms use their normal-weight character style in both editions.
+                parts, bold = [], []
+                for child in node["c"]:
+                    if child.get("t") == "Link" and any(
+                            cls.startswith("term-") for cls in child["c"][0][1]):
+                        if bold:
+                            parts.append({"t": "Strong", "c": bold})
+                            bold = []
+                        parts.append(child)
+                    else:
+                        bold.append(child)
+                if parts:
+                    if bold:
+                        parts.append({"t": "Strong", "c": bold})
+                    return {"t": "Span", "c": [["", [], []], parts]}
     elif isinstance(node, list):
         result = []
         buffer = []

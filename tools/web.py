@@ -78,7 +78,7 @@ def definition_text(detail, matcher, current_name, web):
     end = 0
     for match, anchor, group in matcher.matches(detail):
         parts.append(markdown_label(detail[end:match.start()]))
-        label = "**" + markdown_label(match[0]) + "**"
+        label = markdown_label(match[0])
         style = f".term-{group}" if web else f'custom-style="{style_name(group)}"'
         label = f"[{label}]{{{style}}}"
         if anchor != term_id(current_name):
@@ -159,7 +159,7 @@ def name_index(records, pages):
                 "Names, abbreviations, and former names from the coverage register. "
                 "Linked entries open the relevant passage or chapter."]
     printed = ["# Name and acronym index", "", "Names, abbreviations, and former names in alphabetical order. Chapter numbers and appendix labels identify where to read more."]
-    key = " · ".join(f'[**{label}**]{{custom-style="{style_name(group)}"}}'
+    key = " · ".join(f'[{label}]{{custom-style="{style_name(group)}"}}'
                      for group, (label, _) in PALETTE.items())
     printed.extend(["", "Term colors in this edition", "", key])
     letter = None
@@ -175,14 +175,14 @@ def name_index(records, pages):
             printed.extend(["", f"## {initial}", ""])
             letter = initial
         if term.casefold() in ambiguous and term.casefold() not in shown:
-            heading = f"**{term}** has multiple meanings. The entries below define each use."
+            heading = f"{term} has multiple meanings. The entries below define each use."
             for output in (sections, printed):
                 output.append(f"- [{heading}]{{#senses-{term_id(term)}}}")
             shown.add(term.casefold())
         label = markdown_label(label)
         group = record["Affiliation"]
         anchor = " #" + term_id(record["Name"]) if canonical else ""
-        print_label = f'[**{label}**]{{{anchor} custom-style="{style_name(group)}"}}'
+        print_label = f'[{label}]{{{anchor} custom-style="{style_name(group)}"}}'
 
         locator = ""
         if href:
@@ -196,9 +196,7 @@ def name_index(records, pages):
                     print_label = f"[{print_label}](#{href.split('#', 1)[1]})"
         printed.append(f"- {print_label}{locator} — {definition_text(detail, matcher, record['Name'], False)}")
         if href:
-            label = f"[**{label}**]({href})"
-        else:
-            label = f"**{label}**"
+            label = f"[{label}]({href})"
         label = f"[{label}]{{.term-{group}{anchor}}}"
         sections.append(f"- {label}" + (f" — {definition_text(detail, matcher, record['Name'], True)}" if detail else ""))
     return "\n".join(sections), "\n".join(printed)
