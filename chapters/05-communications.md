@@ -23,12 +23,12 @@ Starlink is a major driver of the shift toward mass-market low Earth orbit broad
 
 Eutelsat OneWeb emphasizes enterprise, mobility and government connectivity through partners, complementing Eutelsat’s geostationary business. Telesat Lightspeed is another enterprise-oriented development, with MDA Space supplying spacecraft and Canadian landing stations forming part of its ground network. These systems give institutional customers additional procurement choices and opportunities to integrate space links into existing networks. [@EUT; @MDA; @TELS]
 
-| Operator and names a reader may hear | Business and evidence to look for |
+| Operator and names a reader may hear | Portfolio and market significance |
 | -------------------- | ----------------------------------------------------------- |
-| Eutelsat / OneWeb | One operator combines a GEO fleet, including a substantial broadcast business, with the OneWeb LEO constellation. Distribution partners and enterprise customers are prominent in its connectivity business. Separate the financial performance of a group from that of a single orbit or product. [@EUT] |
-| SES / Intelsat / O3b mPOWER | SES completed its Intelsat acquisition in July 2025. Intelsat survives in program and subsidiary names, including a U.S. government contract. O3b mPOWER is SES’s MEO network. The group’s acquisition and the constellation’s expansion are separate events. [@S26; @PTSG; @SES] |
+| Eutelsat / OneWeb | One operator combines a GEO fleet, including a substantial broadcast business, with the OneWeb LEO constellation. Distribution partners and enterprise customers are prominent in its connectivity business. Its multi-orbit portfolio serves both established media distribution and growing enterprise connectivity markets. [@EUT] |
+| SES / Intelsat / O3b mPOWER | SES completed its Intelsat acquisition in July 2025. Intelsat survives in program and subsidiary names, including a U.S. government contract. O3b mPOWER is SES’s MEO network. The combined GEO and MEO portfolio spans media, mobility, enterprise and government markets. [@S26; @PTSG; @SES] |
 | Viasat / Inmarsat | ViaSat-3 is a high-capacity GEO fleet. Its second flight unit launched in 2025 and entered service in 2026. Inmarsat’s NexusWave maritime offering combines connectivity from multiple networks. A ship’s subscription can draw on more than one satellite family. [@VIA; @NEX] |
-| Telesat / Lightspeed | Canadian operator Telesat selected MDA Space as spacecraft prime. Telesat’s 2026 announcement of landing stations in Quebec and Saskatchewan records progress on the ground network. That is a different milestone from entering commercial service. [@MDA; @TELS] |
+| Telesat / Lightspeed | Canadian operator Telesat selected MDA Space as spacecraft prime. Telesat’s 2026 announcement of landing stations in Quebec and Saskatchewan records progress on the ground network. The planned network targets institutional connectivity through a space and ground architecture developed together. [@MDA; @TELS] |
 
 ## 5.3 O3b mPOWER in the market {#o3b-mpower-in-the-market}
 
@@ -36,26 +36,20 @@ O3b mPOWER occupies an important position between low Earth orbit broadband and 
 
 SES takes its name from Société Européenne des Satellites (European Satellite Company). O3b means “the other three billion,” referring to populations underserved by terrestrial connectivity. mPOWER identifies the second generation. Service began in 2024, and spacecraft 11–13 launched in September 2026 with their added capacity forecast for mid-2027. [@SES; @SESQ]
 
-| When the customer is… | What the communications purchase looks like |
-| -------------------- | ----------------------------------------------------------- |
-| A broadcaster | Distribution of the same content to many receiving sites. Eutelsat’s video business in geostationary Earth orbit (GEO) is a familiar reference. Its OneWeb low Earth orbit (LEO) business serves different connectivity markets. [@EUT] |
-| An airline, shipowner or telecom operator | Capacity sold to a business, often packaged with terminals, installation and network management. Viasat’s aviation portfolio and Inmarsat’s maritime NexusWave service illustrate what the passenger or crew may never see. [@VIA; @NEX] |
-| A military organization or a space mission | The purchaser may require protected communications or delivery of data from another spacecraft. Wideband Global SATCOM (WGS, where SATCOM means satellite communications), Advanced Extremely High Frequency (AEHF) satellites and the Tracking and Data Relay Satellites operated by the U.S. National Aeronautics and Space Administration (NASA) answer three distinct needs. [@WGS; @AEHF; @TDRS] |
-
 ## 5.4 China and regional operators {#china-and-regional-operators}
 
-China’s communications portfolio includes long-established broadcast and mobile satellite programs as well as new LEO broadband networks. “China launched another internet satellite” leaves several plausible interpretations. The most useful identifying details are the operator or sponsor, the Chinese or English program name, and the service the announcement actually documents. [@CNH; @CT; @SATNET; @QF]
+China’s communications portfolio includes long-established broadcast and mobile satellite programs as well as new LEO broadband networks. National and regional initiatives pursue broadband capacity alongside established mobile, broadcast and spacecraft-relay services. Their different sponsors and customers make them distinct parts of China’s telecommunications infrastructure. [@CNH; @CT; @SATNET; @QF]
 
-| Name or family | How to identify the system |
+| Name or family | Operator, service and significance |
 | -------------------- | ----------------------------------------------------------- |
-| Guowang / China SatNet | Guowang, often translated as “national network,” is associated with China Satellite Network Group. Some launch notices identify low-orbit satellite-internet batches without giving the marketing name. Preserve the label actually published when attributing a specific launch. [@SATNET; @CN29] |
-| Qianfan / SpaceSail / Thousand Sails | Shanghai-backed broadband network. Its operator’s service demonstrations and the Ministry of Industry and Information Technology’s fleet reports document different stages in bringing customers online. [@SH; @QF; @SATNET] |
-| Tiantong / China Telecom | A mobile satellite communications family. The China Academy of Space Technology (CAST) appears as spacecraft developer and China Telecom as the ground-side service organization. A report about a satellite-capable handset can concern this GEO mobile network rather than a new LEO broadband project. [@CT] |
+| Guowang / China SatNet | Guowang, often translated as “national network,” is associated with China Satellite Network Group. The national initiative provides a major state-backed path toward large-scale LEO broadband infrastructure. [@SATNET; @CN29] |
+| Qianfan / SpaceSail / Thousand Sails | Shanghai-backed broadband network. Its deployment and service demonstrations represent a separate route to large-scale connectivity, alongside the national Guowang initiative. [@SH; @QF; @SATNET] |
+| Tiantong / China Telecom | A mobile satellite communications family. The China Academy of Space Technology (CAST) appears as spacecraft developer and China Telecom as the ground-side service organization. Its GEO architecture extends mobile connectivity beyond terrestrial coverage, serving a different market from high-capacity LEO broadband. [@CT] |
 | Zhongxing / Tianlian | China Satcom (China Satellite Communications Co.) reports on television distribution using Zhongxing 9B. The operator’s name is distinct from China SatNet. Tianlian is China’s space data-relay family, relevant when the customer is another spacecraft. [@CNH; @CSAT] |
 
 Congressional testimony in 2024 identified Fenghuo and Shentong as likely Chinese People’s Liberation Army (PLA) designations associated with military communications satellites publicly listed under ChinaSat names. The witness labeled those associations as assessments. A public launch name by itself is insufficient to infer military control or identify an operational user. [@PLACom]
 
-Regional fleets serve identifiable customers that global totals obscure. India’s GSAT-N2, also called GSAT-20, is a high-throughput mission of NewSpace India Limited (NSIL) designed for broadband and in-flight connectivity across India. In Russia, the Russian Satellite Communications Company (RSCC) lists Express satellites and services for broadcasting and data. In the United Arab Emirates, Space42’s reporting uses Yahsat and Thuraya names in its satellite communications business. Together these cases show why a list ranked only by LEO fleet size would give an incomplete account of who provides communications. [@GSAT; @RSS; @UAE]
+Regional fleets serve identifiable customers that global totals obscure. India’s GSAT-N2, also called GSAT-20, is a high-throughput mission of NewSpace India Limited (NSIL) designed for broadband and in-flight connectivity across India. In Russia, the Russian Satellite Communications Company (RSCC) lists Express satellites and services for broadcasting and data. In the United Arab Emirates, Space42’s reporting uses Yahsat and Thuraya names in its satellite communications business. These regional providers support national connectivity, broadcasting and specialized mobile markets alongside the global operators. [@GSAT; @RSS; @UAE]
 
 ## 5.5 U.S. military communications families {#u.s.-military-communications-families}
 
