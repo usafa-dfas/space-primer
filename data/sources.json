@@ -50,6 +50,14 @@
     "title": "USSF Combat Forces Command · Command history and SpOC redesignation",
     "url": "https://www.ussf-cfc.spaceforce.mil/About-Us/About-Combat-Forces-Command"
   },
+  "CHANDRA": {
+    "title": "NASA · Chandra X-ray Observatory mission",
+    "url": "https://science.nasa.gov/mission/chandra/"
+  },
+  "CLIPPER": {
+    "title": "NASA · Europa Clipper mission",
+    "url": "https://science.nasa.gov/mission/europa-clipper/"
+  },
   "CMSA": {
     "title": "China Manned Space Agency · Agency responsibilities",
     "url": "https://en.cmse.gov.cn/management/cmsa/"
@@ -65,6 +73,10 @@
   "CNSA": {
     "title": "China National Space Administration · Organization and responsibilities",
     "url": "https://www.cnsa.gov.cn/english/n6465645/n6465650/c10003676/content.html"
+  },
+  "COPERNICUS": {
+    "title": "European Space Agency · Copernicus and the Sentinel missions",
+    "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus"
   },
   "CSAT": {
     "title": "China Satcom · 2024 corporate responsibility report (Chinese)",
@@ -114,6 +126,10 @@
     "title": "European Commission · Revised IRIS² implementation agreement, August 2026",
     "url": "https://defence-industry-space.ec.europa.eu/european-union-accelerating-and-reinforcing-iris2-2026-08-07_en"
   },
+  "EUCLID": {
+    "title": "European Space Agency · Euclid mission",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid"
+  },
   "EUT": {
     "title": "Eutelsat · 2025–26 universal registration document",
     "url": "https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf#page=23"
@@ -162,9 +178,17 @@
     "title": "JAXA · Staged H3 launch responsibility transition, November 2026 (Japanese)",
     "url": "https://www.jaxa.jp/press/2026/11/20261120-1_j.html"
   },
+  "HUBBLE": {
+    "title": "NASA · Hubble Space Telescope mission",
+    "url": "https://science.nasa.gov/mission/hubble/"
+  },
   "HUG": {
     "title": "Hughes · JUPITER satellite ground platform",
     "url": "https://www.hughes.com/what-we-offer/satellite-ground-systems/jupiter-system"
+  },
+  "ICEYE": {
+    "title": "ICEYE · Satellite radar Earth observation and flood intelligence",
+    "url": "https://www.iceye.com/"
   },
   "IND": {
     "title": "ISRO · Indian space sector reforms and institutional responsibilities",
@@ -193,6 +217,14 @@
   "JPL": {
     "title": "NASA / JPL-Caltech · JPL prime contract update",
     "url": "https://www.jpl.nasa.gov/news/jpl-prime-contract-update/"
+  },
+  "JUICE": {
+    "title": "European Space Agency · Jupiter Icy Moons Explorer",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice"
+  },
+  "JUNO": {
+    "title": "NASA · Juno mission",
+    "url": "https://science.nasa.gov/mission/juno/"
   },
   "KZ": {
     "title": "CNSA · Kuaizhou, Expace and industrial production",

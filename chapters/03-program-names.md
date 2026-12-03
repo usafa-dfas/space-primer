@@ -2,25 +2,29 @@
 
 ## Overview
 
-A change on a briefing slide can reflect a renamed command, a new purchase within an existing program, or an entirely different spacecraft. The name alone rarely tells the reader which happened. This chapter follows each kind of change through the issuing organization and the date of its record.
+Space terminology identifies institutions, mission functions, procurement structures and hardware generations. The same system may have a development name, an operational designation and a commercial brand. This chapter provides a compact guide to those naming conventions so readers can connect a program to its purpose, institutional owner and place in a larger architecture.
 
-A faculty member comparing two U.S. Space Force briefings might find Space Operations Command (SpOC) in the older one and Combat Forces Command (CFC) in the newer one. On November 3, 2025, the service redesignated SpOC as CFC. Counting the two headings as separate field commands would count one organizational lineage twice. A useful caption for the older briefing is “Space Operations Command, redesignated Combat Forces Command in 2025.” It preserves the name the audience heard and gives a reader the name to search for today. [@CFC]
+## 3.1 Mission and service terminology {#mission-and-service-terminology}
 
-## 3.1 Which command does the speaker mean?
+Communications, navigation, reconnaissance, warning and tracking describe services or mission functions. Wideband, narrowband and protected communications distinguish user needs within one mission area. A constellation is a group of spacecraft, while an architecture can also include ground systems, communications links and user equipment. These levels connect a named satellite to the capability that the customer receives. [@WGS; @MUOS; @AEHF; @S6]
 
-“Space Command” creates a different problem. U.S. Space Command (USSPACECOM) is a joint combatant command. It employs assigned forces. Combat Forces Command is a U.S. Space Force field command that prepares forces for employment. A third name, Space Systems Command (SSC), belongs to the field command that acquires and fields systems. The verb in a briefing often supplies the best clue. An award for launch services points toward the acquisition organization. A statement about joint employment points toward the combatant command. Confirm the attribution against the issuer before assigning responsibility. [@SPC; @CFC; @NSSL]
+Operational, deploying and in development describe different stages of capability. Contract awards authorize work, launches put hardware in space, and commissioning establishes readiness for use. A service can expand through all three stages while an earlier generation continues operating. [@SES; @SESQ; @SDA]
+
+## 3.2 Which command does the speaker mean? {#which-command-does-the-speaker-mean}
+
+Command terminology identifies operational responsibility. U.S. Space Command (USSPACECOM) employs assigned forces as a joint combatant command. Within the U.S. Space Force, Combat Forces Command prepares forces, Space Systems Command (SSC) acquires systems, and Space Training and Readiness Command supports training and doctrine. These institutional functions connect acquisition, readiness and operational employment. [@SPC; @CFC; @NSSL; @STAR]
 
 Similar English initials can also obscure an industrial relationship. The China Academy of Space Technology (CAST), called the Fifth Academy, belongs to China Aerospace Science and Technology Corporation (CASC). China Aerospace Science and Industry Corporation (CASIC) is a separate industrial group associated with Expace and the Kuaizhou launch family. A release crediting the Fifth Academy with spacecraft development identifies a particular developer within CASC. Substituting CASIC would change the organization receiving credit. [Chapter 2, China’s public institutions and industrial groups](02-organizations.md#chinas-public-institutions-and-industrial-groups) sets those names alongside the civil and military institutions. [@CAST; @S28; @CN29; @KZ]
 
-## 3.2 How to read a designation from the outside in
+## 3.3 How to read a designation from the outside in {#how-to-read-a-designation-from-the-outside-in}
 
 Procurement names often move from the broad program to a smaller unit of work. The innermost label can identify a purchasing category in one program and a spacecraft function in another.
 
-In **National Security Space Launch (NSSL) Phase 3 Lane 2**, the first words identify the U.S. program that buys launch services. “Phase 3” places the procurement in a particular round of acquisition. “Lane 2” identifies a category within that round. In April 2025 the Space Force awarded Lane 2 contracts to three providers. In a later announcement SSC identified mission assignments for fiscal year 2026. To identify which company received a particular mission, consult the assignment announcement. To establish that the mission flew, look for a dated launch record. [@NSSL; @ORDER]
+National Security Space Launch (NSSL) purchases launch services. Phase 3 identifies an acquisition round and Lane 2 identifies a category within it. Contracts establish providers and terms, while mission assignments place particular work with those providers. The framework shapes which firms can compete and how the government secures access to orbit. [@NSSL; @ORDER]
 
 The Space Development Agency (SDA) uses a different vocabulary for its Proliferated Warfighter Space Architecture (PWSA). Consider **Tranche 1 Transport**. A *tranche* groups successive deliveries of capability. A *layer* groups spacecraft by function. Transport moves data, while Tracking supports missile warning and tracking. The numeral identifies the acquisition generation and the final word identifies the job. A reported total for a tranche can therefore include spacecraft with different functions. [Chapter 2, Buying an architecture in increments](02-organizations.md#buying-an-architecture-in-increments) shows how the distinction affects a reported count. [@S6; @SDA]
 
-## 3.3 Does a new label mean a new system?
+## 3.4 Does a new label mean a new system? {#does-a-new-label-mean-a-new-system}
 
 A reader reconciling two inventories needs to know what each label counts. Weather operations assign names to orbital roles, commercial operators name products, and manufacturers distinguish generations of hardware.
 
@@ -34,4 +38,4 @@ For an example in which the new generation adds capacity to an operating network
 
 ## Summary
 
-Keep a former name with its date when tracing organizational history. In acquisitions, retain the phase, lane, tranche or layer that identifies the work. In a fleet inventory, count spacecraft, while recording brands and operational assignments separately. These distinctions keep one asset from appearing twice and two generations from disappearing into one label.
+A useful program description combines the name with its mission, responsible institution and generation or acquisition increment. Acronyms identify many of these relationships, while aliases preserve continuity through reorganizations and commercial rebranding. The glossary provides the expansions and former names needed to follow those relationships across chapters.

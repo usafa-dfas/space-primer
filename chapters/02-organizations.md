@@ -2,11 +2,11 @@
 
 ## Overview
 
-A mission announcement often places a national flag beside a spacecraft and several company logos. Those credits can represent funding, construction, operations, regulation or purchase of a service. Following the responsibilities from a crewed flight to public procurements explains why different organizations can each give an authoritative account of one part of a mission.
+The space sector is organized around public sponsors, armed forces, civil agencies, manufacturers, launch providers, operators, research institutions and regulators. These roles determine who sets requirements, owns infrastructure and delivers services. The United States and China have the broadest institutional portfolios, while European and other national ecosystems contribute major independent programs and specialized capabilities.
 
-## One mission, several claims on its success
+## 2.1 Institutional roles and industrial relationships {#one-mission-several-claims-on-its-success}
 
-International missions distribute responsibility for hardware, crew and flight operations among institutions. For Artemis II the U.S. National Aeronautics and Space Administration (NASA) led the flight, the European Space Agency (ESA) supplied the service module, and the Canadian Space Agency (CSA) supplied an astronaut. [@NASAII; @ESM]
+Civil agencies fund exploration and scientific missions. Armed forces generate and employ operational capabilities. Industrial primes integrate spacecraft, specialist suppliers provide subsystems, and operators manage the resulting infrastructure. Universities and laboratories develop instruments and interpret results. International missions distribute these responsibilities among partners, as in NASA’s Artemis program and the European and Canadian contributions to it. [@NASAII; @ESM; @CAN; @JPL]
 
 | Name in the announcement | What the name tells you in this case |
 | -------------------- | ----------------------------------------------------------- |
@@ -16,7 +16,7 @@ International missions distribute responsibility for hardware, crew and flight o
 
 The same distinction matters after launch. The organization that commissions a spacecraft can assign it a new operational role. [Chapter 3](03-program-names.md#does-a-new-label-mean-a-new-system) follows one weather satellite through those name changes. [@GOES]
 
-## 2.1 U.S. military space and intelligence
+## 2.2 U.S. military space and intelligence {#u.s.-military-space-and-intelligence}
 
 The U.S. Space Force (USSF) is a military service. U.S. Space Command (USSPACECOM) is a joint combatant command. The service organizes, trains and equips forces. The combatant commander employs assigned forces in carrying out the joint mission. In conversation, “Space Command” alone can erase the most important distinction in the sentence. [@SPC; @STAR]
 
@@ -29,7 +29,7 @@ The U.S. Space Force (USSF) is a military service. U.S. Space Command (USSPACECO
 
 A second distinction concerns intelligence. The National Reconnaissance Office (NRO) designs, builds, launches and operates reconnaissance satellites. The National Geospatial-Intelligence Agency (NGA) produces and delivers geospatial intelligence using imagery, mapping and other geospatial information. An NRO collection system, an NGA intelligence product and a military unit using that product belong at different points in the same account. The agencies also work with partners, so product provenance matters more than a neat one-to-one diagram. [@NRO; @NGA]
 
-## 2.2 Civil agencies, regulators and customers
+## 2.3 Civil agencies, regulators and customers {#civil-agencies-regulators-and-customers}
 
 Weather and land imaging offer two enduring models of U.S. civil space. For the GOES-R series, the National Oceanic and Atmospheric Administration (NOAA) and NASA partnered on acquisition and launch. NOAA issues the operational service announcements. For Landsat 9, NASA was responsible for the space segment and launch, while the U.S. Geological Survey operates the mission and manages data acquisition, archiving and distribution. A forecaster seeking GOES service news and a scientist seeking Landsat data therefore start at different agencies. [@GOES; @LAND]
 
@@ -42,7 +42,7 @@ NASA’s Jet Propulsion Laboratory (JPL) illustrates another institutional form.
 | Department of Commerce | Commercial remote-sensing licensing is a separate function. Its relevance depends on what the payload does. [@REG] |
 | International Telecommunication Union (ITU) | Administrations submit satellite-network filings and coordinate spectrum and associated orbit use. A filing records a regulatory step. Counting filed satellites as deployed spacecraft would inflate a fleet inventory. [@ITU] |
 
-## 2.3 What the government bought
+## 2.4 Procurement and the commercial industrial base {#what-the-government-bought}
 
 A government customer can buy a spacecraft, a launch, capacity on a network, or a finished service. Knowing the purchase explains why a contractor’s name appears and which milestone matters next. A manufacturer can finish its work well before the user receives a service. A service provider may retain ownership of the entire fleet.
 
@@ -58,7 +58,7 @@ The Space Development Agency orders successive generations, called tranches, of 
 
 The Space Force’s Commercial Space Strategy and SSC’s Commercial Space Office give a second acquisition vocabulary. Commercial integration can mean procuring an existing service and arranging the conditions under which the government can rely on it. That makes a provider’s service agreement as relevant to the government customer as the spacecraft design. [@S49; @S50]
 
-## 2.4 China’s public institutions and industrial groups
+## 2.5 China’s public institutions and industrial groups {#chinas-public-institutions-and-industrial-groups}
 
 Several Chinese institutions routinely appear in English as “the Chinese space agency.” The State Administration for Science, Technology and Industry for National Defense (SASTIND) has a civilian coordinating role. The names below identify different responsibilities for civil cooperation, human spaceflight, military organization and industrial production. [@DIA]
 
@@ -72,21 +72,19 @@ Several Chinese institutions routinely appear in English as “the Chinese space
 
 The Chinese Academy of Sciences (CAS) is another institution. It is a source of scientific reporting, including on samples returned by Chang’e-6. CAS, CASC, CASIC and CAST are four separate entries in an index. English initials are especially poor evidence for an organizational relationship. On a first mention, pairing the full name with a particular mission or product helps an unfamiliar audience recognize it again. [@S31; @S28; @KZ; @CAST]
 
-## 2.5 Reading a Chinese launch announcement
+## 2.6 China’s operators and commercial enterprises {#reading-a-chinese-launch-announcement}
 
-Two official accounts of the November 9, 2026 launch of China’s 29th low-orbit satellite-internet group highlight different institutions. CNSA’s account credits the Fifth Academy with the satellites and the Eighth Academy with the Long March 12 rocket. The Ministry of Industry and Information Technology (MIIT) reports its frequency coordination and radio licensing. Together these accounts identify an industrial chain and a regulatory authority. Neither supplies a date when a customer could buy broadband from the satellites. [@CN29; @MIIT]
-
-“Group 29” is the issuer’s batch designation. A release that credits a manufacturer and launch vehicle may leave the network operator unnamed. [Chapter 1](01-current-space-landscape.md#which-chinese-network-does-a-number-describe) compares that batch with a separate Qianfan fleet count. [@SATNET; @QF; @CN29]
+China’s broadband sector includes China Satellite Network Group’s Guowang initiative and the separate Shanghai-backed Qianfan network. Spacecraft production draws on established industrial academies, while national regulators manage spectrum and service permissions. China Mobile and China Telecom connect space infrastructure to terrestrial telecommunications markets. This combination of industrial production, network deployment and terrestrial distribution is important to the development of large satellite services. [@SATNET; @QF; @CN29; @MIIT; @CT]
 
 ### More than one route to orbit
 
-LandSpace’s Zhuque-2E Y6 carried two named satellites in June 2026, SpaceSail DTC 01 and China Mobile 02. This pairs a commercially branded launch vehicle with telecommunications payloads. It also shows why the word “commercial” gives an incomplete picture of a mission. A commercial launch firm, a Shanghai-backed constellation effort and a telecommunications company can all appear in one manifest. The manifest establishes a flight. A commercial phone service would require separate evidence. [@ZQ; @SATNET]
+LandSpace represents China’s commercially branded launch sector. Its Zhuque family serves customers that include telecommunications projects. Expace and its Kuaizhou rockets have a different industrial relationship through China Aerospace Science and Industry Corporation. The sector therefore contains several ownership and procurement models, all participating alongside the established national launch programs. [@ZQ; @KZ; @SATNET]
 
 ### A link to the cislunar survey
 
 Chang’e-6 names the lunar far-side sample-return mission. Queqiao-2 names the relay that supported it. The International Lunar Research Station (ILRS) names a cooperation initiative. The first two can be discussed together as a mission and an enabling service. The third belongs in a discussion of partnerships and future infrastructure. This distinction matters for national-security conversations about which cislunar services already have flight heritage and which reflect an announced policy objective. [@S31; @LUNAR; @S32]
 
-## 2.6 Europe and other major space institutions
+## 2.7 Europe and other major space institutions {#europe-and-other-major-space-institutions}
 
 Europe can speak through a European Union (EU) institution, an intergovernmental agency, a national government or a company. Galileo is an EU program. The European Commission has overall responsibility, ESA has a technical development role, and the EU Agency for the Space Programme (EUSPA) manages service provision. Meteosat Third Generation gives a different division of labor. ESA develops the satellites with industry, the European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT) operates them for weather services, and Thales Alenia Space and OHB appear on the industrial team. [@S47; @MTG]
 
@@ -102,4 +100,4 @@ Different institutions can represent the same country in different agreements. T
 
 ## Summary
 
-Attribution follows responsibility. In a crewed mission the transport provider and the agency supplying an astronaut have different deliverables. In a procurement the buyer and operator may also differ. Identifying who can certify the next milestone gives a reader a practical way to choose among agency, company and regulator accounts.
+Government agencies and armed forces establish major mission requirements, industry builds and operates much of the infrastructure, and regulators govern access to launch, spectrum and markets. U.S. and Chinese institutional structures differ, while European activity distributes responsibility across regional and national bodies. Understanding these relationships explains an organization’s authority, customers and strategic importance.

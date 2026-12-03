@@ -2,9 +2,21 @@
 
 ## Overview
 
-Space activity is measured in spacecraft, launches, money and service to users. Each measure describes a different part of the industry. The annual economic picture below provides a baseline. A lunar flight, a broadband deployment and a Chinese launch announcement then show how to connect a headline to the organization, unit of measure and date behind it.
+Space activity spans communications, navigation, Earth observation, national security, science and human exploration. Commercial operators supply widely used connectivity and information services. Governments sustain global navigation, strategic systems and exploration campaigns, while public and private missions share launch, manufacturing and ground infrastructure. This chapter surveys those portfolios, the principal space ecosystems and the changes reshaping their scale through the December 1, 2026 evidence cutoff.
 
-## 1.1 A dated picture of scale
+## 1.1 Mission portfolios and their importance {#mission-portfolios-and-their-importance}
+
+| Portfolio | Principal systems and institutions | Why it matters |
+| ---------------- | -------------------------------- | ------------------------------ |
+| Communications | Starlink, SES, Eutelsat, Viasat and national military networks | Connects users beyond terrestrial networks, distributes media and supports mobile and government operations. [@SX; @SES; @EUT; @VIA; @WGS] |
+| Navigation and timing | GPS, BeiDou, Galileo and GLONASS | Supplies common position and time references for transport, infrastructure and military users. [@GNSS; @S47; @S30] |
+| Earth observation | Landsat, GOES, Meteosat, NISAR and commercial imagery | Supports weather forecasting, environmental monitoring, mapping and intelligence. [@LAND; @GOES; @MTG; @S46; @S27] |
+| National security | Reconnaissance, protected communications and missile-warning architectures | Provides information and connectivity essential to military planning and operations. [@NRO; @AEHF; @S10; @S6] |
+| Science and human activity | Webb, planetary missions, the International Space Station, Tiangong and lunar programs | Extends scientific knowledge, enables research in orbit and sustains capabilities for activity beyond Earth. [@WEBBM; @ISS; @CMSA; @S31] |
+
+The industrial base links these portfolios. SpaceX combines launch with spacecraft production and network operation. Boeing, Lockheed Martin, Northrop Grumman, Airbus and Thales Alenia Space supply major spacecraft and payloads. China Aerospace Science and Technology Corporation organizes large portions of China’s launch and spacecraft production. Their influence extends across the missions that buy their products. [@S15; @SX; @BOE; @LM; @ESM; @MTG; @S28]
+
+## 1.2 A dated picture of scale {#a-dated-picture-of-scale}
 
 An inventory counts what exists on one date. Launch and revenue figures measure activity over a period. The Satellite Industry Association (SIA), a U.S. industry trade group, published its annual industry estimates on May 13, 2026. Its figures describe calendar year 2025. They provide a baseline for reading the developments in this chapter through the December 1, 2026 evidence cutoff. [@S1]
 
@@ -17,13 +29,13 @@ An inventory counts what exists on one date. Launch and revenue figures measure 
 
 Ground equipment accounted for more than half of the reported revenue. A survey organized solely around launch vehicles and spacecraft would miss much of what customers bought. Government procurement figures use a different accounting boundary. A multiyear spacecraft award records a commitment for future work, while an industry revenue estimate covers activity during a defined reporting year. [@S1; @ESS]
 
-## 1.2 Who contributed what to a lunar flight?
+## 1.3 National programs and international partnerships {#who-contributed-what-to-a-lunar-flight}
 
-The crew list and equipment manifest for Artemis II describe different international contributions. Canada supplied a crew member and Europe supplied Orion’s European Service Module. Both contributions flew on the U.S.-led mission. [Chapter 2](02-organizations.md#one-mission-several-claims-on-its-success) identifies the agencies and the industrial prime responsible for those contributions. [@NASAII; @ESM]
+The United States combines large civil, military and intelligence programs with a substantial commercial sector. NASA leads science and exploration, while the Space Force and intelligence agencies acquire systems for national security. European activity combines European Union programs, European Space Agency cooperation and national initiatives. Canada and Japan contribute specialized capabilities to international missions. Artemis II’s European service module and Canadian crew participation illustrate the industrial and operational depth of those partnerships. [@NASAII; @ESM; @SPC; @NRO; @ISS]
 
-## 1.3 When does a satellite become a service?
+## 1.4 Commercial networks and service growth {#when-does-a-satellite-become-a-service}
 
-O3b mPOWER, the medium Earth orbit broadband network operated by Luxembourg-based SES (Société Européenne des Satellites), illustrates the gap between deployment and service. The manufacturer can date delivery, while the operator can tell a customer when new capacity is expected. [@SES; @BOE; @SESQ]
+Broadband expansion has made spacecraft manufacturing, launches, user terminals and network operations part of one continuing service business. Operators must replenish fleets and commission new capacity as demand changes. SES’s O3b mPOWER is a prominent example of an operating network adding capacity in successive deployments. [@SES; @BOE; @SESQ]
 
 | Date of announcement | Issuer | What the customer could conclude |
 | ------------------ | --------- | -------------------------------------------- |
@@ -33,14 +45,14 @@ O3b mPOWER, the medium Earth orbit broadband network operated by Luxembourg-base
 
 The network had already begun commercial service in 2024. The mid-2027 forecast applied to the capacity those three satellites would add. [Chapter 5](05-communications.md#o3b-mpower-in-the-market) follows the service from the operator to its customers. [@SES; @SESQ]
 
-## 1.4 Which Chinese network does a number describe?
+## 1.5 China’s expanding portfolio {#which-chinese-network-does-a-number-describe}
 
 Guowang, often translated as “national network,” is associated with China Satellite Network Group, also called China SatNet. Qianfan, or Thousand Sails, is a separate Shanghai-backed broadband initiative associated with the SpaceSail name. The U.S.–China Economic and Security Review Commission provides context on the two efforts. [@SATNET; @SH]
 
 On September 16, 2026, China’s Ministry of Industry and Information Technology reported **256 satellites** for Qianfan. Shanghai had previously described an application test in January 2025. One figure counts spacecraft and the test demonstrates an application. Comparing commercial reach requires evidence of service availability or customers for each network. [@QF; @SH]
 
-On November 9, 2026, the China National Space Administration reported the launch of low-orbit satellite-internet **group 29**. The ministry separately described its frequency coordination and licensing work. Here, 29 identifies a batch. Adding it to 256 would combine two different units and silently assign the batch to Qianfan. Retain the issuer’s batch label and the launch date. [Chapter 2, Reading a Chinese launch announcement](02-organizations.md#reading-a-chinese-launch-announcement) identifies the industrial and regulatory participants. [@CN29; @MIIT; @QF]
+China’s wider portfolio includes BeiDou navigation, the Tiangong space station, Chang’e lunar exploration, meteorological satellites and military systems. These programs combine state agencies, industrial academies and a growing range of commercial firms. In broadband, satellite-internet launches and Qianfan deployment show sustained expansion. Their significance lies in the infrastructure and services the networks can support as ground systems and customer access develop. [@S30; @CMSA; @S31; @SATNET; @CN29; @MIIT]
 
 ## Summary
 
-A worldwide fleet count measures a population at one date. Industry revenue measures transactions over a year. For individual missions the useful unit can be smaller still, such as one service module, one launch batch or the capacity available to one customer. Recording the unit and its date makes the comparison reproducible.
+Communications and Earth services account for much of space activity’s daily use. Government navigation, security and science programs supply strategically important capabilities and anchor industrial demand. Proliferated networks, commercial service procurement and expanding Chinese and international programs are changing both the scale of activity and the organizations able to participate.
