@@ -58,7 +58,7 @@ Consistent illumination makes measurements from different dates easier to compar
 
 These examples illustrate measurement strategies rather than a ranking of orbit quality. A ground-track cycle describes repeat geometry; actual usable sampling depends on spacecraft availability, sensor pointing and the constellation. Weather satellites also supply soundings for forecast models, whereas an imaging mission may emphasize surface change. [@LAND; @S46; @SENTORB; @JPSS; @METOP]
 
-Iridium demonstrates why “polar” should not become shorthand for Sun-synchronous imaging. Its high-latitude reach serves communications users, including maritime and aviation customers. Its mission value comes from network continuity and terminal access rather than repeated solar illumination. [@IR; @IRORBIT]
+Iridium demonstrates why “polar” should not become shorthand for Sun-synchronous imaging. Its high-latitude reach serves communications users, including maritime and aviation customers. Its mission value comes from network continuity and terminal access rather than repeated solar illumination. National observing families such as ALOS and Resourcesat use polar and Sun-synchronous mission geometries for different land measurements, further illustrating that orbit classification does not identify the sensor. [@ALOS; @ISROEO] [@IR; @IRORBIT]
 
 ## Medium Earth orbit {#orbit-meo}
 

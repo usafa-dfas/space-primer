@@ -1372,5 +1372,30 @@
     "title": "NASA · Commercial low Earth orbit development",
     "url": "https://www.nasa.gov/humans-in-space/commercial-space/commercial-low-earth-orbit-development-program/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISROEO": {
+    "title": "ISRO · Earth observation satellites and applications",
+    "url": "https://www.isro.gov.in/EarthObservationSatellites.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ALOS": {
+    "title": "JAXA · Advanced Land Observing Satellite program",
+    "url": "https://www.eorc.jaxa.jp/ALOS/en/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GOSAT": {
+    "title": "JAXA · Greenhouse gases Observing SATellite",
+    "url": "https://global.jaxa.jp/projects/sat/gosat/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ENVISION": {
+    "title": "ESA · EnVision Venus mission",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/EnVision",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "VAST": {
+    "title": "Vast · Haven commercial space station program",
+    "url": "https://www.vastspace.com/haven-1",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

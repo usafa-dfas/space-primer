@@ -30,19 +30,27 @@ Spatial resolution describes detail, but revisit describes opportunity and laten
 
 Landsat is a foundational public record of land-surface change. NASA develops and launches the space segment, while the U.S. Geological Survey operates the satellites and manages the archive and distribution. Landsat 9 operates near 705 km in a Sun-synchronous orbit with a 16-day repeat ground track. Its Operational Land Imager 2 (OLI-2) and Thermal Infrared Sensor 2 (TIRS-2) support complementary reflected-light and temperature observations. [@LAND]
 
+Landsat 9 provides 30-metre multispectral and 15-metre panchromatic observations across a roughly 185 km swath; its thermal measurements have a different native spatial sampling. These characteristics favor systematic landscape monitoring rather than identification of the smallest individual objects. [@LAND]
+
 Its significance is continuity as well as image quality. Agriculture, water use, forests, urban growth and ecosystem change require observations that can be compared across seasons and years. A stable public archive supports research and commercial products well beyond the original mission team. Landsat therefore functions as infrastructure for environmental information rather than simply a provider of the newest scene. [@LAND]
 
 ### Copernicus Sentinel missions
 
 The European Union’s Copernicus program combines dedicated Sentinel spacecraft, contributing observations and thematic services. Sentinel-1 supplies C-band synthetic aperture radar; Sentinel-2 provides multispectral land observations; Sentinel-3 supports ocean and land measurements; and Sentinel-5P measures atmospheric composition. The program’s significance is systematic coverage and data access that many other organizations turn into applications. [@COPERNICUS; @SENTRAD; @SENT3; @SENT5P]
 
-Sentinel-1’s radar supports observations through cloud and darkness, useful for flooding, maritime conditions, ice and surface change. Sentinel-2’s reflected-light measurements support vegetation, agriculture and mapping. Their different spectral and geometric characteristics make them complementary. A service combining both can obtain information that neither supplies alone, while still accounting for differences in measurement and observation time. [@SENTRAD; @SENTORB]
+Sentinel-1’s radar supports observations through cloud and darkness, useful for flooding, maritime conditions, ice and surface change. Sentinel-2’s reflected-light measurements support vegetation, agriculture and mapping, using 13 spectral bands sampled at 10, 20 or 60 metres across a roughly 290 km swath. The band-dependent sampling is part of the product specification; “10-metre imagery” does not describe every channel. [@SENTORB] Their different spectral and geometric characteristics make them complementary. A service combining both can obtain information that neither supplies alone, while still accounting for differences in measurement and observation time. [@SENTRAD; @SENTORB]
 
 ### NISAR
 
 The NASA–ISRO Synthetic Aperture Radar mission (NISAR) combines NASA’s L-band radar with the Indian Space Research Organisation’s S-band radar. It operates near 747 km with a 12-day repeat cycle. The mission launched in 2025 and began routine science in January 2026 according to the mission overview used in this edition. [@S46]
 
 NISAR’s importance lies in systematic radar measurements of ecosystems, ice and deformation. Repeated observations can reveal changes in land or ice, including in regions where cloud limits optical collection. Its two radar bands respond differently to vegetation and surfaces, broadening the scientific measurement set. It is a coordinated public observatory with a defined mission and archive, distinct from commercially tasked radar collection. [@S46]
+
+### Other major national observing portfolios
+
+China's Gaofen family is a major part of its high-resolution Earth-observation effort, spanning optical and radar missions rather than one standard sensor. Haiyang missions address ocean observations, complementing the Fengyun weather portfolio. Their significance is the breadth of national measurement infrastructure and its public-service applications. Individual missions and access policies should be identified before assigning a common resolution or user community to an entire family. [@S30]
+
+India's Resourcesat and Cartosat families emphasize resource monitoring and mapping, while Oceansat supports ocean observations and RISAT identifies a radar-imaging family. Together with weather spacecraft, these programs connect national development, agriculture, disaster management and environmental information. Japan's Advanced Land Observing Satellite (ALOS) program includes major land-observation and L-band radar capabilities, while the Greenhouse gases Observing SATellite (GOSAT) program focuses on atmospheric greenhouse gases. These portfolios broaden the survey beyond the U.S.–European open-data systems and the commercial imaging market. [@ISROEO; @ALOS; @GOSAT]
 
 ## 7.3 Weather systems: persistent views and global sounding {#weather-and-climate-products}
 
@@ -69,11 +77,11 @@ China’s Fengyun portfolio similarly combines orbit families rather than one sp
 
 Global Precipitation Measurement (GPM) is a U.S.–Japanese mission and wider international observing effort. Its instruments and partner measurements support estimates of rain and snow, while NASA distributes products at different processing stages. Rapid products support flood and weather applications; more consistently reprocessed records support climate and long-term water-cycle analysis. These products share observations but serve different decision timescales. [@GPMPROD; @GPMBANDS]
 
-Surface Water and Ocean Topography (SWOT), led by NASA and the French space agency CNES with partners, measures water-surface elevation across oceans and inland water bodies. Its importance is connecting sea-surface structure with lakes, reservoirs and rivers in a global observing framework. Radar interferometry supplies a different measurement from an optical map of water extent; the two can be used together to describe changing water conditions. [@SWOT]
+Surface Water and Ocean Topography (SWOT), led by NASA and the French space agency CNES with partners, measures water-surface elevation across oceans and inland water bodies. Its nominal orbit is near 890 km at about 78° inclination. Its importance is connecting sea-surface structure with lakes, reservoirs and rivers in a global observing framework. Radar interferometry supplies a different measurement from an optical map of water extent; the two can be used together to describe changing water conditions. [@SWOT]
 
 ### Ice elevation and mass change
 
-ICESat-2 uses laser altimetry to measure surface elevation, including ice sheets, glaciers, sea ice and vegetation. Its observations support assessment of height and change along the measurement tracks. GRACE Follow-On instead measures changes in Earth’s gravity field through a paired-spacecraft architecture, revealing large-scale redistribution of mass associated with water and ice. Height change and mass change are related but distinct quantities. [@ICESAT2; @GRACEFO]
+NASA’s Ice, Cloud and land Elevation Satellite-2 (ICESat-2), in a near-polar orbit around 500 km, uses laser altimetry to measure surface elevation, including ice sheets, glaciers, sea ice and vegetation. Its observations support assessment of height and change along the measurement tracks. The U.S.–German Gravity Recovery and Climate Experiment Follow-On (GRACE-FO) instead measures changes in Earth’s gravity field through a paired-spacecraft architecture, revealing large-scale redistribution of mass associated with water and ice. Height change and mass change are related but distinct quantities. [@ICESAT2; @GRACEFO]
 
 These missions show why environmental monitoring cannot be reduced to image resolution. A gravity mission does not produce a detailed photograph of a reservoir, yet it can reveal regional water-storage changes. A laser altimeter provides precise track measurements, while broader imaging supplies geographic context. Combining techniques is often necessary to explain a physical change. [@GRACEFO; @ICESAT2; @LAND]
 
@@ -87,7 +95,7 @@ Radio occultation supplies atmospheric profiles by observing how signals from na
 
 ### Optical imaging and monitoring
 
-Planet’s PlanetScope emphasizes repeated land observations and broad monitoring applications. Frequent imagery supports agriculture, water, environmental and infrastructure analysis. Its value lies in the time series and the processing workflow as well as any one scene. Vantor, the name adopted by Maxar Intelligence in October 2025, is associated with WorldView imagery and spatial intelligence, including detailed observation and mapping. These businesses serve overlapping users through different collection and product portfolios. [@PLANETW; @S27]
+Planet’s PlanetScope emphasizes repeated land observations and broad monitoring applications. PlanetScope’s approximately 3-metre-class products favor frequent broad-area monitoring, while delivered sampling and image quality depend on the product and spacecraft generation. Frequent imagery supports agriculture, water, environmental and infrastructure analysis. Its value lies in the time series and the processing workflow as well as any one scene. Vantor, the name adopted by Maxar Intelligence in October 2025, is associated with WorldView imagery and spatial intelligence, including detailed observation and mapping. These businesses serve overlapping users through different collection and product portfolios. [@PLANETW; @S27]
 
 BlackSky combines satellite collection with monitoring and analytics oriented toward rapidly changing activity. The broader commercial market includes both collectors and firms that produce information from several providers’ observations. A customer may therefore buy a finished assessment without owning or directly tasking the sensor responsible for every input. [@BLACKSKY; @NGA]
 
@@ -101,7 +109,7 @@ Radar is not a universal substitute for optical imaging. Frequency, polarization
 
 The Automatic Identification System (AIS) is a vessel broadcast system carrying identification, position and voyage-related information. Satellite receivers extend the collection area beyond coastal reception. AIS data are reports from equipped transmitters; they should not be treated as an independent image-based inventory of every vessel present. [@AIS]
 
-HawkEye 360 provides radio-frequency geospatial information, while Spire supplies services including maritime and atmospheric data. Radio-frequency observations can complement optical and radar collection by adding information about emissions and reporting activity. Interpretation still depends on the measurement, processing and context, particularly where the user seeks to attribute activity to a particular platform or organization. [@HAWKEYE; @SPIRE]
+HawkEye 360 provides radio-frequency geospatial information, while Spire supplies atmospheric observations from navigation-signal radio occultation. Maritime data businesses and contracts should be identified by their dated ownership, rather than assuming a provider retains every historical service line. Radio-frequency observations can complement optical and radar collection by adding information about emissions and reporting activity. Interpretation still depends on the measurement, processing and context, particularly where the user seeks to attribute activity to a particular platform or organization. [@HAWKEYE; @SPIRE]
 
 | Commercial service family | Major examples | Principal customer value |
 |---|---|---|
