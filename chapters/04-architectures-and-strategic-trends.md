@@ -6,6 +6,8 @@ Contemporary space architectures combine spacecraft, ground networks and user te
 
 ## 4.1 Orbital architecture families {#orbital-architecture-families}
 
+The following architecture families serve different coverage and access needs. Major operators often combine them within a broader portfolio.
+
 | Architecture | Representative systems | Strategic and service significance |
 | -------------------- | ---------------------------- | ----------------------------------- |
 | Large low Earth orbit constellations | Starlink, OneWeb, Qianfan, PWSA | Distribute capacity or sensing across many spacecraft. Deployment, replenishment, gateways and coordinated operations become continuing industrial activities. [@SX; @EUT; @QF; @S6] |
