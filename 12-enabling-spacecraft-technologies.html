@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Chapter 12. Enabling spacecraft technologies – Space Primer</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./electromagnetic-spectrum.html" rel="next">
+<link href="./11-payload-technology.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5b9c518c605bb3352c5d56f8c3cab94f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="terms.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./12-enabling-spacecraft-technologies.html">Chapter 12. Enabling spacecraft technologies</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Space Primer</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Space Primer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-current-space-landscape.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 1. The current space landscape</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-organizations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 2. The organizations behind the names</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-program-names.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 3. Program names, acronyms and institutional language</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-architectures-and-strategic-trends.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 4. Architectures and strategic trends</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-communications.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 5. Communications systems and operators</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-navigation-and-timing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 6. Navigation and timing programs</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-earth-observation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 7. Earth observation, weather and environmental services</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-national-security-missions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 8. National security missions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-science-exploration-and-human-activity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 9. Science, exploration and human activity</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-spacecraft-manufacturers-and-platforms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 10. Spacecraft manufacturers and platform portfolios</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-payload-technology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 11. Payload technology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-enabling-spacecraft-technologies.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Chapter 12. Enabling spacecraft technologies</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electromagnetic-spectrum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Electromagnetic spectrum and space systems</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./faculty-discussion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Questions for faculty discussion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./orbits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Orbits and operating regions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./name-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Name and acronym index</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Sources</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+<div class="quarto-sidebar-footer"><div class="sidebar-footer-item">
+<div class="term-legend">
+<strong>Term colors</strong>
+<ul>
+<li class="term-us-government">
+U.S. government / military
+</li>
+<li class="term-us-industry">
+U.S. industry
+</li>
+<li class="term-allied">
+Allied government / industry
+</li>
+<li class="term-china-russia">
+China / Russia
+</li>
+<li class="term-other">
+Other
+</li>
+</ul>
+</div>
+</div></div></nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#enabling-technology-map" id="toc-enabling-technology-map" class="nav-link" data-scroll-target="#enabling-technology-map">12.1 Technology families and mission environments</a></li>
+  <li><a href="#enabling-solar-power" id="toc-enabling-solar-power" class="nav-link" data-scroll-target="#enabling-solar-power">12.2 Solar generation, batteries and deployable arrays</a></li>
+  <li><a href="#enabling-nuclear-power" id="toc-enabling-nuclear-power" class="nav-link" data-scroll-target="#enabling-nuclear-power">12.3 Radioisotope and nuclear power</a></li>
+  <li><a href="#enabling-chemical-propulsion" id="toc-enabling-chemical-propulsion" class="nav-link" data-scroll-target="#enabling-chemical-propulsion">12.4 Chemical propulsion and transport functions</a></li>
+  <li><a href="#enabling-electric-propulsion" id="toc-enabling-electric-propulsion" class="nav-link" data-scroll-target="#enabling-electric-propulsion">12.5 Electric propulsion: Hall and ion systems</a></li>
+  <li><a href="#enabling-thermal" id="toc-enabling-thermal" class="nav-link" data-scroll-target="#enabling-thermal">12.6 Thermal control, cryogenics and stable structures</a></li>
+  <li><a href="#enabling-pointing" id="toc-enabling-pointing" class="nav-link" data-scroll-target="#enabling-pointing">12.7 Pointing, navigation and mechanisms</a></li>
+  <li><a href="#enabling-computing" id="toc-enabling-computing" class="nav-link" data-scroll-target="#enabling-computing">12.8 Computing, radiation tolerance and software</a>
+  <ul class="collapse">
+  <li><a href="#national-portfolios-and-supply-continuity" id="toc-national-portfolios-and-supply-continuity" class="nav-link" data-scroll-target="#national-portfolios-and-supply-continuity">National portfolios and supply continuity</a></li>
+  </ul></li>
+  <li><a href="#enabling-integration" id="toc-enabling-integration" class="nav-link" data-scroll-target="#enabling-integration">12.9 Links, suppliers and capability transitions</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Chapter 12. Enabling spacecraft technologies</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>The same payload can require very different spacecraft support in a short-lived technology demonstration, a broadband constellation, a precision observatory or a planetary probe. Power, propulsion, thermal control, pointing, computing, software and links determine where it can operate and how reliably its measurements or services reach users. These technologies also define industrial dependencies: a small number of suppliers can support many competing spacecraft primes.</p>
+<p>This chapter surveys the principal technology families through recognizable products, developers and mission applications. It emphasizes their demonstrated roles and practical significance. Solar arrays and batteries dominate Earth-orbit power; radioisotope systems enable selected distant or long-lived exploration missions; chemical and electric propulsion serve complementary transport and stationkeeping needs; and pointing, thermal and computing products turn a payload’s potential into repeatable performance. Component descriptions explain these distinctions without providing a design handbook.</p>
+</section>
+<section id="enabling-technology-map" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-technology-map">12.1 Technology families and mission environments</h2>
+<p><span id="lookup-european-cooperation-for-space-standardization"></span></p>
+<p>The first organizing distinction is the mission environment. A frequently replenished <a href="orbits.html#orbit-leo" class="term-other" title="Other"><strong>LEO</strong></a> spacecraft, a 15-year-class <a href="orbits.html#orbit-geo" class="term-other" title="Other"><strong>GEO</strong></a> communications satellite and a distant probe face different eclipse cycles, radiation, communications delays and opportunities for recovery. A technology’s maturity should be connected to those conditions. A flight in <a href="orbits.html#orbit-leo" class="term-other" title="Other"><strong>LEO</strong></a> establishes useful experience but not automatic qualification for every radiation or thermal environment. <a href="https://www.esa.int/Space_Safety/Space_Debris/Mitigating_space_debris">[124]</a> <a href="https://ecss.nl/">[295]</a> <a href="https://nepp.nasa.gov/">[296]</a></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Enabling family</th>
+<th>Recognizable products or suppliers</th>
+<th>Mission contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span id="lookup-azur-space">Solar power and storage</span></td>
+<td><a href="name-index.html#term-spectrolab" class="term-us-industry" title="U.S. industry"><strong>Spectrolab</strong></a> and <a href="name-index.html#term-azur-space" class="term-allied" title="Allied government / industry"><strong>AZUR SPACE</strong></a> cells; <a href="name-index.html#term-redwire" class="term-us-industry" title="U.S. industry"><strong>Redwire</strong></a> roll-out arrays; spacecraft batteries</td>
+<td>Energy generation, eclipse survival and payload availability</td>
+</tr>
+<tr class="even">
+<td><span id="lookup-arianegroup">Chemical propulsion</span></td>
+<td><a href="name-index.html#term-aerojet-rocketdyne" class="term-us-industry" title="U.S. industry"><strong>Aerojet Rocketdyne</strong></a> thrusters; <a href="name-index.html#term-arianegroup" class="term-allied" title="Allied government / industry"><strong>ArianeGroup</strong></a> propulsion products</td>
+<td>Rapid orbit changes, attitude control, landing and maneuver capability</td>
+</tr>
+<tr class="odd">
+<td>Electric propulsion</td>
+<td><a href="name-index.html#term-safran" class="term-allied" title="Allied government / industry"><strong>Safran</strong></a> PPS engines, <a href="name-index.html#term-aerojet-rocketdyne" class="term-us-industry" title="U.S. industry"><strong>Aerojet Rocketdyne</strong></a> Hall thrusters, <a href="name-index.html#term-busek" class="term-us-industry" title="U.S. industry"><strong>Busek</strong></a> and <a href="name-index.html#term-qinetiq" class="term-allied" title="Allied government / industry"><strong>QinetiQ</strong></a> products</td>
+<td>Efficient use of propellant for orbit raising, stationkeeping and exploration</td>
+</tr>
+<tr class="even">
+<td>Thermal and cryogenic systems</td>
+<td>Sunshields, radiators, multilayer insulation and instrument coolers</td>
+<td>Keep equipment within operating limits and suppress instrument background</td>
+</tr>
+<tr class="odd">
+<td>Attitude determination and control</td>
+<td>Star trackers, reaction wheels and inertial sensors from specialist suppliers</td>
+<td>Point payloads, antennas and arrays and sustain stable observations</td>
+</tr>
+<tr class="even">
+<td>Computing and software</td>
+<td><a href="name-index.html#term-bae-systems" class="term-allied" title="Allied government / industry"><strong>BAE Systems</strong></a> RAD processors, <a href="name-index.html#term-microchip" class="term-us-industry" title="U.S. industry"><strong>Microchip</strong></a> radiation-tolerant devices, <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a> flight software</td>
+<td>Control, processing, fault management and mission adaptation</td>
+</tr>
+<tr class="odd">
+<td>Communications and autonomy</td>
+<td>Radios, optical terminals, navigation software and onboard processing</td>
+<td>Deliver data and sustain operations beyond continuous ground intervention</td>
+</tr>
+</tbody>
+</table>
+<p>The products in a row are not universally interchangeable. Electrical interfaces, software, environment, production lead times and qualification define whether a candidate can serve a particular mission. Suppliers may provide both commercial and specially assured product lines; the relevant evidence belongs to the actual configuration. <a href="https://nepp.nasa.gov/">[296]</a> <a href="https://ecss.nl/">[295]</a></p>
+</section>
+<section id="enabling-solar-power" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-solar-power">12.2 Solar generation, batteries and deployable arrays</h2>
+<p>Solar cells and rechargeable batteries form the dominant power architecture for Earth-orbiting spacecraft. Solar generation supports payloads and charges batteries; storage sustains operation during eclipse and other periods when generation is insufficient. Solar-cell efficiency is one characteristic, while deployed area, pointing, degradation, shadowing and the required end-of-life output determine mission usefulness. Battery capability must likewise be understood over the expected charge cycles and thermal environment. <a href="https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/">[297]</a></p>
+<p><span id="lookup-spectrolab"></span></p>
+<p><a href="name-index.html#term-spectrolab" class="term-us-industry" title="U.S. industry"><strong>Spectrolab</strong></a>, a <a href="name-index.html#term-boeing" class="term-us-industry" title="U.S. industry"><strong>Boeing</strong></a> subsidiary, and Germany’s <a href="name-index.html#term-azur-space" class="term-allied" title="Allied government / industry"><strong>AZUR SPACE</strong></a> are recognizable suppliers of high-efficiency multijunction space solar cells. These cells are components within a larger array assembly: a cell supplier, array integrator and spacecraft prime can be three different organizations. Procurement descriptions that credit “the solar array” should therefore identify whether the contribution is cells, blankets, deployment structures or the complete subsystem. <a href="https://www.spectrolab.com/solar.html">[298]</a> <a href="https://www.azurspace.com/">[299]</a></p>
+<p><span id="lookup-iss-roll-out-solar-arrays"></span></p>
+<p><a href="name-index.html#term-redwire" class="term-us-industry" title="U.S. industry"><strong>Redwire</strong></a>’s <a href="name-index.html#term-roll-out-solar-array" class="term-us-industry" title="U.S. industry"><strong>Roll-Out Solar Array</strong></a> (<a href="name-index.html#term-roll-out-solar-array" class="term-us-industry" title="U.S. industry"><strong>ROSA</strong></a>) uses a compactly stowed flexible array deployed into a larger structure. The <a href="name-index.html#term-iss-roll-out-solar-arrays" class="term-us-government" title="U.S. government / military"><strong>ISS Roll-Out Solar Arrays</strong></a> (<a href="name-index.html#term-iss-roll-out-solar-arrays" class="term-us-government" title="U.S. government / military"><strong>iROSA</strong></a>) augment station power and illustrate an operational application of the technology. Their significance is packaging and deployment of substantial collecting area, rather than a new energy source. Mission-specific installations have different dimensions, cell populations and outputs, so an <a href="name-index.html#term-international-space-station" class="term-other" title="Other"><strong>ISS</strong></a> performance figure should not be assigned to every <a href="name-index.html#term-roll-out-solar-array" class="term-us-industry" title="U.S. industry"><strong>ROSA</strong></a> product. <a href="https://redwirespace.com/capabilities/rosa/">[300]</a> <a href="https://www.nasa.gov/mission/international-space-station/space-station-solar-arrays/">[301]</a></p>
+<p>Large communications payloads make power generation and heat rejection central commercial capabilities. Small spacecraft instead operate within tighter volume and deployment constraints, while distributed constellations can allocate functions across many vehicles. Neither approach eliminates the need for eclipse energy or end-of-life margin. For long-lived products, continued availability of cells, batteries and qualified assembly processes can be as consequential as a new laboratory efficiency record.</p>
+</section>
+<section id="enabling-nuclear-power" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-nuclear-power">12.3 Radioisotope and nuclear power</h2>
+<p><span id="lookup-multi-mission-radioisotope-thermoelectric-generator"></span></p>
+<p>A <a href="name-index.html#term-radioisotope-power-system" class="term-other" title="Other"><strong>radioisotope power system</strong></a> converts heat from radioactive decay into electricity. It has no fission chain reaction and should be distinguished from a nuclear reactor. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a> and the <a href="name-index.html#term-u-s-department-of-energy" class="term-us-government" title="U.S. government / military"><strong>U.S. Department of Energy</strong></a> cooperate on systems such as the <a href="name-index.html#term-multi-mission-radioiso-e56b65e" class="term-us-government" title="U.S. government / military"><strong>Multi-Mission Radioisotope Thermoelectric Generator</strong></a> (<a href="name-index.html#term-multi-mission-radioiso-e56b65e" class="term-us-government" title="U.S. government / military"><strong>MMRTG</strong></a>), used by <a href="name-index.html#term-curiosity" class="term-us-government" title="U.S. government / military"><strong>Curiosity</strong></a> and <a href="name-index.html#term-perseverance" class="term-us-government" title="U.S. government / military"><strong>Perseverance</strong></a>. An <a href="name-index.html#term-multi-mission-radioiso-e56b65e" class="term-us-government" title="U.S. government / military"><strong>MMRTG</strong></a> supplies roughly 110 watts electrically near mission start, with output declining over time; the heat is also useful to the vehicle. That scale is appropriate to a rover architecture, not a substitute for a high-power communications satellite’s array. <a href="https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/types-of-rps/mmrtg/">[302]</a></p>
+<p>Radioisotope systems enable missions where sunlight, geometry or environmental conditions make solar power unattractive. Availability of radioisotope fuel and complete power units is therefore a program-level dependency. Solar power can still support selected outer-solar-system missions: <a href="name-index.html#term-juno" class="term-us-government" title="U.S. government / military"><strong>Juno</strong></a>’s large arrays demonstrate that destination alone does not dictate a single power choice. Mission duration, loads, trajectory and thermal design shape the decision. <a href="https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/">[303]</a> <a href="https://science.nasa.gov/mission/juno/">[244]</a></p>
+<p>Fission surface-power development addresses a different scale and operating model for sustained lunar or planetary activity. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a> and Department of Energy work investigates reactor-based systems for future surface infrastructure. Development awards and ground testing establish progress toward that objective; they are not evidence of an operating lunar power grid. Nuclear electric power must also be distinguished from nuclear thermal propulsion, which uses reactor heat to accelerate propellant rather than primarily producing spacecraft electricity. <a href="https://www.nasa.gov/space-technology-mission-directorate/fission-surface-power/">[304]</a></p>
+</section>
+<section id="enabling-chemical-propulsion" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-chemical-propulsion">12.4 Chemical propulsion and transport functions</h2>
+<p>Chemical propulsion provides thrust through energetic propellant reactions. Its role includes attitude control, rapid maneuvers, orbit insertion, landing and departure. Monopropellant systems simplify some aspects of feed and handling; bipropellant systems combine fuel and oxidizer for other performance and operational characteristics. Cold-gas systems are a separate approach using stored gas without a combustion reaction. These categories help place products in a mission, while detailed sizing belongs elsewhere. <a href="https://www.nasa.gov/smallsat-institute/sst-soa/in-space_propulsion/">[305]</a></p>
+<p><span id="lookup-aerojet-rocketdyne"></span></p>
+<p><a href="name-index.html#term-aerojet-rocketdyne" class="term-us-industry" title="U.S. industry"><strong>Aerojet Rocketdyne</strong></a>, now within <a href="name-index.html#term-l3harris-technologies" class="term-us-industry" title="U.S. industry"><strong>L3Harris</strong></a>, supplies spacecraft thrusters and propulsion products as well as larger engines. <a href="name-index.html#term-arianegroup" class="term-allied" title="Allied government / industry"><strong>ArianeGroup</strong></a> supplies European spacecraft propulsion and orbit-control products. Their spacecraft thrusters should not be confused with the launch engines carrying a mission from Earth. A mission can use one provider’s launch vehicle, another company’s transfer engine and a third supplier’s attitude-control thrusters. <a href="https://www.l3harris.com/all-capabilities/space-propulsion">[306]</a> <a href="https://www.ariane.group/en/">[307]</a></p>
+<p><span id="lookup-af-m315e"></span></p>
+<p>Lower-toxicity propellant efforts seek handling and operating advantages over traditional hydrazine systems. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a>’s <a href="name-index.html#term-green-propellant-infus-13d5eca" class="term-us-government" title="U.S. government / military"><strong>Green Propellant Infusion Mission</strong></a> (<a href="name-index.html#term-green-propellant-infus-13d5eca" class="term-us-government" title="U.S. government / military"><strong>GPIM</strong></a>), launched in 2019, demonstrated the <a href="name-index.html#term-af-m315e" class="term-us-government" title="U.S. government / military"><strong>AF-M315E</strong></a> propellant and associated propulsion hardware. Sweden’s <a href="name-index.html#term-ecaps" class="term-allied" title="Allied government / industry"><strong>ECAPS</strong></a> supplies <a href="name-index.html#term-high-performance-green-2f14a52" class="term-allied" title="Allied government / industry"><strong>High Performance Green Propulsion</strong></a> (<a href="name-index.html#term-high-performance-green-2f14a52" class="term-allied" title="Allied government / industry"><strong>HPGP</strong></a>) products based on a different propellant technology. “Green” is a comparative handling and environmental description, not a claim that a chemical system requires no precautions or has no mission constraints. Flight demonstration establishes particular hardware and operating experience, not equivalence between all alternative propellants. <a href="https://www.nasa.gov/mission/green-propellant-infusion-mission-gpim/">[308]</a> <a href="https://www.ecaps.space/">[309]</a></p>
+<p>Chemical and electric systems are often complementary. A spacecraft can use chemical propulsion for time-critical actions and electric propulsion for sustained orbit raising or stationkeeping. The configuration should be identified before describing a spacecraft simply as “all electric,” especially where separate attitude-control devices or launch-provided maneuvers contribute to its trajectory.</p>
+</section>
+<section id="enabling-electric-propulsion" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-electric-propulsion">12.5 Electric propulsion: Hall and ion systems</h2>
+<p>Electric propulsion uses electrical energy to accelerate propellant. Hall thrusters and gridded ion engines provide high propellant efficiency with relatively low thrust, making them valuable where accumulated maneuver capability matters more than an immediate large acceleration. Power availability, operating time and thruster lifetime shape the useful mission envelope. A long electric orbit-raising phase can affect when an operator begins earning service revenue. <a href="https://www.nasa.gov/centers-and-facilities/glenn/electric-propulsion/">[310]</a></p>
+<p><span id="lookup-advanced-electric-propulsion-system"></span></p>
+<p><a href="name-index.html#term-safran" class="term-allied" title="Allied government / industry"><strong>Safran</strong></a>’s <a href="name-index.html#term-pps-hall-thruster-family" class="term-allied" title="Allied government / industry"><strong>PPS Hall-thruster family</strong></a> is prominent in European spacecraft; the <a href="name-index.html#term-pps-hall-thruster-family" class="term-allied" title="Allied government / industry"><strong>PPS1350</strong></a> flew on <a href="name-index.html#term-european-space-agency" class="term-allied" title="Allied government / industry"><strong>ESA</strong></a>’s <a href="name-index.html#term-smart-1" class="term-allied" title="Allied government / industry"><strong>SMART-1</strong></a> lunar mission, while larger products address communications-platform demand. <a href="name-index.html#term-aerojet-rocketdyne" class="term-us-industry" title="U.S. industry"><strong>Aerojet Rocketdyne</strong></a>’s Hall systems and its <a href="name-index.html#term-advanced-electric-prop-8624ac0" class="term-us-government" title="U.S. government / military"><strong>Advanced Electric Propulsion System</strong></a> (<a href="name-index.html#term-advanced-electric-prop-8624ac0" class="term-us-government" title="U.S. government / military"><strong>AEPS</strong></a>) work connect U.S. commercial and exploration applications. <a href="name-index.html#term-advanced-electric-prop-8624ac0" class="term-us-government" title="U.S. government / military"><strong>AEPS</strong></a> is associated with the planned <a href="name-index.html#term-gateway" class="term-us-government" title="U.S. government / military"><strong>Gateway</strong></a> <a href="name-index.html#term-power-and-propulsion-element" class="term-us-government" title="U.S. government / military"><strong>Power and Propulsion Element</strong></a>, a different maturity statement from a routinely operating lunar facility. <a href="https://www.safran-group.com/products-services/spacecraft-electric-propulsion">[311]</a> <a href="https://www.esa.int/Science_Exploration/Space_Science/SMART-1">[312]</a> <a href="https://www.nasa.gov/reference/gateway-power-and-propulsion-element/">[313]</a></p>
+<p><span id="lookup-bepicolombo"></span></p>
+<p><a href="name-index.html#term-qinetiq" class="term-allied" title="Allied government / industry"><strong>QinetiQ</strong></a>’s <a href="name-index.html#term-t6" class="term-allied" title="Allied government / industry"><strong>T6</strong></a> gridded ion thrusters power <a href="name-index.html#term-bepicolombo" class="term-allied" title="Allied government / industry"><strong>BepiColombo</strong></a>’s solar-electric transfer capability. Four engines are carried, with operations using selected engines according to mission needs rather than all four firing continuously. The Mercury cruise illustrates how electric propulsion combines with planetary encounters and other spacecraft systems; the thruster is one part of the transfer architecture. <a href="https://www.esa.int/Science_Exploration/Space_Science/BepiColombo">[314]</a> <a href="https://www.esa.int/Science_Exploration/Space_Science/BepiColombo">[242]</a></p>
+<p><span id="lookup-busek"></span></p>
+<p><a href="name-index.html#term-busek" class="term-us-industry" title="U.S. industry"><strong>Busek</strong></a> supplies electric-propulsion products across small-spacecraft and larger mission markets. Smaller Hall, electrospray and other electric devices broaden maneuver options for compact vehicles, but product-specific thrust, power, lifetime and flight experience must remain distinct. <a href="name-index.html#term-starlink" class="term-us-industry" title="U.S. industry"><strong>Starlink</strong></a>’s use of electric propulsion illustrates another market: repeated, cost-sensitive production for orbit maintenance and disposal in a large constellation. <a href="https://www.busek.com/">[315]</a> <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm">[4]</a></p>
+</section>
+<section id="enabling-thermal" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-thermal">12.6 Thermal control, cryogenics and stable structures</h2>
+<p>Thermal control supports both equipment survival and measurement quality. Radiators reject heat; insulation limits unwanted exchange; heaters keep components above lower limits; heat pipes and related devices move energy within the spacecraft. A communications satellite must reject substantial electronics waste heat, while an infrared observatory also needs to suppress the thermal background seen by its instruments. Their shared vocabulary conceals very different operating objectives. <a href="https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/">[316]</a> <a href="https://science.nasa.gov/mission/webb/">[6]</a></p>
+<p><a href="name-index.html#term-james-webb-space-telescope" class="term-us-government" title="U.S. government / military"><strong>Webb</strong></a>’s approximately tennis-court-sized five-layer sunshield separates the warm spacecraft environment from the cold telescope and instruments. Passive cooling supports much of the observatory, while <a href="name-index.html#term-mid-infrared-instrument" class="term-other" title="Other"><strong>MIRI</strong></a> requires an additional cryocooler to reach roughly 7 kelvin. This is a distinctive enabling system: a capable mid-infrared detector would lose much of its scientific value without the surrounding thermal architecture. A quoted detector temperature should not be assigned to the whole observatory. <a href="https://science.nasa.gov/mission/webb/webbs-spacecraft/">[317]</a></p>
+<p>Earth-observation instruments and star trackers can also depend on detector cooling and stable alignment. Thermally induced motion can degrade pointing or calibration even when electronics remain within survival limits. Structures, mechanisms and contamination control consequently belong to the measurement chain, not merely to mechanical packaging. Large deployable reflectors, arrays and booms add another requirement: the geometry must be delivered and maintained after launch.</p>
+</section>
+<section id="enabling-pointing" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-pointing">12.7 Pointing, navigation and mechanisms</h2>
+<p>Star trackers compare observed star patterns with a catalog to estimate orientation. Inertial sensors measure rotational motion; Sun sensors and other references provide additional modes. Reaction wheels exchange angular momentum to point the spacecraft, while thrusters or magnetic devices manage accumulated momentum where appropriate. Payload pointing also depends on structural stability and control software. An accurate attitude estimate is not identical to a stable image or beam. <a href="https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/">[318]</a></p>
+<p><span id="lookup-honeywell"></span></p>
+<p><a href="name-index.html#term-blue-canyon-technologies" class="term-us-industry" title="U.S. industry"><strong>Blue Canyon Technologies</strong></a> and <a href="name-index.html#term-sodern" class="term-allied" title="Allied government / industry"><strong>Sodern</strong></a> are recognizable star-tracker suppliers; <a href="name-index.html#term-honeywell" class="term-us-industry" title="U.S. industry"><strong>Honeywell</strong></a> supplies inertial and reaction-wheel products. These industrial names recur across mission classes because pointing components can be supplied to several primes. A product’s accuracy or lifetime is configuration- and environment-specific, and a supplier’s flight count may span hardware variants. <a href="https://www.bluecanyontech.com/spacecraft">[275]</a> <a href="https://sodern.com/">[319]</a> <a href="https://aerospace.honeywell.com/us/en/learn/industries/space">[320]</a></p>
+<p>Mechanisms deploy arrays and antennas, steer instruments and support docking or sampling. <a href="name-index.html#term-james-webb-space-telescope" class="term-us-government" title="U.S. government / military"><strong>Webb</strong></a>’s deployment sequence and planetary sampling systems show how a comparatively small mechanism can enable a much larger mission. Qualification must address the actual loads, lubrication, environment and operating cycles. Robotics extends mechanisms into controlled interaction with equipment or terrain; the main payload examples are covered in Chapter 11.</p>
+</section>
+<section id="enabling-computing" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-computing">12.8 Computing, radiation tolerance and software</h2>
+<p><span id="lookup-field-programmable-gate-array"></span></p>
+<p>Space computers provide command handling, control, instrument processing and fault management. <a href="name-index.html#term-bae-systems" class="term-allied" title="Allied government / industry"><strong>BAE Systems</strong></a>’ <a href="name-index.html#term-rad750" class="term-allied" title="Allied government / industry"><strong>RAD750</strong></a> and <a href="name-index.html#term-rad750" class="term-allied" title="Allied government / industry"><strong>RAD5545</strong></a> identify radiation-hardened processor families, while <a href="name-index.html#term-microchip" class="term-us-industry" title="U.S. industry"><strong>Microchip</strong></a> supplies radiation-tolerant field-programmable gate arrays and other space electronics. A <a href="name-index.html#term-field-programmable-gate-array" class="term-other" title="Other"><strong>field-programmable gate array</strong></a> (<a href="name-index.html#term-field-programmable-gate-array" class="term-other" title="Other"><strong>FPGA</strong></a>) implements configurable digital logic; it is not simply another name for a general-purpose processor. Spacecraft often combine several device classes. <a href="https://www.baesystems.com/en-us/product/radiation-hardened-electronics">[321]</a> <a href="https://www.microchip.com/en-us/solutions/aerospace-and-defense/space">[322]</a></p>
+<p>Radiation can cause cumulative degradation and single-event effects. Hardening, shielding, error correction, redundancy and recovery software address different mechanisms. A commercial processor can be useful within an appropriately designed mission, but its terrestrial performance rating does not establish radiation behavior or mission assurance. Conversely, a slower qualified processor can be appropriate for deterministic control while separate hardware handles data-intensive payload tasks. <a href="https://nepp.nasa.gov/">[296]</a></p>
+<p><span id="lookup-core-flight-system"></span></p>
+<p><a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a>’s <a href="name-index.html#term-core-flight-system" class="term-us-government" title="U.S. government / military"><strong>core Flight System</strong></a> (<a href="name-index.html#term-core-flight-system" class="term-us-government" title="U.S. government / military"><strong>cFS</strong></a>) provides a reusable flight-software architecture and components; the <a href="name-index.html#term-jet-propulsion-laboratory" class="term-us-government" title="U.S. government / military"><strong>Jet Propulsion Laboratory</strong></a>’s <a href="name-index.html#term-f-prime" class="term-us-government" title="U.S. government / military"><strong>F´</strong></a>, pronounced <a href="name-index.html#term-f-prime" class="term-us-government" title="U.S. government / military"><strong>F Prime</strong></a>, is another open-source flight-software framework, used on missions including the <a href="name-index.html#term-ingenuity" class="term-us-government" title="U.S. government / military"><strong>Ingenuity</strong></a> Mars helicopter. Framework heritage reduces the need to recreate some services, while application logic, configuration and verification remain mission responsibilities. An open-source release is not certification of every system built with it. <a href="https://cfs.gsfc.nasa.gov/">[323]</a> <a href="https://fprime.jpl.nasa.gov/">[324]</a></p>
+<p>Onboard autonomy supports fault response, navigation, observation planning and data selection when continuous ground control is impractical. Distant missions face signal delay; large constellations face operating scale; imaging missions may filter or prioritize data before downlink. Autonomy therefore spans many levels of authority rather than one capability. Artificial intelligence claims should identify the task, operating constraints, verification and actual flight use.</p>
+<section id="national-portfolios-and-supply-continuity" class="level3">
+<h3 class="anchored" data-anchor-id="national-portfolios-and-supply-continuity">National portfolios and supply continuity</h3>
+<p>China’s <a href="name-index.html#term-china-academy-of-space-178b68e" class="term-china-russia" title="China / Russia"><strong>CAST</strong></a> and other national institutions integrate propulsion, power, pointing and computing into communications, navigation, exploration and station programs. The <a href="name-index.html#term-dong-fang-hong" class="term-china-russia" title="China / Russia"><strong>DFH</strong></a> platform lineage and <a href="name-index.html#term-tiangong" class="term-china-russia" title="China / Russia"><strong>Tiangong</strong></a> illustrate the breadth of that demand. India’s <a href="name-index.html#term-indian-space-research--12cdb0f" class="term-other" title="Other"><strong>ISRO</strong></a> and Japanese and European spacecraft industries similarly maintain domestic technology and supplier portfolios. A survey should not infer the same component provenance from similar mission performance: national qualification systems, export controls and industrial policy can produce different supply chains. <a href="https://www.cast.cn/english/">[269]</a> <a href="https://www.cast.cn/english/channel/1803">[88]</a> <a href="https://en.cmse.gov.cn/management/cmsa/">[27]</a> <a href="https://www.isro.gov.in/URSC.html">[272]</a> <a href="https://www.mitsubishielectric.com/bu/space/satellite/platform/ds2000.html">[273]</a></p>
+</section>
+</section>
+<section id="enabling-integration" class="level2">
+<h2 class="anchored" data-anchor-id="enabling-integration">12.9 Links, suppliers and capability transitions</h2>
+<p>Radio and <a href="electromagnetic-spectrum.html#spectrum-optical-ir" class="term-other" title="Other"><strong>optical links</strong></a> connect onboard capability to the rest of the architecture. A high-rate payload needs storage, processing, antenna pointing and ground access; optical crosslinks need compatible terminals and network control. <a href="name-index.html#term-tesat" class="term-allied" title="Allied government / industry"><strong>TESAT</strong></a>’s terminal products and <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><strong>NASA</strong></a>’s optical demonstrations show how a component family can enable new network behavior without replacing every radio function. The <a href="electromagnetic-spectrum.html#spectrum-reference" class="term-other" title="Other"><strong>spectrum</strong></a> appendix and Chapter 11 cover the links’ operating roles. <a href="https://www.tesat.de/">[282]</a> <a href="https://www.nasa.gov/communicating-with-missions/lasercomms/">[283]</a></p>
+<p>Technology readiness is best described through evidence: laboratory operation, environmental qualification, a flight demonstration, repeated mission use and sustained production are different achievements. Availability also matters. A component can be technically mature yet difficult to buy because a process or supplier has changed. Maintaining capability requires configuration records, qualified replacements, production continuity and test facilities alongside new inventions. Chapter 13 develops these standards and heritage distinctions.</p>
+</section>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>Enabling technologies connect payload ambitions to workable missions. Solar and radioisotope power, chemical and electric propulsion, thermal and pointing systems, computing, software and links each address distinct constraints. Their importance is visible in named applications: roll-out station arrays, rover power systems, electric transfers, <a href="name-index.html#term-james-webb-space-telescope" class="term-us-government" title="U.S. government / military"><strong>Webb</strong></a>’s cold instruments and reusable flight software. A credible technology profile identifies the actual product, supplier, configuration, mission and maturity, then explains the capability and industrial dependency it creates.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./11-payload-technology.html" class="pagination-link" aria-label="Chapter 11. Payload technology">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Chapter 11. Payload technology</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./electromagnetic-spectrum.html" class="pagination-link" aria-label="Electromagnetic spectrum and space systems">
+        <span class="nav-page-text">Electromagnetic spectrum and space systems</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
