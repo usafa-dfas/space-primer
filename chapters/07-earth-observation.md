@@ -1,54 +1,126 @@
-# Chapter 7. Earth observation, weather, and environmental services
+# Chapter 7. Earth observation, weather and environmental services
 
 ## Overview
 
-Earth observation supplies imagery, measurements and derived information about the land, oceans and atmosphere. Optical and thermal systems support mapping and environmental monitoring, radar observes surface structure and change, and meteorological systems supply frequent coverage for forecasting. Government programs provide long-running public records while commercial operators sell imagery and information services. The most important distinctions are the measurement, spatial and temporal coverage, and the product delivered to users.
+Earth observation supplies repeated measurements of the land, oceans, atmosphere and human activity. Its value is the combination of broad geographic reach, systematic revisit and measurement continuity. Weather services need timely global and regional observations; environmental monitoring needs consistent records over years; commercial and security users may need detailed or rapidly tasked collection over particular places. These requirements create complementary public and commercial systems rather than one universally best imaging constellation.
 
-## 7.1 Observation methods and principal applications {#observation-methods-and-principal-applications}
+The portfolio extends well beyond photographs. Optical and infrared instruments measure reflected sunlight and thermal emission; radar measures the response to transmitted signals; microwave instruments sense precipitation and atmospheric properties; altimeters and laser instruments measure height; gravity missions reveal mass redistribution; radio-frequency receivers collect navigation-signal distortions or emissions from human activity. This chapter surveys those capabilities, the dominant programs and operators, and the information services built on them.
 
-The principal measurement families below explain how public and commercial missions divide the observation task.
+## 7.1 Observation methods and the information chain {#observation-methods-and-principal-applications}
 
-| Measurement | Representative systems | Main value to users |
-| ----------------- | ------------------------- | ------------------------------------ |
-| Visible and near-infrared imaging | Landsat 9, PlanetScope, WorldView | Mapping land cover, agriculture, infrastructure and change. Frequent observations and detailed imagery serve different customer needs. [@LAND; @PLANETW; @S27] |
-| Thermal infrared | Landsat’s TIRS-2 and GOES instruments | Surface temperature, clouds and environmental conditions relevant to water management and weather. [@LAND; @GOES] |
-| Synthetic aperture radar | NISAR | Day-and-night radar observations of land, ice and deformation, including through many cloud conditions. [@S46] |
-| Hyperspectral measurements | EMIT | Many adjacent spectral bands support identification of surface materials and minerals. [@EMIT] |
-| Passive microwave and radio occultation | GPM and GNSS-RO measurements | Precipitation estimates and atmospheric profiles for weather and climate. [@GPMPROD; @RODATA] |
-| Radio-frequency reception | Satellite AIS receivers | Maritime reports from equipped vessels support tracking and monitoring. [@AIS] |
+The first distinction is what the sensor measures. Different instruments can observe the same region while answering different questions. An optical image, a radar change map, a temperature estimate and a vessel transmission are not interchangeable evidence. Their utility depends on coverage, calibration, timing and processing as well as the spacecraft. [@LAND; @S46; @GOES; @AIS]
 
-Spatial detail, revisit interval, swath and delivery time describe different aspects of utility. A broad-area weather product can be indispensable to forecasting even when it shows less ground detail than commercial imagery. Long, consistently processed archives are especially valuable for environmental trends. [@GOES; @LAND; @GPMPROD]
+| Measurement family | Principal applications | Significant systems |
+|---|---|---|
+| Visible and near-infrared imaging | Land cover, mapping, agriculture, infrastructure and change | Landsat, Sentinel-2, PlanetScope, WorldView and BlackSky. |
+| Thermal infrared | Surface temperature, cloud properties, fires and weather | Landsat TIRS-2, GOES and Meteosat. |
+| Synthetic aperture radar | Surface structure, deformation, ice, maritime and disaster monitoring | Sentinel-1, NISAR, ICEYE and Capella Space. |
+| Hyperspectral and atmospheric spectroscopy | Minerals, gases, aerosols and environmental composition | EMIT and Sentinel-5P. |
+| Passive microwave | Precipitation, atmospheric sounding and environmental variables | GPM and polar weather instruments. |
+| Altimetry, laser ranging and gravity | Sea level, inland water, ice elevation and mass redistribution | SWOT, ICESat-2 and GRACE Follow-On. |
+| Radio occultation and radio-frequency reception | Atmospheric profiles, vessel reports and emission-related information | GNSS-RO missions, Spire, satellite AIS and HawkEye 360. |
 
-## 7.2 Land monitoring and surface change {#landsat-and-nisar-see-different-changes}
+A useful service connects collection to a product. Raw measurements require calibration, geolocation, processing and quality assessment. Archives support comparisons over time; analytics turn observations into quantities such as water extent, crop condition or infrastructure change. Delivery time and licensing determine whether a user can employ the result in an operational workflow. Public agencies, commercial collectors and downstream information providers can each occupy different parts of this chain. [@PLANETW; @EMIT; @GPMPROD]
 
-Long-running land-observation programs provide consistent records of agriculture, water, forests and urban growth. Landsat 9 follows a near-polar orbit roughly 705 km above Earth and repeats its ground track every 16 days. It carries the Operational Land Imager 2 (OLI-2) and the Thermal Infrared Sensor 2 (TIRS-2). Together these instruments support vegetation monitoring, surface-temperature measurements and water-use assessments. The U.S. National Aeronautics and Space Administration (NASA) was responsible for the space segment and launch. The U.S. Geological Survey (USGS) operates the satellite and archives and distributes the observations. Its public archive makes Landsat a baseline for long-term comparisons and a foundation for downstream information services. [@LAND]
+Spatial resolution describes detail, but revisit describes opportunity and latency describes how quickly a result reaches the user. Swath describes the width observed in a pass. A constellation can revisit more often than one satellite’s repeat ground track, while cloud can reduce the useful optical observations within those opportunities. These distinctions explain why a broad-area weather system, a detailed commercial imager and a radar constellation can all be indispensable for different tasks. [@LAND; @GOES; @S46]
 
-NASA and the Indian Space Research Organisation (ISRO) took a different approach with the NASA–ISRO Synthetic Aperture Radar mission (NISAR). From an orbit about 747 km above Earth, NISAR observes a given ground track on a 12-day repeat cycle. NASA supplied the L-band radar and ISRO supplied the S-band radar, combining complementary radar frequencies in one observatory. Repeated observations can reveal movement of land or ice, including in areas obscured by clouds. The mission launched in 2025 and began routine science in January 2026. Its systematic coverage supports studies of ecosystems, ice sheets and geologic hazards. [@S46]
+## 7.2 Public land-monitoring and radar programs {#landsat-and-nisar-see-different-changes}
 
-The European Union’s Copernicus program provides a major public Earth-observation infrastructure. Sentinel-1 supplies radar imagery and Sentinel-2 supplies multispectral land observations, supporting mapping, agriculture, environmental monitoring and emergency response. Their importance includes systematic coverage and access to data that other organizations turn into services. Commercial radar operators such as ICEYE complement public missions with customer-oriented collection and products, including flood information. [@COPERNICUS; @ICEYE]
+### Landsat
 
-## 7.3 Weather and climate products {#weather-and-climate-products}
+Landsat is a foundational public record of land-surface change. NASA develops and launches the space segment, while the U.S. Geological Survey operates the satellites and manages the archive and distribution. Landsat 9 operates near 705 km in a Sun-synchronous orbit with a 16-day repeat ground track. Its Operational Land Imager 2 (OLI-2) and Thermal Infrared Sensor 2 (TIRS-2) support complementary reflected-light and temperature observations. [@LAND]
 
-Weather services combine persistent regional views with global observations to monitor storms and supply forecast models. GOES-19, a Geostationary Operational Environmental Satellite operated by the U.S. National Oceanic and Atmospheric Administration (NOAA), observes from roughly 35,800 km above the equator. Its fixed view lets forecasters follow cloud movement in successive visible and infrared images. In Europe, the European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT) operates Meteosat spacecraft developed with the European Space Agency. In China, Fengyun names a meteorological satellite family. These public infrastructures supply observations used across national forecasting services and commercial weather products. [@GOES; @MTG; @S30]
+Its significance is continuity as well as image quality. Agriculture, water use, forests, urban growth and ecosystem change require observations that can be compared across seasons and years. A stable public archive supports research and commercial products well beyond the original mission team. Landsat therefore functions as infrastructure for environmental information rather than simply a provider of the newest scene. [@LAND]
 
-Global Precipitation Measurement (GPM), a U.S.–Japanese mission and international observing effort, draws on multiple satellites. Passive microwave instruments measure naturally emitted radiation that helps scientists estimate rain and snow. NASA distributes both near-real-time precipitation products and climate-oriented products that use more complete supporting data. This combination supports rapid flood assessment and longer-term analysis of the global water cycle. [@GPMPROD]
+### Copernicus Sentinel missions
 
-## 7.4 Specialized environmental and maritime observations {#three-measurements-a-picture-cannot-convey}
+The European Union’s Copernicus program combines dedicated Sentinel spacecraft, contributing observations and thematic services. Sentinel-1 supplies C-band synthetic aperture radar; Sentinel-2 provides multispectral land observations; Sentinel-3 supports ocean and land measurements; and Sentinel-5P measures atmospheric composition. The program’s significance is systematic coverage and data access that many other organizations turn into applications. [@COPERNICUS; @SENTRAD; @SENT3; @SENT5P]
 
-A mineral map, an atmospheric profile and a vessel report can all appear as layers on a geographic display. Their evidence comes from different sources. The inputs are reflected sunlight, the bending of a radio signal, or information broadcast by a vessel.
+Sentinel-1’s radar supports observations through cloud and darkness, useful for flooding, maritime conditions, ice and surface change. Sentinel-2’s reflected-light measurements support vegetation, agriculture and mapping. Their different spectral and geometric characteristics make them complementary. A service combining both can obtain information that neither supplies alone, while still accounting for differences in measurement and observation time. [@SENTRAD; @SENTORB]
 
-| Name in a product description | What the user actually receives |
-| ----------------------------- | -------------------------------------------------------------- |
-| Earth Surface Mineral Dust Source Investigation (EMIT) | NASA’s instrument on the International Space Station measures many adjacent spectral bands. Comparing those spectra with laboratory references lets researchers map surface minerals in dust-producing regions. The mineral identification and its uncertainty are derived products. [@EMIT] |
-| Global navigation satellite system radio occultation (GNSS-RO) | A receiver observes how the atmosphere bends a navigation satellite’s signal as it passes near Earth’s limb. The Earth Radio Occultation archive includes vertical profiles of atmospheric properties, indexed by mission and processing center. The useful observation here is a profile through the atmosphere. [@RODATA] |
-| Automatic Identification System (AIS) | Equipped vessels broadcast identification, position, and voyage information by radio. A satellite receiver can collect these transmissions for maritime monitoring. A point on the resulting map is a report from a transmitter. Establishing the presence of an unreported vessel would require another observation. [@AIS] |
+### NISAR
 
-## 7.5 Commercial operators and information services {#reading-the-credit-line-on-an-image}
+The NASA–ISRO Synthetic Aperture Radar mission (NISAR) combines NASA’s L-band radar with the Indian Space Research Organisation’s S-band radar. It operates near 747 km with a 12-day repeat cycle. The mission launched in 2025 and began routine science in January 2026 according to the mission overview used in this edition. [@S46]
 
-Planet’s PlanetScope imagery supports repeat observations of land, including agricultural and water monitoring. Vantor, the name adopted by Maxar Intelligence in October 2025, is associated with WorldView imagery and spatial intelligence. These commercial offerings complement public archives by providing imagery, licensing and delivery arrangements tailored to customer needs. Processing and analytics turn observations into products such as mapped water extent or infrastructure assessments. [@PLANETW; @S27; @LAND]
+NISAR’s importance lies in systematic radar measurements of ecosystems, ice and deformation. Repeated observations can reveal changes in land or ice, including in regions where cloud limits optical collection. Its two radar bands respond differently to vegetation and surfaces, broadening the scientific measurement set. It is a coordinated public observatory with a defined mission and archive, distinct from commercially tasked radar collection. [@S46]
 
-Public operators remain central to sustained national and international coverage. USGS manages the Landsat archive, NOAA supplies U.S. weather observations, EUMETSAT operates European weather satellites, and China’s Fengyun family supports its meteorological services. Their enduring importance is continuity of observations and availability to scientific and operational users. [@LAND; @GOES; @MTG; @S30]
+## 7.3 Weather systems: persistent views and global sounding {#weather-and-climate-products}
+
+Weather forecasting uses both geostationary and polar-orbiting observations. GEO instruments follow rapidly changing conditions over the same broad region, while polar systems provide global measurements and atmospheric soundings that feed numerical forecast models. These roles are complementary: continuous regional imagery does not replace global vertical information about the atmosphere. [@GOES; @JPSS; @METOP]
+
+| System family | Responsible organizations | Principal role |
+|---|---|---|
+| GOES | NOAA, with NASA development and acquisition participation | Persistent observations of the Americas and adjacent oceans, including clouds, storms and environmental conditions. |
+| Joint Polar Satellite System (JPSS) | NOAA and NASA | Global polar-orbiting imagery and soundings for weather forecasting and environmental monitoring. |
+| Meteosat | EUMETSAT, ESA and European industry | Geostationary observations supporting European, African and surrounding-region weather services. |
+| Metop | EUMETSAT and ESA | Polar observations and atmospheric measurements supporting global forecasting. |
+| Himawari | Japan Meteorological Agency | Geostationary observations of East Asia, the western Pacific and surrounding regions. |
+| Fengyun | China’s meteorological satellite program | A family including polar and geostationary systems serving weather and environmental needs. |
+
+GOES-19 assumed the GOES East role in April 2025. “GOES-19” identifies the spacecraft; “GOES East” identifies its operational assignment. From geostationary altitude, its repeated regional views support monitoring of evolving clouds and storms. Meteosat and Himawari perform analogous regional roles within different institutional and geographic settings. [@GOES; @MTG; @HIMAWARI]
+
+JPSS and Metop illustrate the polar contribution. Their observations help characterize atmospheric temperature, moisture and other conditions used by forecast models, while their changing ground tracks build global coverage. The value often appears in improved forecasts rather than in a single recognizable image. Long-term continuity, calibration and data exchange are therefore central program requirements. [@JPSS; @METOP]
+
+China’s Fengyun portfolio similarly combines orbit families rather than one spacecraft type. Its importance includes national forecasting, environmental monitoring and international data use. A global survey should treat these public observing networks as major infrastructure, alongside the more visible commercial imaging sector. [@S30]
+
+## 7.4 Oceans, water, ice and atmospheric composition {#three-measurements-a-picture-cannot-convey}
+
+### Precipitation and the water cycle
+
+Global Precipitation Measurement (GPM) is a U.S.–Japanese mission and wider international observing effort. Its instruments and partner measurements support estimates of rain and snow, while NASA distributes products at different processing stages. Rapid products support flood and weather applications; more consistently reprocessed records support climate and long-term water-cycle analysis. These products share observations but serve different decision timescales. [@GPMPROD; @GPMBANDS]
+
+Surface Water and Ocean Topography (SWOT), led by NASA and the French space agency CNES with partners, measures water-surface elevation across oceans and inland water bodies. Its importance is connecting sea-surface structure with lakes, reservoirs and rivers in a global observing framework. Radar interferometry supplies a different measurement from an optical map of water extent; the two can be used together to describe changing water conditions. [@SWOT]
+
+### Ice elevation and mass change
+
+ICESat-2 uses laser altimetry to measure surface elevation, including ice sheets, glaciers, sea ice and vegetation. Its observations support assessment of height and change along the measurement tracks. GRACE Follow-On instead measures changes in Earth’s gravity field through a paired-spacecraft architecture, revealing large-scale redistribution of mass associated with water and ice. Height change and mass change are related but distinct quantities. [@ICESAT2; @GRACEFO]
+
+These missions show why environmental monitoring cannot be reduced to image resolution. A gravity mission does not produce a detailed photograph of a reservoir, yet it can reveal regional water-storage changes. A laser altimeter provides precise track measurements, while broader imaging supplies geographic context. Combining techniques is often necessary to explain a physical change. [@GRACEFO; @ICESAT2; @LAND]
+
+### Atmospheric and surface composition
+
+Sentinel-5P’s atmospheric measurements support analysis of trace gases and air quality. NASA’s Earth Surface Mineral Dust Source Investigation (EMIT), mounted on the International Space Station, measures many adjacent spectral bands to characterize surface minerals in dust-source regions. Hyperspectral observations provide information about composition that ordinary color imagery cannot supply. The resulting maps depend on retrieval methods, reference information and uncertainty assessment. [@SENT5P; @EMIT]
+
+Radio occultation supplies atmospheric profiles by observing how signals from navigation satellites pass through the atmosphere. Global navigation satellite system radio occultation (GNSS-RO) measurements contribute to weather and climate applications through mission-specific processing and quality control. Commercial suppliers such as Spire participate in this observation market alongside public missions. [@RODATA; @SPIRE]
+
+## 7.5 Commercial imaging, radar and information services {#reading-the-credit-line-on-an-image}
+
+### Optical imaging and monitoring
+
+Planet’s PlanetScope emphasizes repeated land observations and broad monitoring applications. Frequent imagery supports agriculture, water, environmental and infrastructure analysis. Its value lies in the time series and the processing workflow as well as any one scene. Vantor, the name adopted by Maxar Intelligence in October 2025, is associated with WorldView imagery and spatial intelligence, including detailed observation and mapping. These businesses serve overlapping users through different collection and product portfolios. [@PLANETW; @S27]
+
+BlackSky combines satellite collection with monitoring and analytics oriented toward rapidly changing activity. The broader commercial market includes both collectors and firms that produce information from several providers’ observations. A customer may therefore buy a finished assessment without owning or directly tasking the sensor responsible for every input. [@BLACKSKY; @NGA]
+
+### Commercial radar
+
+ICEYE and Capella Space are prominent commercial synthetic aperture radar providers. Radar collection through cloud and darkness creates opportunities that complement optical imagery, particularly for disasters, maritime applications and time-sensitive monitoring. ICEYE also develops information products such as flood intelligence, connecting collection to decisions about exposure and response. [@ICEYE; @CAPELLA]
+
+Radar is not a universal substitute for optical imaging. Frequency, polarization, viewing geometry and processing affect what the observation reveals. Customer requirements concerning delivery time, coverage and licensing can be as consequential as the nominal sensor resolution. The major commercial contribution is additional collection and service choice around these different capabilities. [@ICEYE; @SENTRAD; @S46]
+
+### Radio-frequency and maritime services
+
+The Automatic Identification System (AIS) is a vessel broadcast system carrying identification, position and voyage-related information. Satellite receivers extend the collection area beyond coastal reception. AIS data are reports from equipped transmitters; they should not be treated as an independent image-based inventory of every vessel present. [@AIS]
+
+HawkEye 360 provides radio-frequency geospatial information, while Spire supplies services including maritime and atmospheric data. Radio-frequency observations can complement optical and radar collection by adding information about emissions and reporting activity. Interpretation still depends on the measurement, processing and context, particularly where the user seeks to attribute activity to a particular platform or organization. [@HAWKEYE; @SPIRE]
+
+| Commercial service family | Major examples | Principal customer value |
+|---|---|---|
+| Frequent optical monitoring | Planet | Time series and broad-area change information. |
+| Detailed imagery and spatial intelligence | Vantor / WorldView | Mapping and detailed observation combined with analysis products. |
+| Rapid monitoring and analytics | BlackSky | Repeated collection and information delivery for changing activity. |
+| Radar imagery and derived products | ICEYE, Capella Space | Collection through cloud and darkness, including disaster and maritime applications. |
+| Radio-frequency and maritime information | HawkEye 360, Spire and satellite AIS providers | Information from emissions, broadcasts and atmospheric signal measurements. |
+
+## 7.6 Applications, public infrastructure and service limitations {#earth-observation-applications}
+
+Agriculture and water management combine vegetation, temperature, rainfall and water-extent information. Disaster response uses observations before and after floods, fires, storms and earthquakes. Climate analysis depends on long, consistently processed records. Maritime monitoring combines vessel reports, imagery, radar and environmental information. Intelligence and security users add their own requirements for tasking, timeliness, access and integration. The same observation can contribute to several applications, but the decision context determines the needed product. [@LAND; @GPMPROD; @PLANETW; @NGA]
+
+Public and commercial systems are mutually important. Public missions sustain archives and environmental measurements whose benefits extend beyond direct paying customers. Commercial operators add collection opportunities, tasking options, specialized delivery and customer support. Downstream providers combine both with terrestrial information. This division of labor explains why commercial growth does not make national weather or environmental missions redundant. [@COPERNICUS; @JPSS; @ICEYE]
+
+A credible comparison states the observation date, resolution or footprint, revisit opportunity, processing level, delivery time and geographic coverage. It also distinguishes a measured quantity from an inferred product. These are not merely caveats: they explain why a system is useful for one task and insufficient for another. The strongest services make the measurement-to-decision chain understandable to the user. [@EMIT; @GPMPROD; @PLANETW]
 
 ## Summary
 
-Earth observation combines complementary sensing methods. Landsat and NISAR characterize land and surface change, geostationary weather systems track evolving conditions, and microwave and occultation measurements describe the atmosphere. Commercial imagery and analytics expand the available products and delivery options. Matching a system’s coverage, repeat cycle and measurement to the user’s problem determines its practical value.
+Earth observation is a diverse measurement infrastructure. Landsat and Copernicus sustain public land records; geostationary and polar weather systems supply complementary forecasting inputs; radar, altimetry, gravity and atmospheric missions reveal properties that photographs cannot capture. Commercial optical, radar and radio-frequency providers broaden collection and delivery choices, while analytics convert observations into usable information.
+
+The most significant systems are important because of their measurement, coverage, continuity and user dependence. A complete survey therefore follows the instrument and orbit through processing, archives and service delivery. Matching those capabilities to the application is more informative than comparing spacecraft or images by a single resolution number.

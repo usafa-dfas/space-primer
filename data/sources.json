@@ -1207,5 +1207,65 @@
     "title": "www.lrt.lt · Cross-cutting trends, threats and what to watch: from several hundred to more than 3,000 per month",
     "url": "https://www.lrt.lt/en/news-in-english/19/2862230/gps-jamming-incidents-reported-by-pilots-continue-in-lithuania-regulator-says",
     "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+  },
+  "JPSS": {
+    "title": "NOAA · Joint Polar Satellite System",
+    "url": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "METOP": {
+    "title": "EUMETSAT · Metop series",
+    "url": "https://www.eumetsat.int/our-satellites/metop-series",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HIMAWARI": {
+    "title": "Japan Meteorological Agency · Himawari operational information",
+    "url": "https://www.data.jma.go.jp/mscweb/en/oper/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SENT3": {
+    "title": "ESA · Sentinel-3 mission",
+    "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SENT5P": {
+    "title": "ESA · Sentinel-5P mission",
+    "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ICESAT2": {
+    "title": "NASA · ICESat-2 mission",
+    "url": "https://science.nasa.gov/mission/icesat-2/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SWOT": {
+    "title": "NASA · Surface Water and Ocean Topography mission",
+    "url": "https://science.nasa.gov/mission/swot/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GRACEFO": {
+    "title": "NASA · GRACE Follow-On mission",
+    "url": "https://science.nasa.gov/mission/grace-fo/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "BLACKSKY": {
+    "title": "BlackSky · Space-based intelligence services",
+    "url": "https://www.blacksky.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CAPELLA": {
+    "title": "Capella Space · Synthetic aperture radar imaging",
+    "url": "https://www.capellaspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPIRE": {
+    "title": "Spire · Space-based data and analytics",
+    "url": "https://spire.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HAWKEYE": {
+    "title": "HawkEye 360 · Radio-frequency geospatial intelligence",
+    "url": "https://www.he360.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }
