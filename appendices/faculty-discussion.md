@@ -98,6 +98,12 @@ Chapter 10 connects manufacturers, platform families and operators. Compare a la
 
 For CAPSTONE, distinguish Advanced Space's mission role, Tyvak's spacecraft and Rocket Lab's launch and transfer contribution. What error would result from assigning the launch provider's spacecraft brand to every payload it carries? A useful industrial account follows the actual workshare. [@CAPSTONE]
 
+## Payloads and useful measurements {#discussion-payloads}
+
+Chapter 11 distinguishes an instrument's observable from the delivered product. Compare Landsat's calibrated land record, a commercial fine-detail image and a GOES weather image. Which differences concern wavelengths, spatial sampling, swath, calibration or delivery time? Then compare active precipitation radar with a passive microwave imager: why do both belong on one observatory? [@LAND; @S27; @ABI; @GPMINST]
+
+For a robotic or human-support payload, identify the physical task and its interfaces rather than an image specification. What makes a manipulator useful across changing tasks, and what evidence distinguishes a life-support experiment from equipment accepted for routine habitation? [@CAN; @ECLSS]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

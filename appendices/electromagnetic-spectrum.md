@@ -131,6 +131,10 @@ Passive sensing and radio astronomy require particular care because a receiver m
 
 When interpreting a system description, identify the user link, feeder link, crosslink and command link separately. Ask whether an instrument is transmitting and receiving, or only receiving; identify the relevant atmospheric window or absorption feature; distinguish planned capabilities from accepted service. A radar's band, its spacecraft's downlink band and its end user's terrestrial network may all differ. These distinctions keep a comparison tied to the mission rather than to an attractive frequency label. [@S46; @TDRS; @ESABANDS]
 
+## Instrument names and measurement roles {#spectrum-instruments}
+
+Chapter 11 connects spectral regions to the instruments behind familiar products. GOES's Advanced Baseline Imager and Meteosat's Flexible Combined Imager divide visible and infrared radiation into weather channels; GPM's Dual-frequency Precipitation Radar actively probes precipitation at Ku- and Ka-band; and Webb's NIRCam, NIRSpec and MIRI supply complementary astronomical measurements. A channel count, radar band or wavelength range belongs to that instrument's measurement strategy rather than to every payload on the spacecraft. [@ABI; @FCI; @GPMINST; @WEBBINST]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.

@@ -1497,5 +1497,65 @@
     "title": "Cal Poly CubeSat Laboratory · CubeSat Design Specification",
     "url": "https://www.cubesat.org/cubesatinfo",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TESAT": {
+    "title": "TESAT · Laser communications terminals",
+    "url": "https://www.tesat.de/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "OLI2": {
+    "title": "NASA · Landsat 9 Operational Land Imager 2",
+    "url": "https://landsat.gsfc.nasa.gov/satellites/landsat-9/landsat-9-instruments/oli-2/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TIRS2": {
+    "title": "NASA · Landsat 9 Thermal Infrared Sensor 2",
+    "url": "https://landsat.gsfc.nasa.gov/satellites/landsat-9/landsat-9-instruments/tirs-2/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "BAESPACE": {
+    "title": "BAE Systems · Space and Mission Systems",
+    "url": "https://www.baesystems.com/en-us/our-company/inc-businesses/space-and-mission-systems",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ABI": {
+    "title": "NOAA · GOES-R Advanced Baseline Imager",
+    "url": "https://www.goes-r.gov/spacesegment/abi.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FCI": {
+    "title": "EUMETSAT · Meteosat Third Generation instruments",
+    "url": "https://www.eumetsat.int/meteosat-third-generation",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GPMINST": {
+    "title": "NASA · GPM Core Observatory instruments",
+    "url": "https://gpm.nasa.gov/missions/GPM/core-observatory",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GALCLOCK": {
+    "title": "ESA · Galileo clocks",
+    "url": "https://www.esa.int/Applications/Satellite_navigation/Galileo/Galileo_s_clocks",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "WEBBINST": {
+    "title": "NASA · Webb instruments",
+    "url": "https://science.nasa.gov/mission/webb/webbs-science-instruments/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ROVERINST": {
+    "title": "NASA · Perseverance science instruments",
+    "url": "https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ERA": {
+    "title": "ESA · European Robotic Arm",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/European_Robotic_Arm",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ECLSS": {
+    "title": "NASA · Environmental Control and Life Support System",
+    "url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }
