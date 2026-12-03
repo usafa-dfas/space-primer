@@ -1267,5 +1267,30 @@
     "title": "HawkEye 360 · Radio-frequency geospatial intelligence",
     "url": "https://www.he360.com/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACEFENCE": {
+    "title": "Lockheed Martin · Space Fence radar",
+    "url": "https://www.lockheedmartin.com/en-us/products/space-fence.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "USSFPROGRAMS": {
+    "title": "U.S. Space Force · Space-system fact sheets",
+    "url": "https://www.spaceforce.mil/About-Us/Fact-Sheets/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CSO": {
+    "title": "CNES · CSO optical reconnaissance program",
+    "url": "https://cnes.fr/projets/cso",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CERES": {
+    "title": "CNES · CERES electromagnetic intelligence program",
+    "url": "https://cnes.fr/projets/ceres",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "COSMO": {
+    "title": "Italian Space Agency · COSMO-SkyMed",
+    "url": "https://www.asi.it/en/earth-science/cosmo-skymed/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }
