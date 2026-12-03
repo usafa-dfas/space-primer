@@ -1,61 +1,130 @@
-# Chapter 9. Science, exploration, and human activity
+# Chapter 9. Science, exploration and human activity
 
 ## Overview
 
-Space science covers astronomy, solar and heliospheric physics, planetary exploration, planetary defense and research in microgravity. Human spaceflight adds transport, laboratories and the infrastructure needed to sustain crews. Flagship observatories and planetary missions provide measurements unavailable from Earth, while the International Space Station and Tiangong support extended research in orbit. Government agencies, laboratories, universities and industry jointly supply these capabilities.
+Space science investigates the universe, the Sun, planetary systems and the effects of the space environment on matter and life. Exploration supplies access to new destinations and samples, while human spaceflight provides laboratories, transportation and the capabilities needed to sustain people away from Earth. These portfolios share launch and spacecraft technology but pursue different scientific questions and operating models.
 
-## 9.1 Principal science and human-spaceflight portfolios {#principal-science-and-human-spaceflight-portfolios}
+The major mission forms are observatories, planetary orbiters, atmospheric probes, landers, rovers, sample-return vehicles and crewed laboratories. A complete survey must consider them together. A telescope can serve thousands of investigators over many years; a planetary probe may have one brief encounter after a long cruise; a sample-return mission brings material to laboratories that never flew; and a station supports changing experiments through repeated crew and cargo visits. This chapter maps those forms, the most significant programs and their contribution to science and sustained activity in space.
 
-The main portfolios differ in their destinations, observing methods and infrastructure needs.
+## 9.1 Principal portfolios and institutional roles {#principal-science-and-human-spaceflight-portfolios}
 
-| Portfolio | Principal missions or facilities | Scientific or operational significance |
-| -------------------- | ------------------------------- | ----------------------------------- |
-| Astronomy | James Webb Space Telescope | Infrared imaging and spectroscopy investigate galaxies, stars and planetary systems. [@WEBBM] |
-| Heliophysics | Parker Solar Probe | Direct measurements near the Sun investigate the corona and the origin of the solar wind. [@PARKER] |
-| Planetary geology | Perseverance, InSight, Chang’e-6 | Surface measurements, interior sensing and returned samples reveal how planetary bodies formed and evolved. [@MARSROVER; @INSIGHT; @S31] |
-| Planetary defense | DART | Demonstrated a measurable change in an asteroid’s motion through a spacecraft impact. [@DARTRES] |
-| Microgravity research | International Space Station, Tiangong | Crewed orbital laboratories support experiments, technology demonstrations and studies of the space environment’s effects. [@ISS; @CMSA; @GENELAB] |
-| Human exploration | Orion and Artemis | Extends crew transportation beyond low Earth orbit with international hardware and crew participation. [@NASAII; @ESM] |
+Public agencies remain the principal sponsors of large science and exploration programs. NASA, ESA, JAXA, China’s scientific and space institutions, ISRO and other national organizations work with universities, laboratories and industry. International contributions can include instruments, spacecraft elements, launch, ground support, operations or access to research facilities. Commercial companies increasingly provide transportation and other services, but ownership of a vehicle and leadership of a scientific investigation remain separate roles. [@WEBBM; @ISS; @CMSA; @S31; @S48]
 
-Observatories serve many investigator teams over their lives. Planetary probes must reach a particular destination and carry instruments suited to its environment. Orbital laboratories provide repeat access, crew support and opportunities to change experiments. These mission forms create different industrial, transport and operational requirements. [@WEBBM; @MARSROVER; @ISS]
+| Portfolio | Principal questions or purpose | Representative missions |
+|---|---|---|
+| Astronomy and astrophysics | Galaxies, stars, planetary systems, cosmic structure and energetic phenomena | Hubble, Webb, Chandra, Fermi, Euclid and Roman. |
+| Heliophysics | The Sun, solar wind, magnetic environment and interactions with planets | SOHO, SDO, Parker Solar Probe and Solar Orbiter. |
+| Planetary science | Origins, geology, atmospheres, interiors and habitability | Mars orbiters and rovers, BepiColombo, Juno, Europa Clipper and Juice. |
+| Small bodies and planetary defense | Early solar-system material and hazardous-object behavior | OSIRIS-REx, Hayabusa2, DART, Hera and New Horizons. |
+| Lunar exploration | Surface history, samples, resources and operating experience | LRO, Chang’e missions, Chandrayaan and Artemis-related activity. |
+| Microgravity and human research | Biological, physical and technological behavior in space | International Space Station and Tiangong. |
+| Human transportation and infrastructure | Crew access, logistics and sustained activity | Crew Dragon, Soyuz, Shenzhou, Orion and developing destinations. |
 
-## 9.2 Observatories and probes {#observatories-and-probes}
+The measure of significance differs by portfolio. Aperture and wavelength coverage matter to an observatory; geographic and subsurface access matter to a planetary mission; sample context matters to laboratory analysis; and transport and maintenance matter to a station. Scientific output also depends on calibration, data processing, archives and investigator access. These supporting infrastructures are part of the mission’s enduring value. [@WEBBCAL; @GENELAB; @MARSROVER]
 
-The James Webb Space Telescope (JWST) is an infrared observatory of the U.S. National Aeronautics and Space Administration (NASA), the European Space Agency and the Canadian Space Agency. Its 6.5-metre primary mirror collects infrared light from an orbit around the Sun–Earth second Lagrange point, about 1.5 million km from Earth. Its sensitivity and spectral coverage support studies of early galaxies, star formation and exoplanet atmospheres. The Space Telescope Science Institute supports the scientific community with calibration and processing software, turning detector measurements into reusable science products. [@WEBBM; @WEBBCAL]
+## 9.2 Astronomy: complementary observatories {#observatories-and-probes}
 
-NASA’s Parker Solar Probe investigates the corona and solar wind through close approaches to the Sun. Direct sampling of particles and fields complements remote observations, addressing how the solar atmosphere is heated and the wind accelerated. This heliophysics research underpins understanding of the environment through which spacecraft operate and of solar disturbances that affect Earth. Operational space-weather forecasts combine observations and models; a research probe is one contributor to that wider capability. [@PARKER]
+### Hubble and Webb
 
-The broader astronomy portfolio spans wavelengths and observing strategies. Hubble combines ultraviolet, visible and near-infrared observations from Earth orbit. Chandra observes energetic phenomena in X-rays. The European Space Agency’s Euclid surveys large portions of the sky to investigate cosmic structure and expansion. Together with Webb, these observatories provide complementary views of objects whose properties cannot be captured in one spectral band. [@HUBBLE; @CHANDRA; @EUCLID]
+The Hubble Space Telescope is a 2.4-metre observatory in Earth orbit with ultraviolet, visible and near-infrared capabilities. Its long observing record and history of servicing established a major shared astronomical resource. The significance is both scientific and operational: precise instruments, sustained calibration, investigator access and a large archive allow observations to be reused for questions beyond the original observing program. [@HUBBLE]
 
-## 9.3 Planetary exploration and planetary defense {#what-counts-as-a-planetary-mission-result}
+The James Webb Space Telescope (JWST) is a NASA–ESA–Canadian Space Agency infrared observatory with a 6.5-metre primary mirror. It operates around Sun–Earth L2, roughly 1.5 million km from Earth. Its instruments support studies of early galaxies, star and planet formation, and exoplanet atmospheres. Its thermal and observing architecture enables measurements that differ from Hubble’s rather than making the older observatory’s entire wavelength portfolio redundant. [@WEBBM]
 
-Planetary exploration combines orbital surveys, surface investigations and sample return. Orbiters establish global context, landers and rovers characterize particular sites, and returned material enables detailed laboratory analysis on Earth. Planetary defense applies observations and flight demonstrations to the separate problem of hazardous small bodies. The following missions illustrate these principal capabilities.
+The Space Telescope Science Institute supports the research community through operations-related services, calibration and data processing. Webb observations become useful scientific products through this pipeline, with investigators selecting observations and interpreting the results. A published image is therefore one visible output of a much larger measurement and research infrastructure. [@WEBBCAL]
 
-| Mission | Purpose and scientific significance |
-| ----------------- | ------------------------------------------------------------ |
-| InSight | NASA’s Interior Exploration using Seismic Investigations, Geodesy and Heat Transport was a stationary Mars lander. Its records of marsquakes gave investigators evidence about the planet’s interior from one landing site. [@INSIGHT] |
-| Perseverance | NASA’s Mars 2020 rover can move between geologic settings, examine rocks in place, and seal selected material in sample tubes. Its search for evidence of ancient habitable environments connects local geology with the broader history of water on Mars. [@MARSROVER] |
-| Chang’e-6 | The Queqiao-2 relay supported communications during the lunar far-side mission. Returning the sample capsule to Earth in June 2024 made the material accessible to laboratory instruments that never flew. [@S31; @LUNAR] |
-| Double Asteroid Redirection Test (DART) | NASA’s planetary defense demonstration changed the orbit of Dimorphos around its companion Didymos in 2022. The measured change in orbital period demonstrated kinetic impact as a potential deflection technique. Neither asteroid posed a threat to Earth. [@DARTRES] |
+### High-energy and wide-field astronomy
 
-Exploration of the outer solar system emphasizes planetary interiors, moons and potential habitability. NASA’s Juno investigates Jupiter. Europa Clipper is directed toward repeated observations of Europa, while the European Space Agency’s Jupiter Icy Moons Explorer (Juice) targets the Jupiter system with particular emphasis on its large icy moons. Their significance is the combination of orbital context, remote sensing and environmental measurements needed to investigate worlds that may contain subsurface oceans. [@JUNO; @CLIPPER; @JUICE]
+Chandra observes X-rays from hot gas, stellar remnants and energetic environments around compact objects. Fermi surveys gamma-ray phenomena, including variable and transient sources. Their measurements complement optical and infrared observations because different physical processes dominate at different wavelengths. Space platforms are essential for much of this work because Earth’s atmosphere blocks the relevant radiation. [@CHANDRA; @FERMI]
 
-## 9.4 Orbital laboratories and microgravity research {#who-provides-the-laboratory-in-orbit}
+ESA’s Euclid uses wide-area observations to investigate cosmic structure and expansion. NASA’s developing Nancy Grace Roman Space Telescope emphasizes wide-field infrared survey capability and related investigations. A wide-field survey observatory and a highly sensitive targeted observatory can address related science through different observing strategies. Survey breadth, repeat observations and instrument capability should therefore be considered alongside mirror size. [@EUCLID; @ROMAN]
 
-The International Space Station (ISS) circles Earth at roughly 400 km altitude. Its partnership brings together the United States, Russia, Europe, Japan and Canada in a continuously operated research facility. Long-duration crew access, laboratory equipment, external payload sites and cargo return support investigations in biology, human physiology, materials and fluid behavior, alongside technology demonstrations and Earth observations. The station’s significance is both scientific and institutional: sustained operation requires continuing transport, maintenance and cooperation among its partners. [@ISS]
+| Observatory | Spectral or observing emphasis | Why it is significant |
+|---|---|---|
+| Hubble | Ultraviolet, visible and near-infrared; 2.4-metre aperture | Long, versatile astronomical record and complementary access to shorter wavelengths. |
+| Webb | Infrared imaging and spectroscopy; 6.5-metre aperture | Sensitive investigation of distant galaxies, formation environments and planetary atmospheres. |
+| Chandra | X-rays | High-energy astrophysics and hot-gas structure. |
+| Fermi | Gamma rays | Energetic sources and transients across the sky. |
+| Euclid | Wide-area optical and near-infrared survey | Statistical investigation of cosmic structure and expansion. |
+| Roman | Developing wide-field infrared observatory | Planned survey capability complementary to detailed targeted observations. |
 
-China’s Tiangong provides a separate national orbital laboratory under the China Manned Space Agency’s crewed program. Shenzhou carries its crews. Together, the ISS and Tiangong make sustained human activity in low Earth orbit a recurring operational enterprise rather than a sequence of short visits. Canada’s Canadarm2 illustrates the specialized infrastructure needed for station operations, handling equipment and supporting work outside the ISS. [@CMSA; @CAST; @CAN; @ISS]
+## 9.3 Heliophysics and the space environment {#science-heliophysics}
 
-Research access extends beyond the teams that fly experiments. NASA’s GeneLab provides molecular data and processing methods for spaceflight and related investigations, allowing researchers to compare results across experiments. Such archives expand the scientific use of limited flight opportunities. [@GENELAB]
+Heliophysics investigates the Sun and its influence through the solar system. The relevant phenomena include the solar atmosphere, magnetic fields, solar wind and the interaction of those conditions with planetary environments. These processes affect spacecraft, communications, navigation and power infrastructure, but research observations and operational forecasts are different products. [@PARKER; @SOHO]
 
-## 9.5 Human transportation and future destinations {#flying-a-crew-and-buying-a-destination}
+The Solar and Heliospheric Observatory (SOHO), an ESA–NASA mission near Sun–Earth L1, supports sustained solar observations. NASA’s Solar Dynamics Observatory (SDO) observes the Sun from Earth orbit with emphasis on its dynamic atmosphere and magnetic activity. These observing perspectives provide time histories that help relate solar features to changes in the surrounding environment. [@SOHO; @SDO]
 
-Crew transportation provides access to laboratories and exploration destinations. SpaceX’s Crew Dragon and Russia’s Soyuz carry crews to the ISS, while Shenzhou serves Tiangong. These vehicles combine transport with docking, crew return and on-orbit emergency-return roles. Their availability constrains how stations can be staffed and used, making transportation a central part of the research infrastructure. [@ISS; @CMSA]
+Parker Solar Probe makes close solar encounters, measuring particles and fields within the environment it is investigating. Solar Orbiter combines remote sensing with in-situ measurements from a different trajectory and viewing geometry. Their significance is the connection between observations of solar structures and direct measurements of the plasma and fields flowing outward. Neither mission should be reduced to a single closest-approach record. [@PARKER; @SOLARORBITER]
 
-Orion extends the U.S.-led crew transportation portfolio to lunar missions, supported by the European Service Module. Artemis II’s four-person lunar flyby demonstrated that transportation capability in April 2026. Lunar exploration requires capabilities beyond a crew capsule, including landing systems, surface support and communications infrastructure; those portfolios receive detailed treatment in the planned cislunar chapters. [@NASAII; @ESM]
+The broader space-weather system combines research, monitoring, models and forecast services. A spacecraft measurement describes conditions at a particular location and time; a forecast estimates consequences elsewhere. Maintaining those distinctions helps users understand why continuous observing networks and data assimilation are needed alongside scientifically ambitious probes. [@SOHO; @SDO; @PARKER]
 
-Commercial destinations are intended to broaden the suppliers of research and other services in low Earth orbit. NASA’s October 2026 request for industry plans reflects its interest in purchasing access to privately operated facilities. Transport availability, crew support, laboratory accommodation and reliable return of results will determine their utility to customers. These proposals remain development and procurement activity within the edition’s evidence cutoff. [@S48; @ISS]
+## 9.4 Planetary exploration: orbiters, landers and rovers {#what-counts-as-a-planetary-mission-result}
+
+### Mars and the terrestrial planets
+
+Mars exploration combines global observations with local surface investigation. ESA’s Mars Express and the ExoMars Trace Gas Orbiter examine atmosphere and surface properties from orbit. NASA’s Curiosity rover investigates environments and geologic history, while Perseverance examines rocks and seals selected samples for possible future return. Their mobility gives scientific teams access to different settings, but observations remain tied to the places the rover can reach. [@MARSEXPRESS; @EXOMARS; @CURIOSITY; @MARSROVER]
+
+InSight used a stationary lander to investigate the Martian interior through measurements including seismic activity. It illustrates a different scientific strategy: a carefully instrumented site can answer questions that broad imaging or rover mobility cannot. China’s Tianwen-1 program expanded its planetary portfolio through combined Mars orbital and surface exploration. The breadth of the Mars effort comes from complementary measurement types and international programs, not one mission performing every task. [@INSIGHT; @S30]
+
+Mercury and Venus present different scientific and operational environments. BepiColombo is an ESA–JAXA mission designed to investigate Mercury through complementary orbiters. Venus exploration includes a legacy of atmospheric and surface measurements and developing missions aimed at its atmosphere, geology and evolution. These programs address how planets with related origins developed very different environments. Mission selection and development should be distinguished from spacecraft already operating at their destinations. [@BEPICOLOMBO; @VENUSPROGRAMS]
+
+### Jupiter, ocean worlds and the outer solar system
+
+Juno’s Jupiter observations investigate the planet’s atmosphere, interior and magnetic environment. Europa Clipper is designed to make repeated close observations of Europa from a Jupiter-centered mission architecture, while ESA’s Jupiter Icy Moons Explorer (Juice) targets Jupiter and its large icy moons. Their scientific importance concerns the structure and evolution of giant-planet systems and environments that may contain subsurface oceans. “Habitability” here concerns conditions that could support life, not a claim that life has been found. [@JUNO; @CLIPPER; @JUICE]
+
+New Horizons established close observations of Pluto and subsequently a Kuiper Belt object, extending detailed investigation to small and distant solar-system bodies. Voyager’s planetary encounters and later measurements farther from the Sun provide another kind of long-lived scientific record. These missions illustrate the value of carefully chosen trajectories and extended use of spacecraft, while their mission phase and operating status must be stated separately from historical accomplishments. [@NEWHORIZONS; @VOYAGER]
+
+| Mission form | Principal strength | Representative systems |
+|---|---|---|
+| Orbiter | Repeated global or regional context | Mars Express, Trace Gas Orbiter, Juno and planned destination operations of Clipper and Juice. |
+| Lander | Detailed measurements at one location | InSight and lunar landers. |
+| Rover | Measurements across several accessible geologic settings | Curiosity, Perseverance and China’s Mars surface exploration. |
+| Flyby | Access to distant or multiple destinations with limited encounter time | New Horizons and Voyager’s planetary encounters. |
+| Sample return | Laboratory analysis with instruments that need not fly | OSIRIS-REx, Hayabusa2 and Chang’e sample-return missions. |
+
+## 9.5 Small bodies, samples and planetary defense {#science-small-bodies}
+
+Small bodies preserve evidence about solar-system formation and the processing of primitive material. NASA’s OSIRIS-REx returned material from Bennu, while JAXA’s Hayabusa2 returned samples from Ryugu. The samples can be examined with multiple laboratory techniques, retained for future instruments and compared with the spacecraft’s observations of their original environments. Scientific value therefore depends on provenance and context as well as the amount returned. [@OSIRISREX; @HAYABUSA2]
+
+Planetary defense is a related but distinct purpose. It combines discovery and characterization of potentially hazardous objects with assessment of possible responses. NASA’s Double Asteroid Redirection Test (DART) demonstrated kinetic impact by changing the orbital period of Dimorphos around Didymos in 2022. Neither object posed a threat to Earth. ESA’s Hera is designed to characterize the system and improve understanding of the impact’s outcome. [@DARTRES; @HERA]
+
+The significance is the connection between a physical demonstration and a broader evidence base. Detecting an object, determining its orbit, understanding its properties and evaluating a deflection technique are different tasks. A successful experiment does not establish a universal response for every possible object or warning time, but it provides information that observations alone cannot. [@DARTRES; @HERA]
+
+## 9.6 Lunar science and exploration infrastructure {#science-lunar}
+
+Lunar exploration combines mapping, surface investigation, sample return and technology demonstrations. NASA’s Lunar Reconnaissance Orbiter supplies a major mapping and environmental record. China’s Chang’e program includes landers, relays and sample-return missions; Chang’e-6 returned far-side material in June 2024 with Queqiao-2 communications support. India’s Chandrayaan program adds orbital and surface investigations, with Chandrayaan-3 demonstrating a lunar landing in 2023. [@LRO; @S31; @LUNAR; @CHANDRAYAAN3]
+
+These activities answer different scientific questions and build different operating capabilities. Orbital maps establish regional context, instruments on the surface investigate local conditions, and returned material enables detailed laboratory analysis. Relays, navigation references and ground networks support all three. Lunar science and infrastructure development therefore reinforce one another, although an enabling service and the scientific mission it supports remain distinct programs. [@LRO; @LUNAR; @S34]
+
+Artemis and the International Lunar Research Station initiative organize broader exploration ambitions and international relationships. Planned surface support, transportation and communications should be described with their actual development status. Dedicated cislunar chapters will examine the infrastructure and governance in depth; the key point here is that sustained exploration requires a portfolio of services rather than only a sequence of landings. [@S32; @S33; @S34; @S44]
+
+## 9.7 Orbital laboratories and microgravity research {#who-provides-the-laboratory-in-orbit}
+
+The International Space Station (ISS) operates at roughly 400 km and combines contributions from the United States, Russia, Europe, Japan and Canada. Its laboratories, external payload sites, robotics and crew support investigations in biology, human physiology, materials, fluid behavior, technology and Earth observation. Repeated access permits equipment changes, maintenance and follow-on experiments that would be difficult on a one-time autonomous mission. [@ISS; @CAN]
+
+The station’s significance is also institutional. Sustained operations require transportation, logistics, maintenance, communications, crew preparation and continuing cooperation. Canadarm2 and other robotic equipment support work outside the station; cargo vehicles deliver supplies and experiments; crew vehicles provide transport and return capability. The laboratory is the visible center of a much larger operational architecture. [@ISS; @CAN]
+
+China’s Tiangong provides a separate national crewed research infrastructure under the China Manned Space Agency. Its modular station, Shenzhou crew transportation and cargo support sustain repeated expeditions and research. Together, the ISS and Tiangong make long-duration human activity in LEO an ongoing enterprise with distinct institutional and scientific arrangements. [@CMSA; @CAST]
+
+Microgravity research must distinguish effects of the flight environment from experiment handling, temperature, radiation and other conditions. Data archives and processing standards allow results to be compared and reused. NASA’s GeneLab supports molecular investigations across spaceflight and related experiments, extending access beyond the investigators who developed flight hardware. The enduring research output includes reusable data and methods as well as individual published findings. [@GENELAB]
+
+## 9.8 Human transportation and future destinations {#flying-a-crew-and-buying-a-destination}
+
+Crew transport and destination infrastructure are complementary. SpaceX’s Crew Dragon and Russia’s Soyuz support access to the ISS, while Shenzhou serves Tiangong. Their roles include launch, rendezvous, docking, on-orbit availability and return. A station’s staffing and utilization depend on the reliability and availability of these transport services. Cargo vehicles sustain the same infrastructure through a different mission and equipment set. [@ISS; @CMSA; @COMMERCIALCREW]
+
+NASA’s Commercial Crew Program demonstrates a service relationship in which industry develops and operates transportation for agency missions within an established oversight and certification framework. SpaceX and Boeing have participated through different vehicle programs and development histories. A crewed test flight, certification and routine service are separate milestones; the existence of a common program umbrella does not imply identical maturity for every provider. [@COMMERCIALCREW]
+
+Orion extends the U.S.-led crew transportation portfolio beyond LEO, with the European Service Module supplying key spacecraft functions. Artemis II’s four-person lunar flyby in April 2026 demonstrated that mission’s crewed transportation capability. Sustained lunar activity additionally requires landing systems, surface equipment, logistics, communications and navigation; a successful capsule flight does not supply the complete architecture by itself. [@NASAII; @ESM; @S34]
+
+Commercial orbital destinations seek to provide research and other services through new facilities and operating models. NASA’s 2026 request for industry plans reflects its interest in buying access to privately operated infrastructure. Development portfolios include station concepts, modules and service arrangements with different customers and schedules. The important questions concern demonstrated facilities, transport, crew support, laboratory accommodation and return of results—not simply the announcement of a station name. [@S48; @COMMERCIALLEO]
+
+## 9.9 Scientific access, continuity and program significance {#science-continuity}
+
+The largest missions create shared infrastructures. Observatories distribute observing opportunities and archives; planetary programs generate maps and samples used by many investigators; stations support changing experiments over long periods. Continuity of funding, operations, calibration and data access can therefore determine scientific value as strongly as an initial launch or encounter. [@WEBBCAL; @GENELAB; @LRO]
+
+International cooperation broadens both capability and participation. Webb’s partners contribute hardware and scientific access; BepiColombo combines complementary orbiters; the ISS combines national elements and operating responsibilities. Commercial services can provide transport or infrastructure without transferring the scientific leadership of every investigation to the service provider. Understanding those relationships makes it possible to identify who built a system, who operates it and who answers the scientific question. [@WEBBM; @BEPICOLOMBO; @ISS; @COMMERCIALLEO]
 
 ## Summary
 
-Observatories, probes, landers, rovers and sample-return missions provide complementary evidence about the universe and solar system. Human-operated stations add long-duration research and technology development in orbit, while lunar transportation extends the reach of crews. Their enduring significance lies in the scientific questions they can answer, the infrastructure they establish and the capabilities they demonstrate.
+Science and human activity in space comprise a broad portfolio of complementary mission forms. Observatories investigate the universe across wavelengths; solar missions connect remote and direct measurements of the Sun’s environment; planetary orbiters, landers, rovers and samples reveal different aspects of worlds; and planetary-defense missions test ways to characterize and respond to hazards. Orbital laboratories and transport systems sustain research and human operations over time.
+
+The significance of a mission lies in the questions it can answer and the infrastructure it establishes. Aperture, instruments, orbit and destination describe capability, while operations, calibration, archives, logistics and partnerships determine how that capability produces lasting value. Future exploration builds on this combined scientific and operational foundation.
