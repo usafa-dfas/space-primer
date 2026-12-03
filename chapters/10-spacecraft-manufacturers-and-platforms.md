@@ -88,4 +88,4 @@ For faculty recognition, the most useful questions concern what capability a sup
 
 ## Summary
 
-The spacecraft industry combines mission-specific primes, configurable platform families, vertically integrated constellation producers and specialists. Large U.S., European and Chinese manufacturers anchor national programs and substantial commercial fleets; other national industries and smaller-platform suppliers broaden access and competition. The central recognition task is to connect the platform, manufacturer, customer and operator. Production scale, configuration and demonstrated mission experience explain significance more accurately than a corporate name or a bus mass alone.
+Spacecraft manufacturing combines mission-specific primes, configurable platforms, constellation producers and specialists. U.S., European, Chinese and other national industries supply complementary capabilities and access. Connect each platform to its manufacturer, customer and operator, then assess production model, configuration and demonstrated mission experience. Those relationships explain its industrial significance.
