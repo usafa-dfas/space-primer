@@ -8,3 +8,6 @@
 .term-legend li { margin: .15rem 0 }
 a[class*="term-"] { text-decoration: none }
 a[class*="term-"]:hover, a[class*="term-"]:focus-visible { text-decoration: underline }
+@media (max-width: 767px) {
+  main table.table { display: block; max-width: 100%; overflow-x: auto }
+}
