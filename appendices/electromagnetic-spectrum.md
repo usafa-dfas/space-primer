@@ -1,4 +1,4 @@
-# Appendix. Electromagnetic spectrum and space systems {#spectrum-reference}
+# Electromagnetic spectrum and space systems {#spectrum-reference}
 
 ## Overview
 

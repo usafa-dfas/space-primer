@@ -51,6 +51,8 @@ a[class*="term-"] { text-decoration: none }
 a[class*="term-"]:hover, a[class*="term-"]:focus-visible { text-decoration: underline }
 @media (max-width: 767px) {
   main table.table { display: block; max-width: 100%; overflow-x: auto }
+  #quarto-sidebar { max-width: 100% }
+  #quarto-sidebar .sidebar-item-container { white-space: normal }
 }
 """
 

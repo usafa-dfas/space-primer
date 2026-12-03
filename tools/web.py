@@ -221,8 +221,12 @@ def build_site(output, pdf, edition, pages, refs, index):
         project = output / "web"
         staging = Path(temporary)
         site = staging / "site"
-        chapters = ["index.qmd", *(path.with_suffix(".qmd").name for path in pages if path.parent.name == "chapters")]
-        appendices = [path.with_suffix(".qmd").name for path in pages if path.parent.name == "appendices"]
+        # Navigation labels must be plain text. Inferring them from rendered
+        # headings can copy glossary links inside the sidebar's own link.
+        navigation = {path: {"href": path.with_suffix(".qmd").name, "text": titles[path]}
+                      for path in pages}
+        chapters = ["index.qmd", *(navigation[path] for path in pages if path.parent.name == "chapters")]
+        appendices = [navigation[path] for path in pages if path.parent.name == "appendices"]
         config = {
             "project": {"type": "book", "output-dir": site.name, "resources": [PDF]},
             "filters": [str(Path(__file__).resolve().with_name("chapter-links.lua")),

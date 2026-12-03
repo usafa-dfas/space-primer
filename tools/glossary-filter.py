@@ -58,6 +58,11 @@ def main():
         with (ROOT / "data/coverage.csv").open(encoding="utf-8-sig", newline="") as source:
             matcher = TermMatcher(csv.DictReader(source))
         for block in doc["blocks"]:
+            # Quarto passes navigation and title labels through hidden Divs.
+            # Linking their terms would nest anchors inside sidebar links.
+            if (web and block["t"] == "Div" and block["c"][0][0] in
+                    {"quarto-navigation-envelope", "quarto-meta-markdown"}):
+                continue
             if block["t"] == "Header" and block["c"][0] == 1 and block["c"][1][0] in {"name-and-acronym-index", "sources"}:
                 break
             annotate(block, matcher, web)

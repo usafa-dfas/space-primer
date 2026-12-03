@@ -1,4 +1,4 @@
-# Appendix. Orbits and operating regions {#orbit-reference}
+# Orbits and operating regions {#orbit-reference}
 
 ## Overview
 
