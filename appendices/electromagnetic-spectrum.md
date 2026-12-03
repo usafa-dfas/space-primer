@@ -2,95 +2,133 @@
 
 ## Overview
 
-Space systems use the electromagnetic spectrum to communicate, navigate and measure the universe. Radio links carry commands, telemetry and user traffic; radar illuminates a target and measures the return; passive instruments measure naturally emitted or reflected radiation. Optical communications uses light to carry information rather than to form an image. A spacecraft’s communications band and its instrument’s observing band are often different. This appendix identifies the principal bands, their uses and important systems. [@NASAEMS; @ESABANDS]
+The electromagnetic spectrum supplies both the information carried by space systems and much of the information they collect. Communications satellites relay deliberately transmitted signals; navigation satellites broadcast timing and ranging signals; radar illuminates a target and measures its return; passive instruments observe naturally emitted or reflected radiation. Optical communications uses light as a carrier, while optical imaging uses it to characterize a scene. A satellite's instrument and its communications link can occupy entirely different spectral regions. [@NASAEMS; @ESABANDS]
+
+Three questions organize this survey: what is being transmitted or measured, which spectral region supports it, and why that region is useful. The principal systems span military and commercial radio networks, navigation constellations, weather and mapping instruments, missile-warning sensors and astronomical observatories. Band names are useful shorthand, but service quality also depends on antennas, bandwidth, geometry, processing, interference and the atmosphere. No band name alone establishes throughput, accuracy, resolution or resilience.
+
+| Mission function | Principal spectral regions | Representative systems |
+|---|---|---|
+| Navigation and mobile connectivity | Mainly portions of UHF, especially L-band, with other bands for particular services | GPS, Galileo, BeiDou, Iridium, Inmarsat and MUOS |
+| Broadband and protected communications | Microwave bands, including C, X, Ku and Ka; selected higher-frequency and optical links | WGS, AEHF, Starlink, OneWeb, O3b mPOWER and ViaSat-3 |
+| Earth and atmospheric measurement | Microwave through visible, infrared and ultraviolet | NISAR, Sentinel-1, Landsat, GOES and Sentinel-5P |
+| Missile warning | Infrared observations, with separate communications links | SBIRS and Next Generation Overhead Persistent Infrared |
+| Astronomy and solar science | Radio through gamma rays, depending on the physical phenomenon | Hubble, Webb, Chandra, Fermi and SOHO |
+
+These are mission families rather than exclusive allocations. A single spacecraft can carry several sensors and communicate in several other bands. The following sections separate naming conventions from actual uses. [@GNSS; @S46; @S10; @NASAEMS]
 
 ## Frequency, wavelength and band names {#spectrum-conventions}
 
-Frequency and wavelength describe the same radiation on different scales: higher frequency corresponds to shorter wavelength. Kilohertz (kHz), megahertz (MHz), gigahertz (GHz) and terahertz (THz) mean thousands, millions, billions and trillions of cycles per second. Radio specifications usually use frequency; optical and infrared instruments commonly use nanometres (nm) or micrometres (µm). Visible light spans approximately 400–700 nm. Boundaries between neighboring spectral regions are conventions rather than physical discontinuities. [@NASAEMS]
+Frequency and wavelength describe the same radiation on different scales. Higher frequency means shorter wavelength. Kilohertz (kHz), megahertz (MHz), gigahertz (GHz) and terahertz (THz) denote thousands, millions, billions and trillions of cycles per second. Radio-system descriptions usually state frequency, optical instruments often use nanometres (nm) or micrometres (µm), and high-energy observatories commonly quote photon energies. Comparing values requires recognizing which quantity and units a source uses. [@NASAEMS]
 
-The International Telecommunication Union (ITU) divides radio frequencies into decade bands, including ultra high frequency (UHF), super high frequency (SHF) and extremely high frequency (EHF). Microwave letter names such as L, S, X and Ka come from a different nomenclature. Their nominal ranges are useful for recognition but do not themselves allocate a service or authorize transmission. Satellite-industry uses of “C-band,” “Ku-band” and “Ka-band” can span or differ from nominal radar letter-band boundaries. An actual link needs its frequency, direction, service allocation and jurisdiction. [@ITUV431; @ESABANDS; @ITU]
+Two radio naming systems frequently overlap. The International Telecommunication Union (ITU) defines decade bands such as ultra high frequency (UHF), super high frequency (SHF) and extremely high frequency (EHF). Microwave letter bands such as L, S, C and Ka use different boundaries. Satellite-industry shorthand can also differ from nominal radar letter ranges: a service called Ka-band commonly pairs a downlink near 20 GHz with an uplink near 30 GHz. The lower frequency is outside the nominal 27–40 GHz radar Ka range. [@ITUV431; @ESABANDS]
+
+An **allocation** assigns a frequency range to one or more radio services under a regulatory framework. It is different from a band label, an operator's license or a particular channel assignment. The same broad band can contain communications, radar and passive scientific services. For a precise comparison, identify actual frequencies, uplink or downlink direction, bandwidth, service and jurisdiction. This appendix provides recognition ranges rather than an authorization table. [@ITU; @FCC; @NTIA]
 
 ## Radio-frequency families {#spectrum-radio}
 
-The decade bands below provide a framework from long-wave timing broadcasts through millimetre-wave communications and sensing. “Radio frequency” (RF) includes microwave and millimetre-wave frequencies; these are not separate physical kinds of radiation. The examples identify principal roles, not exclusive frequency assignments. [@ITUV431; @NASAEMS]
+**Radio frequency (RF)** includes microwave and millimetre-wave radiation; these are overlapping descriptive regions, not different physical phenomena. The decade bands below connect common terminology to space applications and to terrestrial services that interact with them. [@ITUV431; @NASAEMS]
 
-| Band | Conventional frequency range | Space-related use and significant examples |
+| Band | Conventional frequency range | Principal relevance |
 |---|---|---|
-| Very low frequency (VLF) | 3–30 kHz | Terrestrial long-wave communications and ionospheric studies; not a principal broadband satellite link band. Space instruments can study these natural and artificial waves. |
-| Low frequency (LF) | 30–300 kHz | Terrestrial timing and navigation references. The U.S. National Institute of Standards and Technology’s WWVB broadcasts time at 60 kHz; it complements satellite-derived time rather than being a satellite constellation. [@NISTTIME] |
-| Medium frequency (MF) and high frequency (HF) | 0.3–3 MHz and 3–30 MHz | Mainly terrestrial broadcasting and communications, including ionospheric propagation at HF. These provide context for alternative communications and space-weather effects, not the principal modern satellite broadband bands. |
-| Very high frequency (VHF) | 30–300 MHz | Maritime Automatic Identification System (AIS) messages can be collected from orbit, extending reception beyond coastal stations. The spacecraft is receiving vessel transmissions, not imaging the vessel. [@AIS] |
-| Ultra high frequency (UHF) | 0.3–3 GHz | Includes military narrowband satellite communications, navigation signals and mobile satellite services. The Mobile User Objective System (MUOS) serves mobile military users; GPS, Galileo and Iridium operate in portions identified more specifically by letter-band names below. [@MUOS; @GPSMOD; @S47; @IR] |
-| Super high frequency (SHF) | 3–30 GHz | Most familiar radar and high-capacity satellite links occupy portions of this range. Wideband Global SATCOM (WGS), Starlink, OneWeb, Sentinel-1 and many commercial GEO networks are important examples. [@WGS; @SX; @EUT; @SENTRAD] |
-| Extremely high frequency (EHF) | 30–300 GHz | Millimetre-wave communications, radar and atmospheric sensing. Advanced Extremely High Frequency (AEHF) uses protected links, including an EHF uplink; its name does not mean every link operates in the EHF range. [@AEHF; @ESABANDS] |
+| Very low frequency (VLF) | 3–30 kHz | Long-wave terrestrial communications and studies of the ionosphere and magnetosphere |
+| Low frequency (LF) | 30–300 kHz | Terrestrial timing and navigation; WWVB broadcasts U.S. standard time at 60 kHz |
+| Medium frequency (MF) | 0.3–3 MHz | Mainly terrestrial broadcasting and propagation studies |
+| High frequency (HF) | 3–30 MHz | Ionospheric terrestrial communications and space-weather sensitivity |
+| Very high frequency (VHF) | 30–300 MHz | Selected space links and reception of terrestrial maritime transmissions, including AIS |
+| Ultra high frequency (UHF) | 0.3–3 GHz | Military narrowband communications, navigation and mobile satellite services |
+| Super high frequency (SHF) | 3–30 GHz | Much of commercial broadband, military wideband communications and radar sensing |
+| Extremely high frequency (EHF) | 30–300 GHz | Millimetre-wave communications, atmospheric sounding and radar |
 
-Frequencies above 300 GHz extend into submillimetre and infrared observing regimes. Atmospheric absorption strongly shapes the useful windows. The “microwave” label conventionally spans roughly 300 MHz–300 GHz and overlaps UHF, SHF and EHF. [@NASAEMS]
+The National Institute of Standards and Technology's WWVB provides a terrestrial timing reference, not a satellite service. Automatic Identification System (AIS) reception from orbit collects vessel broadcasts in VHF; it does not form an image or independently establish the identity of every vessel. These examples show why a frequency and platform description must be paired with the measurement or service actually provided. [@NISTTIME; @AIS]
+
+Propagation differs across this span. The ionosphere strongly affects lower-frequency radio paths and influences navigation measurements; precipitation and atmospheric absorption become central to many higher-frequency links. These are tendencies with frequency-dependent details, not a universal boundary between “weatherproof” and “weather-sensitive.” Space-weather disturbances can affect the propagation medium, spacecraft and ground systems simultaneously. [@NASAEMS; @ESABANDS; @GPSAPP]
 
 ## L- and S-band: navigation, mobile links and mission support {#spectrum-l-s}
 
-The following are nominal microwave letter-band ranges. Particular satellite allocations occupy only parts of them. [@ESABANDS]
+**L-band**, nominally 1–2 GHz, hosts major navigation and mobile satellite services. GPS, Galileo, BeiDou and GLONASS use signals in this region. GPS L1, L2 and L5 are signal-family labels centered at 1,575.42, 1,227.60 and 1,176.45 MHz respectively; the numbers are identifiers, not frequencies in GHz. Modernized services add signal structures and capabilities within the wider navigation architecture. A receiver's supported signals, corrections and operating conditions determine its result. [@GPSMOD; @GNSS]
 
-| Band | Nominal range | Principal uses and systems |
-|---|---|---|
-| L-band | 1–2 GHz | Global navigation satellite systems, mobile satellite services and radar. GPS L1, L2 and L5 are centered at 1,575.42, 1,227.60 and 1,176.45 MHz respectively. Galileo and BeiDou also transmit navigation services in L-band. Iridium and Inmarsat use L-band for mobile connectivity. [@GPSMOD; @GNSS; @IR; @NEX] |
-| S-band | 2–4 GHz | Spacecraft tracking, telemetry and command, data relay and some mobile services. NASA’s Tracking and Data Relay Satellites (TDRS) support S-band links. NISAR’s Indian-supplied S-band radar complements its U.S.-supplied L-band radar. [@TDRS; @S46] |
+Navigation signals carry timing and orbit information rather than broadband internet traffic. Their weak received power makes interference a practical concern. Multiple frequencies help estimate ionospheric effects, while multiple constellations can improve geometry and availability. Neither feature guarantees resistance to all jamming or deception. Augmentation services may transmit additional integrity or correction information using compatible signals. [@GPSAPP; @WAAS; @S47]
 
-L-band’s propagation and terminal characteristics suit mobile users and weak navigation signals, although interference remains consequential. In Earth observation, NISAR’s L- and S-band instruments observe land, ice and change through many cloud conditions. Radar frequency affects interaction with vegetation and surfaces; it should not be confused with the frequency of the spacecraft’s data downlink. [@GPSMOD; @S46]
+Iridium and Inmarsat use L-band for mobile services, including maritime, aviation and remote users. Modest user-terminal dimensions and useful propagation characteristics support mobility, but their service architectures differ: Iridium uses a polar LEO constellation, while Inmarsat's established mobile services use GEO spacecraft. MUOS uses UHF narrowband links for military mobile users. UHF is broader than L-band, and the system's user link should not be confused with its feeder or ground-network links. [@IR; @NEX; @MUOS]
+
+**S-band**, nominally 2–4 GHz, supports tracking, telemetry and command, relay and selected mobile services. NASA's Tracking and Data Relay Satellites provide S-band services among other links. NavIC includes an S-band navigation signal in its architecture, showing that satellite navigation is not confined exclusively to L-band. [@TDRS; @NAVIC]
+
+L- and S-band also support active sensing. NISAR combines a NASA L-band synthetic aperture radar with an Indian Space Research Organisation S-band radar. Longer radar wavelengths can interact differently with vegetation, soil and ice than shorter wavelengths; the result also depends on polarization, viewing geometry and processing. The radar's measurement frequency is separate from the spacecraft's data-return link. [@S46]
 
 ## C-, X- and Ku-band: broadband, radar and military networks {#spectrum-c-x-ku}
 
-C-, X- and Ku-band cover substantial commercial and government activity. Antenna performance, available bandwidth, weather and interference conditions help determine where each is useful. The nominal ranges below follow microwave letter-band usage; satellite link assignments must be read separately. [@ESABANDS]
+These microwave bands support several of the most prevalent satellite businesses and government missions. Antenna size, available bandwidth, weather, coordination and established terminal populations shape their use. The nominal ranges below are a recognition aid; actual link allocations can cross those boundaries. [@ESABANDS]
 
-| Band | Nominal range | Principal uses and systems |
+| Band | Nominal range | Major applications and systems |
 |---|---|---|
-| C-band | 4–8 GHz | Established fixed satellite services and radar. Commercial GEO fleets carry broadcast and connectivity traffic. Copernicus Sentinel-1 uses C-band synthetic aperture radar for land, ocean and ice observations. [@EUT; @SENTRAD] |
-| X-band | 8–12 GHz | Military communications, deep-space links and radar imaging. WGS provides X-band communications; ICEYE uses X-band radar for commercial observations. NASA’s Deep Space Network (DSN) supports X-band spacecraft links. [@WGS; @ICEYE; @DSNBANDS] |
-| Ku-band | 12–18 GHz | Direct broadcast, fixed broadband, aviation and maritime connectivity; important user links for Starlink and OneWeb. The industry’s Ku-band downlink allocations commonly extend below the nominal 12 GHz boundary. [@SX; @EUT; @ESABANDS] |
+| C-band | 4–8 GHz | Fixed satellite communications and broadcast; Sentinel-1 radar Earth observation |
+| X-band | 8–12 GHz | WGS military communications, Deep Space Network links, ICEYE and Capella radar imaging |
+| Ku-band | 12–18 GHz | Broadcast, broadband and mobility; major user links in Starlink and OneWeb networks |
 
-A familiar fixed-satellite C-band arrangement uses approximately 4 GHz downlinks and 6 GHz uplinks. Ku-band service commonly uses approximately 11–12 GHz downlinks and 14 GHz uplinks. These shorthand pairs identify link families; they are not comprehensive allocation tables. Satellite communications also shares or coordinates spectrum with terrestrial users in many bands. [@ESABANDS; @ITU]
+Established fixed-satellite C-band service commonly uses approximately 4 GHz downlinks and 6 GHz uplinks. It remains important where propagation, coverage and installed terminals favor it, including regions with heavy rainfall. That does not make C-band immune to weather or interference. Sentinel-1's C-band radar is a different use: it illuminates Earth to measure surface properties and change through many cloud conditions, rather than conveying a customer's communications traffic. [@ESABANDS; @EUT; @SENTRAD]
+
+X-band connects military and scientific applications with commercial radar. Wideband Global SATCOM provides X-band as well as Ka-band capacity. NASA's Deep Space Network uses X-band for spacecraft communications and radiometric measurements. ICEYE and Capella use X-band synthetic aperture radar for commercial Earth observation. Their product resolution cannot be inferred from “X-band” alone; antenna geometry, bandwidth, observation mode and processing matter. [@WGS; @DSNBANDS; @ICEYE; @CAPELLA]
+
+Ku-band has an extensive terminal and service ecosystem spanning television distribution, fixed access, aviation and maritime connectivity. Satellite shorthand commonly pairs roughly 11–12 GHz downlinks with 14 GHz uplinks, so some “Ku-band” downlinks fall below the nominal 12 GHz boundary. Starlink and OneWeb illustrate its use in moving LEO networks. Terminal tracking and handover are architectural requirements independent of the letter-band name. [@ESABANDS; @SX; @EUT]
 
 ## K-, Ka-, Q/V- and W-band {#spectrum-ka-higher}
 
-Higher frequencies support substantial bandwidth and narrow beams, but atmospheric absorption, rain attenuation and pointing become more important. Operators combine coding, power control, gateway diversity and other measures to maintain service. High frequency alone does not guarantee high throughput or availability. [@ESABANDS]
+Higher microwave frequencies support substantial bandwidth and narrow beams, but bring stronger concerns about rain attenuation, atmospheric absorption and pointing. Operators use suitable modulation and coding, power management, gateway diversity and network design to meet availability goals. The amount of spectrum assigned and reused matters alongside frequency; a higher carrier frequency alone does not establish a higher delivered data rate. [@ESABANDS]
 
-| Band or designation | Nominal range or convention | Principal uses and systems |
+| Band or designation | Nominal range or common convention | Significant uses and examples |
 |---|---|---|
-| K-band | 18–27 GHz | Atmospheric sounding and selected links. Water-vapor absorption near 22 GHz shapes use of this region. The Global Precipitation Measurement (GPM) Microwave Imager includes channels near 18.7 and 23.8 GHz as part of its wider precipitation-sensing suite. [@GPMBANDS] |
-| Ka-band | 27–40 GHz nominally | High-capacity satellite communications and deep-space links. O3b mPOWER, ViaSat-3 and WGS are major examples. Satellite “Ka-band” commonly pairs downlinks around 20 GHz with uplinks around 30 GHz; the downlink is below the nominal radar Ka boundary. [@SES; @VIA; @WGS; @DSNBANDS] |
-| Q/V-band | Overlapping conventions: Q often denotes roughly 33–50 GHz and V roughly 40–75 GHz | Satellite usage commonly refers to feeder links around 40 GHz down and 50 GHz up. Alphasat’s Aldo Paraboni payload demonstrated Q/V propagation and communications research; this is a technology-development example, not a fleet-wide operational claim. [@ALPHASATQV] |
-| W-band | 75–110 GHz | Radar and atmospheric research. NASA’s CloudSat used a 94 GHz cloud-profiling radar, illustrating an observing role rather than a broadband communications service. [@CLOUDSAT] |
+| K-band | 18–27 GHz | Atmospheric measurement and selected links; water-vapor absorption near 22 GHz is particularly important |
+| Ka-band | 27–40 GHz nominal radar range | High-capacity communications and deep-space links; satellite services commonly include downlinks near 20 GHz |
+| Q/V-band | Q often about 33–50 GHz; V about 40–75 GHz, with overlapping conventions | Experimental and developing high-capacity feeder links, often described around 40 GHz down and 50 GHz up |
+| W-band | 75–110 GHz | Cloud and atmospheric radar; CloudSat's 94 GHz cloud-profiling instrument |
 
-AEHF illustrates why a program name cannot substitute for a link specification. Its protected architecture includes an approximately 44 GHz uplink and approximately 20 GHz downlink, alongside other links. The system’s military purpose and resistance to disruption distinguish it from a commercial Ka-band capacity service. [@AEHF]
+O3b mPOWER, ViaSat-3 and WGS are prominent Ka-band communications examples with different customers and orbit architectures. O3b mPOWER concentrates managed capacity from MEO; ViaSat-3 uses large GEO platforms; WGS supplies military wideband service. Their shared spectrum terminology does not imply interchangeable terminals, access permissions or protection. [@SES; @VIA; @WGS]
+
+Advanced Extremely High Frequency (AEHF) illustrates the distinction between a program name and its links. Its protected communications architecture includes an approximately 44 GHz uplink and approximately 20 GHz downlink, alongside other links. Both military purpose and the complete system design distinguish it from a commercial capacity service. It is incorrect to infer that every AEHF transmission falls within the ITU EHF decade band. [@AEHF]
+
+Alphasat's Aldo Paraboni payload demonstrated Q/V-band propagation and communications research. This is evidence of technology development, not proof that an operator's entire fleet uses those feeder links. CloudSat's 94 GHz radar demonstrates a sensing role at still higher frequency. The Global Precipitation Measurement mission's Microwave Imager combines channels including approximately 18.7 and 23.8 GHz with higher-frequency channels to characterize precipitation and atmospheric conditions. A sensing instrument can deliberately observe a region of atmospheric absorption that a communications designer would seek to avoid. [@ALPHASATQV; @CLOUDSAT; @GPMBANDS]
 
 ## Infrared and visible light {#spectrum-optical-ir}
 
-**Infrared (IR)** extends approximately from 0.7 µm to 1 mm; **visible light** occupies roughly 400–700 nm. Near-, shortwave-, midwave- and longwave-infrared boundaries vary by discipline. For Earth observation, the atmospheric windows around 3–5 µm and 8–14 µm are especially useful thermal regions. Visible and reflected near-infrared observations depend on illumination, while thermal emission supports observations at night. Cloud and atmospheric effects remain important. [@NASAEMS]
+**Visible light** spans approximately 400–700 nm. **Infrared (IR)** extends from roughly 0.7 µm to 1 mm, with near-, shortwave-, midwave- and longwave subdivisions whose boundaries differ by discipline. Reflected sunlight supports land-cover and vegetation measurements; emitted thermal radiation supports temperature and cloud observations, including at night. Common atmospheric windows around 3–5 µm and 8–14 µm are especially useful for thermal applications. Clouds, illumination, calibration and atmospheric correction still shape usable products. [@NASAEMS]
 
-| Region or application | Significant systems | Principal significance |
+| Measurement or application | Major systems | Why the spectral coverage matters |
 |---|---|---|
-| Visible and reflected near-/shortwave-infrared | Landsat, Sentinel-2, PlanetScope and WorldView | Land cover, vegetation, mapping and change. Multispectral measurements separate a scene into selected bands; hyperspectral instruments such as EMIT sample many adjacent bands. [@LAND; @COPERNICUS; @PLANETW; @S27; @EMIT] |
-| Thermal infrared | Landsat’s Thermal Infrared Sensor 2 (TIRS-2), GOES and Meteosat | Surface temperature, clouds and weather. Infrared missile-warning systems such as SBIRS use a different mission architecture and processing chain. [@LAND; @GOES; @MTG; @S8] |
-| Infrared astronomy | James Webb Space Telescope | Imaging and spectroscopy of galaxies, stars and planetary systems; instruments cover approximately 0.6–28.5 µm, including the red edge of visible light. [@WEBBM] |
-| Optical communications | European Data Relay System (EDRS) | Laser links carry data from Earth-observation spacecraft to relay satellites. Optical describes the carrier; the receiving system is decoding information rather than producing an image of the transmitter. [@EDRS] |
+| Visible and reflected near-/shortwave-infrared imaging | Landsat, Sentinel-2, PlanetScope and WorldView | Mapping, vegetation, land use and change; bands distinguish different surface responses |
+| Thermal infrared Earth observation | Landsat's Thermal Infrared Sensor 2, GOES, Meteosat and Himawari | Surface temperature, cloud properties and weather monitoring |
+| Atmospheric composition | Sentinel-5P and EMIT's distinct spectroscopy applications | Spectral features help identify gases or surface materials within each instrument's scope |
+| Missile warning | SBIRS and Next Generation Overhead Persistent Infrared | Detection and characterization of infrared signatures within a warning architecture |
+| Infrared astronomy | James Webb Space Telescope | Imaging and spectroscopy of distant galaxies, stars and planetary systems |
+| Optical data transfer | European Data Relay System and other laser-link architectures | Light carries encoded data between terminals |
 
-Laser communications can use near-infrared wavelengths and narrow beams for high-rate links. Space-to-space optical links avoid cloud blockage; an optical link to the ground must account for cloud and atmospheric conditions. The telescope aperture, pointing, link geometry and ground network are as important as the spectral label. [@EDRS; @NASAOPTICAL]
+Multispectral instruments measure selected bands; hyperspectral instruments sample many adjacent spectral intervals. More channels do not automatically mean finer spatial detail. Landsat emphasizes a consistent calibrated record, commercial imagers may emphasize fine detail and revisit, and geostationary weather systems emphasize frequent regional measurements. Their products are complementary because the instruments and observation strategies answer different questions. [@LAND; @COPERNICUS; @PLANETW; @S27; @GOES; @MTG]
+
+Sentinel-5P measures atmospheric composition across ultraviolet, visible and infrared regions. EMIT, the Earth Surface Mineral Dust Source Investigation, was designed to map mineral composition and also demonstrated greenhouse-gas plume observations. Neither example makes every optical satellite a gas-monitoring system. Likewise, an infrared weather instrument is not interchangeable with a missile-warning payload: spectral response, pointing, sensitivity, processing and operational support differ. [@SENT5P; @EMIT; @S10]
+
+Webb observes approximately 0.6–28.5 µm, extending from the red edge of visible light into the mid-infrared. Its wavelength coverage, aperture, instruments and cold observing environment support science that complements Hubble's ultraviolet, visible and near-infrared work. The spectrum provides access to different physical processes and epochs rather than a simple hierarchy of telescope quality. [@WEBBM; @HUBBLE]
+
+Optical communications often uses near-infrared lasers. Narrow beams can deliver high rates, but require precise acquisition and pointing. Space-to-space links avoid cloud obstruction; a link to the ground must account for cloud and atmospheric conditions. The European Data Relay System illustrates optical relay of Earth-observation data. In that role the receiver decodes a signal rather than taking an image of the transmitter. [@EDRS; @NASAOPTICAL]
 
 ## Ultraviolet, X-rays and gamma rays {#spectrum-high-energy}
 
-These shorter-wavelength regions primarily support space science and observations of energetic processes rather than routine communications. Earth’s atmosphere blocks much of this radiation, making space observatories essential. Region boundaries vary, and X-rays and gamma rays can overlap in energy; their physical origin is also used to distinguish them. [@NASAEMS]
+The shorter-wavelength spectrum reveals energetic processes that are difficult or impossible to observe from Earth's surface. Much ultraviolet, X-ray and gamma-ray radiation is absorbed by the atmosphere, making space observatories essential. These regions primarily support science and environmental measurement rather than routine user communications. Their boundaries are conventional, and X-rays and gamma rays can also be distinguished by their physical production processes. [@NASAEMS]
 
-| Region | Approximate wavelength guide | Principal uses and significant systems |
+| Region | Approximate wavelength guide | Major systems and scientific use |
 |---|---|---|
-| Ultraviolet (UV) | About 10–400 nm | Hot stars, gas, planetary atmospheres and solar activity. Hubble includes ultraviolet instruments alongside its visible and near-infrared capability; SOHO’s instruments observe several solar spectral regions, including extreme ultraviolet. [@HUBBLE; @SOHO] |
-| X-rays | Roughly 0.01–10 nm | High-energy astrophysics, including hot gas and matter near compact objects. Chandra’s X-ray measurements complement the visible and infrared views from other observatories. [@CHANDRA] |
-| Gamma rays | Generally shorter than about 0.01 nm | Energetic transients, pulsars and particle processes. NASA’s Fermi Gamma-ray Space Telescope surveys this high-energy sky. [@FERMI] |
+| Ultraviolet (UV) | About 10–400 nm | Hubble studies hot stars, gas and planetary atmospheres; solar instruments on SOHO and SDO observe ultraviolet and extreme-ultraviolet emissions |
+| X-rays | Roughly 0.01–10 nm | Chandra studies hot gas, compact objects and energetic environments |
+| Gamma rays | Generally shorter than about 0.01 nm | Fermi surveys energetic transients, pulsars and particle processes |
+
+Observatory comparisons must account for field of view, spectral sensitivity and observing strategy. A broad gamma-ray survey and a pointed X-ray exposure can contribute to the same astrophysical event without measuring the same emission. Solar ultraviolet imagery similarly provides information about the Sun's atmosphere rather than the visible surface alone. Coordinating observations across the spectrum often reveals more than treating each mission as an isolated flagship. [@FERMI; @CHANDRA; @SOHO; @SDO]
 
 ## Allocations and practical interpretation {#spectrum-allocation}
 
-A band name is the start of a system description. Identify whether the frequency is an uplink, downlink, crosslink or sensing channel; whether the instrument is active or passive; and which user service it supports. A radar can transmit and receive in one band while sending its observations to Earth in another. A network can use different bands for user terminals and gateways. [@S46; @TDRS; @ESABANDS]
+Spectrum is both a physical resource and a governed operating environment. In the United States, the Federal Communications Commission regulates non-federal radio use and the National Telecommunications and Information Administration manages federal use. International allocations and coordination through the ITU help manage cross-border use. A license or coordination filing is evidence about authorized or proposed operations; it does not establish that the associated spacecraft, gateways or customer service are operational. [@FCC; @NTIA; @ITU]
 
-National administrations authorize radio use within an international allocation and coordination framework. In the United States, the Federal Communications Commission regulates non-federal use and the National Telecommunications and Information Administration manages federal use. ITU coordination helps manage cross-border interference. Passive sensing and radio astronomy also depend on protection from interfering emissions; an apparently unused frequency may support a sensitive receiving service. [@FCC; @NTIA; @ITU; @ITUV431]
+Passive sensing and radio astronomy require particular care because a receiver may be measuring extremely weak natural emissions. A frequency that appears quiet can support an important scientific service. Active systems also share bands with other space and terrestrial users under defined conditions. Coexistence depends on the actual assignments, locations, emission characteristics and applicable protections, not merely on two systems having different product names. [@ITU; @ITUV431]
+
+When interpreting a system description, identify the user link, feeder link, crosslink and command link separately. Ask whether an instrument is transmitting and receiving, or only receiving; identify the relevant atmospheric window or absorption feature; distinguish planned capabilities from accepted service. A radar's band, its spacecraft's downlink band and its end user's terrestrial network may all differ. These distinctions keep a comparison tied to the mission rather than to an attractive frequency label. [@S46; @TDRS; @ESABANDS]
 
 ## Summary
 
-Spectrum links mission function to propagation, instruments and users. Lower radio bands support timing, mobile services and navigation; microwave bands carry much of satellite communications and radar sensing; infrared and visible light support Earth observation, astronomy and laser links; ultraviolet through gamma rays reveal energetic phenomena. Letter-band names, ITU decade bands and service allocations describe different things. Interpret the actual link or measurement before comparing systems.
+Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.
