@@ -48,6 +48,12 @@ class ReferenceLinks(unittest.TestCase):
         self.assertTrue(self.target('Advanced Extremely High Frequency').startswith('name-index.html#'))
         self.assertTrue(self.target('AEHF').startswith('name-index.html#'))
 
+    def test_spectrum_reference_and_isar_launcher_are_distinct(self):
+        self.assertEqual(self.target('spectrum'),
+                         'electromagnetic-spectrum.html#spectrum-reference')
+        self.assertEqual(self.target('Spectrum launch vehicle'),
+                         'name-index.html#term-isar-spectrum')
+
     def test_index_has_one_reference_definition_per_concept(self):
         pages = {p: text.splitlines() for p, text in primer.read_manuscript()}
         web, printed = name_index(self.records, pages)

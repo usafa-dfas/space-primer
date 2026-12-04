@@ -83,7 +83,7 @@ Broad price context helps place offers: shared small-payload access can involve 
 
 Reusable hardware can reduce the need to manufacture an entire vehicle for every flight. SpaceX's first-stage recovery and reflight provide sustained experience with that model. Recovery consumes performance and introduces inspection, refurbishment, transport and fleet-management work; the customer benefits depend on the resulting price, availability and reliability. A successful landing is an important demonstration, but repeated accepted flights establish a different level of evidence. [@S15; @S16]
 
-Compare advertised performance only for the same destination, inclination, recovery mode and payload accommodation. A maximum expendable LEO figure does not describe a recovered mission to geostationary transfer orbit. Likewise, annual launch counts do not measure transported mass, mission complexity or service success. The strongest market comparisons combine delivery records, customers, capacity, schedule and the infrastructure supporting them. [@F9GUIDE; @S17]
+Low Earth orbit (LEO) performance and geostationary transfer orbit performance describe different deliveries. Compare advertised performance only for the same destination, inclination, recovery mode and payload accommodation. A maximum expendable LEO figure does not describe a recovered mission to geostationary transfer orbit. Likewise, annual launch counts do not measure transported mass, mission complexity or service success. The strongest market comparisons combine delivery records, customers, capacity, schedule and the infrastructure supporting them. [@F9GUIDE; @S17]
 
 ## Summary
 

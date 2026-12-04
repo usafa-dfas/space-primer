@@ -18,8 +18,8 @@ The institutional map matters because a launch announcement can name the academy
 
 | Industrial chain | Main launcher names | Principal recognition point |
 |---|---|---|
-| CASC / CALT | Long March 2C, 2F, 3 series, 5, 7, 8 and 11 | Broad national portfolio, including crew, cargo, high-energy and small solid launch |
-| CASC / SAST | Long March 2D, 4, 6 and 12 families | Observation and newer liquid-launch families; designs differ substantially |
+| CASC / CALT | Long March 2C, Long March 2F, Long March 3 series, Long March 5, Long March 7, Long March 8 and Long March 11 | Broad national portfolio, including crew, cargo, high-energy and small solid launch |
+| CASC / SAST | Long March 2D, Long March 4 series, Long March 6 and Long March 12 families | Observation and newer liquid-launch families; designs differ substantially |
 | CASIC / Expace | Kuaizhou | Solid small-launch lineage distinct from Long March |
 | CAS Space | Kinetica / Lijian | Commercially organized launch with CAS research roots |
 | Commercial providers | LandSpace, Galactic Energy, Space Pioneer, i-Space and others | Multiple propulsion and reuse approaches; company-specific status evidence is essential |
