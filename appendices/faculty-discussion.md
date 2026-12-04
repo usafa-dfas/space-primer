@@ -122,6 +122,12 @@ Chapter 14 compares the complete delivery service. Contrast a dedicated small la
 
 Trace the organizations responsible for a vehicle, engine, launch site and range. Blue Origin supplies BE-4 engines to Vulcan while also providing its own vehicles; a common supplier does not merge the operators' responsibilities. [@S17; @S18]
 
+## U.S. launch families and transitions {#discussion-us-launch}
+
+Chapter 15 maps established U.S. vehicles and development programs. Compare Falcon, Vulcan, New Glenn, SLS and dedicated small launch by customers, destination and integration. What does each provider add to national access, commercial capacity or mission choice? Which engine and infrastructure dependencies connect otherwise competing providers? [@S15; @S17; @S18; @SLSVEH; @ELECTRON]
+
+For a reusable vehicle, identify the evidence supporting ascent, recovery, reflight and accepted service separately. For the VICTUS NOX campaign, distinguish a prepared responsive operation from the claim that any new payload could fly at equivalent notice. [@STARSHIP; @VICTUS]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

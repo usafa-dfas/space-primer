@@ -139,6 +139,10 @@ A **heliocentric orbit** is centered on the Sun. Parker Solar Probe uses a highl
 
 Once captured, a mission may be described by the target body's orbit: Juno at Jupiter and Mars Express at Mars illustrate planetary observation from orbit, while New Horizons exemplifies a flyby trajectory. The region, central body and mission phase should accompany any altitude or “orbit” label. Science return depends as much on instruments and encounter opportunities as on the distance traveled. [@JUNO; @MARSEXPRESS; @NEWHORIZONS]
 
+## Launch performance and mission phase {#orbit-launch-delivery}
+
+Launcher performance must specify altitude, inclination, departure energy and recovery assumptions. Falcon 9 and Falcon Heavy advertise maximum expendable LEO figures that are different reference cases from recovered-stage missions or high-energy departures. New Glenn’s advertised LEO capacity and SLS’s translunar payload class describe different missions. Chapter 15 connects these figures to their actual vehicle configurations. [@F9GUIDE; @FALCONHEAVY; @S18; @SLSVEH]
+
 ## Summary
 
 The most useful orbit description connects geometry to service. LEO provides proximity but usually requires many spacecraft for continuous coverage; MEO supports global navigation and a distinctive broadband market; GEO provides persistent regional views; highly elliptical trajectories extend dwell or scientific observing intervals. Polar and Sun-synchronous properties describe coverage and illumination, not separate altitude bands. Lunar, libration-point and solar trajectories require explicit reference frames and mission phases. Across all of them, distinguish the planned configuration, the spacecraft's current trajectory and the service actually available to users.

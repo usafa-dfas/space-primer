@@ -1912,5 +1912,105 @@
     "title": "Roscosmos · Launch vehicles and spaceports",
     "url": "https://www.roscosmos.ru/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FALCONHEAVY": {
+    "title": "SpaceX · Falcon Heavy",
+    "url": "https://www.spacex.com/vehicles/falcon-heavy/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SLSVEH": {
+    "title": "NASA · Space Launch System",
+    "url": "https://www.nasa.gov/humans-in-space/space-launch-system/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ALPHA": {
+    "title": "Firefly Aerospace · Alpha launch vehicle",
+    "url": "https://fireflyspace.com/alpha/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "STARSHIP": {
+    "title": "SpaceX · Starship transport system",
+    "url": "https://www.spacex.com/vehicles/starship/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HLS": {
+    "title": "NASA · Human Landing Systems",
+    "url": "https://www.nasa.gov/humans-in-space/nextstep-h-human-landing-system/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RL10": {
+    "title": "L3Harris Aerojet Rocketdyne · RL10 engine",
+    "url": "https://www.l3harris.com/all-capabilities/rl10-engine",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ATLASV": {
+    "title": "United Launch Alliance · Atlas V",
+    "url": "https://www.ulalaunch.com/rockets/atlas-v",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DELTAIV": {
+    "title": "United Launch Alliance · Delta IV heritage",
+    "url": "https://www.ulalaunch.com/rockets/delta-iv",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NEWGLENNDEBUT": {
+    "title": "Blue Origin · New Glenn reaches orbit, January 16, 2025",
+    "url": "https://www.blueorigin.com/news/new-glenn-ng-1-mission",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NEWSHEPARD": {
+    "title": "Blue Origin · New Shepard",
+    "url": "https://www.blueorigin.com/new-shepard",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HASTE": {
+    "title": "Rocket Lab · Hypersonic Accelerator Suborbital Test Electron",
+    "url": "https://www.rocketlabusa.com/launch/haste/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NEUTRON": {
+    "title": "Rocket Lab · Neutron launch vehicle",
+    "url": "https://www.rocketlabusa.com/launch/neutron/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "VICTUS": {
+    "title": "U.S. Space Force · VICTUS NOX tactically responsive launch, September 2023",
+    "url": "https://www.spaceforce.mil/News/Article-Display/Article/3526508/victus-nox-successfully-launches/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ANTARES": {
+    "title": "Northrop Grumman · Antares launch vehicle",
+    "url": "https://www.northropgrumman.com/space/antares-rocket",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ECLIPSE": {
+    "title": "Firefly Aerospace · Eclipse medium launch vehicle",
+    "url": "https://fireflyspace.com/eclipse/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TERRANR": {
+    "title": "Relativity Space · Terran R",
+    "url": "https://www.relativityspace.com/terran-r",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "STOKENOVA": {
+    "title": "Stoke Space · Nova launch vehicle",
+    "url": "https://www.stokespace.com/nova/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SHUTTLE": {
+    "title": "NASA · Space Shuttle history",
+    "url": "https://www.nasa.gov/space-shuttle/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PEGASUS": {
+    "title": "Northrop Grumman · Pegasus launch vehicle",
+    "url": "https://www.northropgrumman.com/space/pegasus-rocket",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FAACOMPEND": {
+    "title": "FAA · Commercial space transportation reports and data",
+    "url": "https://www.faa.gov/space/additional_information",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }
