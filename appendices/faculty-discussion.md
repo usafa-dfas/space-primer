@@ -116,6 +116,12 @@ Chapter 13 distinguishes shared specifications from accepted implementations. Co
 
 Ask a supplier to make a “flight proven” statement precise: which hardware and software, environment, duration, duty cycle and result support it? Discuss how a changed component or manufacturing process affects that evidence. A useful comparison connects heritage to the intended mission rather than treating it as an unqualified label. [@NASA-SE; @GEVS]
 
+## Launch services, markets and infrastructure {#discussion-launch-markets}
+
+Chapter 14 compares the complete delivery service. Contrast a dedicated small launch, a rideshare slot plus a transfer vehicle, and a certified institutional launch. Which differences concern destination, schedule, integration, assurance and onward delivery? How would a contract ceiling, an advertised slot price and an actual mission award differ as evidence of cost? [@RIDESHARE; @OTVION; @NSSLP3; @VADR]
+
+Trace the organizations responsible for a vehicle, engine, launch site and range. Blue Origin supplies BE-4 engines to Vulcan while also providing its own vehicles; a common supplier does not merge the operators' responsibilities. [@S17; @S18]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

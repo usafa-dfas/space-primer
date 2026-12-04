@@ -125,6 +125,8 @@ Observatory comparisons must account for field of view, spectral sensitivity and
 
 ## Allocations and practical interpretation {#spectrum-allocation}
 
+Launch telemetry, tracking, command and range coordination are distinct uses from the payload’s later communications or sensing bands. Their authorization and operating arrangements belong to the launch campaign; a spacecraft service license alone does not define the range links. [@FAASAFETY; @F9GUIDE]
+
 Spectrum is both a physical resource and a governed operating environment. In the United States, the Federal Communications Commission regulates non-federal radio use and the National Telecommunications and Information Administration manages federal use. International allocations and coordination through the ITU help manage cross-border use. A license or coordination filing is evidence about authorized or proposed operations; it does not establish that the associated spacecraft, gateways or customer service are operational. [@FCC; @NTIA; @ITU]
 
 Passive sensing and radio astronomy require particular care because a receiver may be measuring extremely weak natural emissions. A frequency that appears quiet can support an important scientific service. Active systems also share bands with other space and terrestrial users under defined conditions. Coexistence depends on the actual assignments, locations, emission characteristics and applicable protections, not merely on two systems having different product names. [@ITU; @ITUV431]

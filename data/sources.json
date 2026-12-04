@@ -1807,5 +1807,110 @@
     "title": "Saft · Space batteries",
     "url": "https://saft.com/market-sectors/aviation-aerospace-defense/space",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ARIANE6": {
+    "title": "ESA · Ariane 6 launcher family",
+    "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "VEGAC": {
+    "title": "ESA · Vega-C launcher",
+    "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISROLAUNCH": {
+    "title": "ISRO · Launchers and launch facilities",
+    "url": "https://www.isro.gov.in/Launchers.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "H3VEH": {
+    "title": "JAXA · H3 launch vehicle",
+    "url": "https://global.jaxa.jp/projects/rockets/h3/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FAASPACEPORT": {
+    "title": "FAA · Spaceports",
+    "url": "https://www.faa.gov/space/spaceports",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FAASAFETY": {
+    "title": "FAA · Commercial space transportation licensing and regulations",
+    "url": "https://www.faa.gov/space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CALT": {
+    "title": "China Academy of Launch Vehicle Technology · Vehicle and institutional information",
+    "url": "https://www.calt.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RS25": {
+    "title": "NASA · RS-25 rocket engines",
+    "url": "https://www.nasa.gov/reference/space-launch-system-rs-25-engines/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NSSLP3": {
+    "title": "Space Systems Command · National Security Space Launch program",
+    "url": "https://www.ssc.spaceforce.mil/Program-Offices/Assured-Access-To-Space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASALSP": {
+    "title": "NASA · Launch Services Program",
+    "url": "https://www.nasa.gov/kennedy/launch-services-program/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "VADR": {
+    "title": "NASA · Venture-Class Acquisition of Dedicated and Rideshare launch services",
+    "url": "https://www.nasa.gov/news-release/nasa-selects-companies-to-provide-venture-class-launch-services/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ELECTRON": {
+    "title": "Rocket Lab · Electron launch vehicle",
+    "url": "https://www.rocketlabusa.com/launch/electron/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RIDESHARE": {
+    "title": "SpaceX · Small satellite rideshare program",
+    "url": "https://www.spacex.com/rideshare/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "OTVION": {
+    "title": "D-Orbit · ION Satellite Carrier",
+    "url": "https://www.dorbit.space/ion-satellite-carrier",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CCSFS": {
+    "title": "U.S. Space Force · Space Launch Delta 45",
+    "url": "https://www.patrick.spaceforce.mil/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "KSC": {
+    "title": "NASA · Kennedy Space Center",
+    "url": "https://www.nasa.gov/kennedy/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "VSFB": {
+    "title": "U.S. Space Force · Vandenberg Space Force Base",
+    "url": "https://www.vandenberg.spaceforce.mil/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "WALLOPS": {
+    "title": "NASA · Wallops Flight Facility",
+    "url": "https://www.nasa.gov/wallops/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HAINAN": {
+    "title": "CNSA · Chinese space programs and launch infrastructure",
+    "url": "https://www.cnsa.gov.cn/english/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CSG": {
+    "title": "CNES · Guiana Space Centre",
+    "url": "https://centrespatialguyanais.cnes.fr/en",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ROSCOSLAUNCH": {
+    "title": "Roscosmos · Launch vehicles and spaceports",
+    "url": "https://www.roscosmos.ru/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

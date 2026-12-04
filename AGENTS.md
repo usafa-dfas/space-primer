@@ -35,6 +35,7 @@ Write for military astronautics faculty who know the engineering and want broade
 ## Survey structure and depth
 
 - Write each chapter as a concise, coherent survey of its entire assigned subject. Organize from the broad landscape into major categories, prevalent systems and specialist capabilities. Give the most important systems the greatest explanatory depth.
+- Make every chapter a stand-alone, easily digestible quick reference: define its scope, map the major categories, give the prevalent systems concise substantive profiles, and provide useful specifications and direct source trails. Assume the reader may arrive without reading any other chapter.
 - Open with subject-wide context. Introduce a particular mission or company after establishing where it fits. Use anecdotes only when they clarify a substantive point within that survey.
 - Explain why each major system matters through its capabilities, users, operational scale, industrial role or strategic contribution. Describe the niche it fills and its relationships to other systems.
 - Use comparison tables for categories, capabilities and operators. Surround them with prose that connects the categories and explains their importance. Treat procurement dates and launch milestones as supporting evidence.

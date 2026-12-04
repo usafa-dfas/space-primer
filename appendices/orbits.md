@@ -100,6 +100,8 @@ Scientific HEO missions use long observing intervals rather than regional commun
 
 ## Transfer and disposal orbits {#orbit-transfer}
 
+Launch contracts specify delivery conditions, not just an altitude label. A rideshare injection can leave a payload needing further maneuvering to its operating plane or orbit. Chapter 14 maps those service choices, and Chapter 17 covers onward vehicles. [@F9GUIDE; @OTVION]
+
 A **geostationary transfer orbit (GTO)** is an intermediate trajectory, commonly with a low perigee and an apogee near geostationary altitude. Subsequent propulsion changes orbital energy and, where required, inclination. Supersynchronous transfers raise apogee above GEO; electric-propulsion orbit raising may take an extended period. Chemical and electric propulsion can support different phases of these maneuvers; Chapter 12 surveys the suppliers and flight applications, including SMART-1 and BepiColombo. [@SMART1; @T6]
 
 A launch vehicle's GTO delivery figure describes a transport capability, not the payload's accepted service capacity. [@ESAORB; @S15]
