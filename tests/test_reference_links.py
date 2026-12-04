@@ -51,6 +51,9 @@ class ReferenceLinks(unittest.TestCase):
     def test_spectrum_reference_and_isar_launcher_are_distinct(self):
         self.assertEqual(self.target('spectrum'),
                          'electromagnetic-spectrum.html#spectrum-reference')
+        self.assertEqual(list(self.matcher.matches('Prime contractor')), [])
+        self.assertEqual(self.target('Prime launch vehicle'),
+                         'name-index.html#term-orbex-prime')
         self.assertEqual(self.target('Spectrum launch vehicle'),
                          'name-index.html#term-isar-spectrum')
 

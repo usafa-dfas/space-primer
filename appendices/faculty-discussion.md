@@ -136,7 +136,7 @@ Apply the same reusable-launch evidence standard to Zhuque-3, other Chinese proj
 
 ## Global launch and onward transportation {#discussion-global-transport}
 
-Chapter 17 connects national access to transport beyond initial launch. Compare Ariane 6, Soyuz, PSLV/LVM3 and H3 by national demand, industrial organization and customers. Then trace a payload launched on a shared flight, carried by an orbital vehicle and finally deployed. Which provider is responsible for each delivery condition? [@ARIANE6; @SOYUZVEH; @PSLV; @LVM3; @H3VEH; @OTVION]
+Chapter 17 connects national access to transport beyond initial launch. Compare Ariane 6, Soyuz-2, PSLV/LVM3 and H3 by national demand, industrial organization and customers. Then trace a payload launched on a shared flight, carried by an orbital vehicle and finally deployed. Which provider is responsible for each delivery condition? [@ARIANE6; @SOYUZVEH; @PSLV; @LVM3; @H3VEH; @OTVION]
 
 Distinguish life extension, refueling, inspection, capture and disposal using MEV, ADRAS-J and ClearSpace examples. For returnable manufacturing, separate capsule recovery from validated production quality and recurring commercial demand. [@MEV; @ADRAS; @CLEARSPACE; @VARDA]
 

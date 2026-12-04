@@ -621,7 +621,7 @@ RFA ONE,,,Survey reference,,,,,,,,17,,,,,RFA,"Rocket Factory Augsburg's liquid o
 PLD Space,,,Survey reference,,,,,,,,17,,,,,PLD,"Spanish launch company developing the MIURA family; its name originated as Payload Aerospace, while its products have separate flight and development records.",allied,,
 MIURA,MIURA 1 / MIURA 5,,Survey reference,,,,,,,,17,,,,,PLD,PLD Space vehicle family spanning a suborbital demonstrator and an orbital-launch development; Miura is a product name rather than an acronym expansion.,allied,,
 Orbex,,,Survey reference,,,,,,,,17,,,,,ORBEX,British launch developer associated with the Prime vehicle program; an announced design or infrastructure agreement is distinct from operational orbital service.,allied,,
-Prime launch vehicle,Prime,,Survey reference,,,,,,,,"2, 17",,,,,ORBEX,"Orbex's small orbital-launch development, distinct from the generic term prime contractor.",allied,,
+Orbex Prime,,,Survey reference,,,,,,,,17,,,,,ORBEX,"Orbex's small orbital-launch development, distinct from the generic term prime contractor.",allied,Prime launch vehicle,
 Skyrora,,,Survey reference,,,,,,,,,,,,,SKYRORA,British launch developer associated with the XL orbital-vehicle program and supporting technology demonstrations.,allied,,
 Skyrora XL,,,Survey reference,,,,,,,,17,,,,,SKYRORA,Skyrora's orbital-launch development vehicle; its model designation does not establish operational availability.,allied,,
 Andøya Spaceport,Andøya,,Survey reference,,,,,,,,17,,,,,ANDOYA,"Norwegian launch infrastructure supporting orbital small-launch campaigns, distinct from the vehicle provider and its mission authorization.",allied,,
