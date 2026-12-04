@@ -2107,5 +2107,215 @@
     "title": "Deep Blue Aerospace · Nebula reusable-launch development",
     "url": "https://www.dbaspace.com/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ARIANE5": {
+    "title": "ESA · Ariane 5 heritage and final flight",
+    "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_5",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AVIO": {
+    "title": "Avio · Vega launch and propulsion products",
+    "url": "https://www.avio.com/vega-c",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISAR": {
+    "title": "Isar Aerospace · Spectrum",
+    "url": "https://www.isaraerospace.com/spectrum",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RFA": {
+    "title": "Rocket Factory Augsburg · RFA ONE",
+    "url": "https://www.rfa.space/launcher/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PLD": {
+    "title": "PLD Space · MIURA launch programs",
+    "url": "https://www.pldspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ORBEX": {
+    "title": "Orbex · Prime launch vehicle",
+    "url": "https://orbex.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SKYRORA": {
+    "title": "Skyrora · Launch vehicle programs",
+    "url": "https://www.skyrora.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ANDOYA": {
+    "title": "Andøya Space · Spaceport",
+    "url": "https://andoyaspace.no/what-we-do/spaceport/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SAXAVORD": {
+    "title": "SaxaVord Spaceport · Launch infrastructure",
+    "url": "https://saxavord.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SOYUZVEH": {
+    "title": "Progress Rocket Space Centre · Soyuz launch vehicles",
+    "url": "https://www.samspace.ru/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FREGAT": {
+    "title": "Lavochkin · Fregat upper stage",
+    "url": "https://www.laspace.ru/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PROTON": {
+    "title": "Khrunichev · Proton and launch-vehicle products",
+    "url": "https://www.khrunichev.ru/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ANGARA": {
+    "title": "Khrunichev · Angara launch-vehicle family",
+    "url": "https://www.khrunichev.ru/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SOYUZCSG": {
+    "title": "ESA · Soyuz launch heritage at Europe's spaceport",
+    "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Soyuz",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PSLV": {
+    "title": "ISRO · Polar Satellite Launch Vehicle",
+    "url": "https://www.isro.gov.in/PSLV_CON.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GSLV": {
+    "title": "ISRO · Geosynchronous Satellite Launch Vehicle",
+    "url": "https://www.isro.gov.in/GSLV_CON.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LVM3": {
+    "title": "ISRO · Launch Vehicle Mark-3",
+    "url": "https://www.isro.gov.in/LVM3.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NSILLAUNCH": {
+    "title": "NewSpace India Limited · Launch services",
+    "url": "https://www.nsilindia.co.in/launch-services",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SSLV": {
+    "title": "ISRO · Small Satellite Launch Vehicle",
+    "url": "https://www.isro.gov.in/sslv.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GAGANYAAN": {
+    "title": "ISRO · Gaganyaan human spaceflight program",
+    "url": "https://www.isro.gov.in/Gaganyaan.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NGLV": {
+    "title": "ISRO · Launch-vehicle development programs",
+    "url": "https://www.isro.gov.in/Launchers.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SKYROOT": {
+    "title": "Skyroot Aerospace · Vikram vehicles",
+    "url": "https://skyroot.in/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AGNIKUL": {
+    "title": "Agnikul Cosmos · Agnibaan",
+    "url": "https://agnikul.in/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "H2A": {
+    "title": "JAXA · H-IIA launch vehicle",
+    "url": "https://global.jaxa.jp/projects/rockets/h2a/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EPSILON": {
+    "title": "JAXA · Epsilon launch vehicle",
+    "url": "https://global.jaxa.jp/projects/rockets/epsilon/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NURI": {
+    "title": "KARI · Nuri launch-vehicle program",
+    "url": "https://www.kari.re.kr/eng/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SHAVIT": {
+    "title": "Israel Aerospace Industries · Space capabilities",
+    "url": "https://www.iai.co.il/space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "IRANLAUNCH": {
+    "title": "Iranian Space Agency · National space program",
+    "url": "https://isa.ir/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ERIS": {
+    "title": "Gilmour Space · Eris launch vehicle",
+    "url": "https://www.gspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACEVAN": {
+    "title": "Exotrail · spacevan orbital transfer vehicle",
+    "url": "https://www.exotrail.com/spacevan",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MIRA": {
+    "title": "Impulse Space · Mira orbital vehicle",
+    "url": "https://www.impulsespace.com/mira",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "VIGORIDE": {
+    "title": "Momentus · Vigoride orbital services",
+    "url": "https://momentus.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ELYTRA": {
+    "title": "Firefly Aerospace · Elytra orbital vehicles",
+    "url": "https://fireflyspace.com/elytra/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MEV": {
+    "title": "Northrop Grumman SpaceLogistics · Mission Extension Vehicle",
+    "url": "https://www.northropgrumman.com/space/space-logistics-services",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ELSAD": {
+    "title": "Astroscale · ELSA-d mission",
+    "url": "https://astroscale.com/missions/elsa-d/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ADRAS": {
+    "title": "Astroscale · ADRAS-J mission",
+    "url": "https://astroscale.com/missions/adras-j/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CLEARSPACE": {
+    "title": "ESA · ClearSpace-1 mission",
+    "url": "https://www.esa.int/Space_Safety/ClearSpace-1",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HTVX": {
+    "title": "JAXA · HTV-X cargo spacecraft",
+    "url": "https://global.jaxa.jp/projects/iss_human/htv_x/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "VARDA": {
+    "title": "Varda Space Industries · Orbital manufacturing and return missions",
+    "url": "https://www.varda.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACEFORGE": {
+    "title": "Space Forge · ForgeStar returnable manufacturing program",
+    "url": "https://www.spaceforge.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LUNARDELIVERY": {
+    "title": "NASA · Commercial Lunar Payload Services",
+    "url": "https://www.nasa.gov/commercial-lunar-payload-services/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISPACEJP": {
+    "title": "ispace · HAKUTO-R lunar exploration missions",
+    "url": "https://ispace-inc.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

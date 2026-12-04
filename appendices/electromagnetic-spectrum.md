@@ -137,6 +137,8 @@ When interpreting a system description, identify the user link, feeder link, cro
 
 Chapter 11 connects spectral regions to the instruments behind familiar products. GOES's Advanced Baseline Imager and Meteosat's Flexible Combined Imager divide visible and infrared radiation into weather channels; GPM's Dual-frequency Precipitation Radar actively probes precipitation at Ku- and Ka-band; and Webb's NIRCam, NIRSpec and MIRI supply complementary astronomical measurements. A channel count, radar band or wavelength range belongs to that instrument's measurement strategy rather than to every payload on the spacecraft. [@ABI; @FCI; @GPMINST; @WEBBINST]
 
+Transport and servicing vehicles require tracking, command, navigation and payload-data links throughout their mission phases. A launch radio, a client-rendezvous sensor and a hosted experiment’s downlink have different functions. Standardized data exchange and compatible terminals support cooperation; sharing an orbit or a frequency label does not establish interoperability. [@F9GUIDE; @CCSDSPUB; @CONFERS]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.
