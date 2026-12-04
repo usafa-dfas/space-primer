@@ -57,6 +57,14 @@ class ReferenceLinks(unittest.TestCase):
         self.assertEqual(self.target('Spectrum launch vehicle'),
                          'name-index.html#term-isar-spectrum')
 
+    def test_index_locates_registered_mention_variant(self):
+        record = next(r for r in self.records if r['Name'] == 'Isar Spectrum')
+        path = ROOT / 'chapters/17-other-launch-and-in-space-transportation.md'
+        pages = {path: ['# Chapter 17. Transport', '', '## European launch', '',
+                        'Isar develops the Spectrum launch vehicle.']}
+        web, _ = name_index([record], pages)
+        self.assertIn(path.stem + '.qmd#lookup-isar-spectrum', web)
+
     def test_index_has_one_reference_definition_per_concept(self):
         pages = {p: text.splitlines() for p, text in primer.read_manuscript()}
         web, printed = name_index(self.records, pages)

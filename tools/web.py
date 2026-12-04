@@ -111,7 +111,8 @@ def name_index(records, pages):
         # Look in the recorded chapters first. Some names occur before the
         # register assigns them coverage, so also look in the full web edition.
         preferred = [item for number in chapters for item in candidates.get(number, [])]
-        match = destination(name, terms, preferred) or destination(name, terms, available)
+        lookup_terms = [*terms, *record["Mention variants"].split("|")]
+        match = destination(name, lookup_terms, preferred) or destination(name, lookup_terms, available)
         href = None
         if reference := record.get("Reference passage", "").strip():
             filename, section = reference.split("#", 1)
