@@ -2012,5 +2012,100 @@
     "title": "FAA · Commercial space transportation reports and data",
     "url": "https://www.faa.gov/space/additional_information",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CNLAUNCH": {
+    "title": "State Council · China's Space Program: A 2021 Perspective, published January 2022",
+    "url": "https://english.www.gov.cn/archive/whitepaper/202201/28/content_WS61f35b3dc6d09c94e48a467a.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CGWIC": {
+    "title": "China Great Wall Industry Corporation · Launch and satellite services",
+    "url": "https://www.cgwic.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM2F": {
+    "title": "China Manned Space Agency · Crewed space program and launch vehicles",
+    "url": "https://en.cmse.gov.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM11": {
+    "title": "CASC · Long March launch-vehicle portfolio",
+    "url": "https://english.spacechina.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM5": {
+    "title": "CALT · Long March 5 vehicle family",
+    "url": "https://www.calt.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM7": {
+    "title": "China Manned Space Agency · Tianzhou cargo and launch architecture",
+    "url": "https://en.cmse.gov.cn/missions/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM8": {
+    "title": "CASC · Long March 8 vehicle development and missions",
+    "url": "https://english.spacechina.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM6": {
+    "title": "SAST · Long March 6 family",
+    "url": "https://www.sast.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM12": {
+    "title": "State Council / Xinhua · Long March-12 maiden flight, November 30, 2024",
+    "url": "https://english.www.gov.cn/news/202411/30/content_WS674b198bc6d0868f4e8ed8d0.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM10": {
+    "title": "China Manned Space Agency · Crewed lunar exploration program",
+    "url": "https://en.cmse.gov.cn/lunar/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LM9": {
+    "title": "CASC · Heavy launch-vehicle research and development",
+    "url": "https://english.spacechina.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LANDSPACE": {
+    "title": "LandSpace · Zhuque launch-vehicle products",
+    "url": "https://www.landspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACEPIONEER": {
+    "title": "Space Pioneer · Tianlong launch-vehicle products",
+    "url": "https://www.spacepioneer.cc/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GALACTIC": {
+    "title": "Galactic Energy · Ceres and Pallas launch vehicles",
+    "url": "https://www.galactic-energy.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISPACECHINA": {
+    "title": "i-Space · Hyperbola launch-vehicle development",
+    "url": "https://www.i-space.com.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CASSPACE": {
+    "title": "CAS Space · Kinetica launch vehicles",
+    "url": "https://www.cas-space.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ORIENSPACE": {
+    "title": "Orienspace · Gravity launch-vehicle family",
+    "url": "https://www.orienspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "JIELONG": {
+    "title": "China Rocket · Commercial launch products",
+    "url": "https://www.chinarocket.com.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DEEPBLUE": {
+    "title": "Deep Blue Aerospace · Nebula reusable-launch development",
+    "url": "https://www.dbaspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

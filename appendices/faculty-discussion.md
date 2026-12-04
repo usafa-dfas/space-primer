@@ -128,6 +128,12 @@ Chapter 15 maps established U.S. vehicles and development programs. Compare Falc
 
 For a reusable vehicle, identify the evidence supporting ascent, recovery, reflight and accepted service separately. For the VICTUS NOX campaign, distinguish a prepared responsive operation from the claim that any new payload could fly at equivalent notice. [@STARSHIP; @VICTUS]
 
+## China’s launch portfolio {#discussion-china-launch}
+
+Chapter 16 separates Long March academy lineages, CASIC-associated launch and commercially organized firms. Compare crew transport, a large station-module launch and a sea-launched small-payload mission. Which institutions, vehicles, sites and customers define each service? Why is Long March not a single performance class? [@LM2F; @LM5; @LM11; @CALT; @SAST]
+
+Apply the same reusable-launch evidence standard to Zhuque-3, other Chinese projects and U.S. development programs. Which records establish engine operation, flight, recovery, reflight or accepted payload service? What evidence would make constellation deployment demand a committed launch purchase? [@LANDSPACE; @STARSHIP; @QF]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
