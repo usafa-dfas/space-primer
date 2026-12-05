@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Chapter 18. Ground and user infrastructure – Space Primer</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./electromagnetic-spectrum.html" rel="next">
+<link href="./17-other-launch-and-in-space-transportation.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5b9c518c605bb3352c5d56f8c3cab94f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="terms.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./18-ground-and-user-infrastructure.html">Chapter 18. Ground and user infrastructure</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Space Primer</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Space Primer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-current-space-landscape.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 1. The current space landscape</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-organizations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 2. The organizations behind the names</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-program-names.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 3. Program names, acronyms and institutional language</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-architectures-and-strategic-trends.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 4. Architectures and strategic trends</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-communications.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 5. Communications systems and operators</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-navigation-and-timing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 6. Navigation and timing programs</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-earth-observation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 7. Earth observation, weather and environmental services</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-national-security-missions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 8. National security missions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-science-exploration-and-human-activity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 9. Science, exploration and human activity</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-spacecraft-manufacturers-and-platforms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 10. Spacecraft manufacturers and platform portfolios</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-payload-technology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 11. Payload technology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-enabling-spacecraft-technologies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 12. Enabling spacecraft technologies</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-standards-manufacturing-and-flight-heritage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 13. Standards, manufacturing and flight heritage</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-launch-markets-and-infrastructure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 14. Launch markets, programs and infrastructure</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-united-states-launch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 15. United States launch</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-china-launch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 16. China launch</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-other-launch-and-in-space-transportation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 17. Other launch ecosystems and in-space transportation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-ground-and-user-infrastructure.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Chapter 18. Ground and user infrastructure</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electromagnetic-spectrum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Electromagnetic spectrum and space systems</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./faculty-discussion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Questions for faculty discussion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./orbits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Orbits and operating regions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./name-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Name and acronym index</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Sources</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+<div class="quarto-sidebar-footer"><div class="sidebar-footer-item">
+<div class="term-legend">
+<strong>Term colors</strong>
+<ul>
+<li class="term-us-government">
+U.S. government / military
+</li>
+<li class="term-us-industry">
+U.S. industry
+</li>
+<li class="term-allied">
+Allied government / industry
+</li>
+<li class="term-china-russia">
+China / Russia
+</li>
+<li class="term-other">
+Other
+</li>
+</ul>
+</div>
+</div></div></nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#ground-service-map" id="toc-ground-service-map" class="nav-link" data-scroll-target="#ground-service-map">18.1 The ground segment and service chain</a></li>
+  <li><a href="#ground-nasa" id="toc-ground-nasa" class="nav-link" data-scroll-target="#ground-nasa">18.2 <span>NASA</span>’s near-Earth and deep-space networks</a></li>
+  <li><a href="#ground-international" id="toc-ground-international" class="nav-link" data-scroll-target="#ground-international">18.3 European and other public networks</a></li>
+  <li><a href="#ground-commercial" id="toc-ground-commercial" class="nav-link" data-scroll-target="#ground-commercial">18.4 Commercial ground networks</a></li>
+  <li><a href="#ground-software-cloud" id="toc-ground-software-cloud" class="nav-link" data-scroll-target="#ground-software-cloud">18.5 Cloud services and mission software</a></li>
+  <li><a href="#ground-user-terminals" id="toc-ground-user-terminals" class="nav-link" data-scroll-target="#ground-user-terminals">18.6 Gateways, hubs and user terminals</a></li>
+  <li><a href="#ground-data-access" id="toc-ground-data-access" class="nav-link" data-scroll-target="#ground-data-access">18.7 Data distribution, rights and useful access</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Chapter 18. Ground and user infrastructure</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>A satellite becomes a useful service through infrastructure on Earth: antennas reach the spacecraft, control systems manage it, processing turns measurements into products, networks deliver traffic, and terminals connect users. These functions can belong to different organizations. A ground-station company may supply antenna time while the spacecraft operator retains command authority; a cloud provider may process data without operating the satellite; a terminal manufacturer may supply equipment that still requires a network subscription and authorization.</p>
+<p>This chapter surveys those roles and the principal public networks, commercial providers, software families and user equipment. It covers near-Earth missions, communications networks and deep-space links, then follows data to its users. Its focus is the operating and industrial map rather than antenna design. Earlier mission chapters remain the primary home for individual service inventories and payload specifications. <a href="https://www.jpl.nasa.gov/missions/dsn/">[79]</a> <a href="https://www.nasa.gov/communicating-with-missions/near-space-network/">[451]</a> <a href="https://www.ksat.no/">[452]</a> <a href="https://www.hughes.com/what-we-offer/satellite-ground-systems/jupiter-system">[8]</a></p>
+</section>
+<section id="ground-service-map" class="level2">
+<h2 class="anchored" data-anchor-id="ground-service-map">18.1 The ground segment and service chain</h2>
+<p><span id="lookup-telemetry-tracking-and-command"></span></p>
+<p>The ground segment includes much more than a radio dish. <a href="name-index.html#term-telemetry-tracking-and-command" class="term-other" title="Other"><span>Telemetry, tracking and command</span></a> (<a href="name-index.html#term-telemetry-tracking-and-command" class="term-other" title="Other"><span>TT&amp;C</span></a>) connects health information, orbit-related measurements and authorized instructions. A mission control system manages spacecraft activity; a payload ground system processes observations or communications traffic. Gateways connect satellite networks to terrestrial networks. User terminals are the equipment at the service endpoint. These functions can share a site while retaining separate access controls and responsibilities. <a href="https://www.nasa.gov/communicating-with-missions/">[453]</a> <a href="https://public.ccsds.org/Publications/AllPubs.aspx">[335]</a></p>
+<p>The map below identifies the main purchases and the party responsible for the mission. A complete commercial offer can combine several rows.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Function</th>
+<th>Major examples</th>
+<th>What reaches the customer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Spacecraft command and monitoring</td>
+<td><a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a>/<a href="name-index.html#term-jet-propulsion-laboratory" class="term-us-government" title="U.S. government / military"><span>JPL</span></a>, <a href="name-index.html#term-european-space-agency" class="term-allied" title="Allied government / industry"><span>ESA</span></a> operations, national and commercial control centers</td>
+<td>Authorized execution of mission plans and assessment of spacecraft health</td>
+</tr>
+<tr class="even">
+<td><span id="lookup-atlas-space-operations">Direct-to-Earth access</span></td>
+<td><a href="name-index.html#term-kongsberg-satellite-services" class="term-allied" title="Allied government / industry"><span>KSAT</span></a>, <a href="name-index.html#term-ssc-space" class="term-allied" title="Allied government / industry"><span>SSC Space</span></a>, <a href="name-index.html#term-viasat-real-time-earth" class="term-us-industry" title="U.S. industry"><span>Viasat Real-Time Earth</span></a>, <a href="name-index.html#term-leaf-space" class="term-allied" title="Allied government / industry"><span>Leaf Space</span></a> and <a href="name-index.html#term-atlas-space-operations" class="term-us-industry" title="U.S. industry"><span>ATLAS Space Operations</span></a></td>
+<td>Scheduled or managed contacts, downlinked data and supported command paths</td>
+</tr>
+<tr class="odd">
+<td>Relay</td>
+<td><a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a>’s <a href="name-index.html#term-tracking-and-data-rela-350b246" class="term-us-government" title="U.S. government / military"><span>TDRS</span></a> architecture, <a href="name-index.html#term-european-data-relay-system" class="term-allied" title="Allied government / industry"><span>European Data Relay System</span></a></td>
+<td>Additional connectivity beyond a spacecraft’s immediate ground visibility</td>
+</tr>
+<tr class="even">
+<td>Deep-space links</td>
+<td><a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a> <a href="name-index.html#term-deep-space-network" class="term-us-government" title="U.S. government / military"><span>Deep Space Network</span></a>, <a href="name-index.html#term-european-space-agency" class="term-allied" title="Allied government / industry"><span>ESA</span></a> <a href="name-index.html#term-estrack" class="term-allied" title="Allied government / industry"><span>Estrack</span></a></td>
+<td>Sensitive reception, navigation measurements and command capability</td>
+</tr>
+<tr class="odd">
+<td>Network gateways and hubs</td>
+<td>Satellite operators, Hughes and <a href="name-index.html#term-st-engineering-idirect" class="term-us-industry" title="U.S. industry"><span>iDirect</span></a> products</td>
+<td>Connection to terrestrial traffic and management of user access</td>
+</tr>
+<tr class="even">
+<td>Mission software and processing</td>
+<td><a href="name-index.html#term-gmv" class="term-allied" title="Allied government / industry"><span>GMV</span></a>, <a href="name-index.html#term-kratos" class="term-us-industry" title="U.S. industry"><span>Kratos</span></a>, agency systems and cloud services</td>
+<td>Control, scheduling, processing, distribution and operational tools</td>
+</tr>
+<tr class="odd">
+<td>User access</td>
+<td>Fixed, maritime, aviation, land-mobile and handheld equipment</td>
+<td>A usable service within supported coverage and authorization</td>
+</tr>
+</tbody>
+</table>
+<p>Ownership, operational control and data rights are different questions. Purchasing antenna time does not automatically outsource command decisions, provide every frequency band or authorize transmission in every country. The interface and service agreement define where a provider’s responsibility ends and the customer’s begins. <a href="https://www.ksat.no/">[452]</a> <a href="https://sscspace.com/">[454]</a> <a href="https://www.itu.int/en/ITU-R/Documents/FAQs%20on%20ITU%20satellite%20Fillings-March%202025.pdf#page=1">[63]</a></p>
+</section>
+<section id="ground-nasa" class="level2">
+<h2 class="anchored" data-anchor-id="ground-nasa">18.2 <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a>’s near-Earth and deep-space networks</h2>
+<p><span id="lookup-space-communications-and-navigation"></span></p>
+<p><a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a>’s <a href="name-index.html#term-space-communications-a-c0ccbcf" class="term-us-government" title="U.S. government / military"><span>Space Communications and Navigation</span></a> (<a href="name-index.html#term-space-communications-a-c0ccbcf" class="term-us-government" title="U.S. government / military"><span>SCaN</span></a>) program connects agency missions to communications and navigation infrastructure. The <a href="name-index.html#term-near-space-network" class="term-us-government" title="U.S. government / military"><span>Near Space Network</span></a> supports missions through a combination of direct-to-Earth facilities, relay arrangements and commercial services. Its significance is a managed network resource: a mission acquires compatible support, scheduling, interfaces and delivery arrangements rather than treating any available antenna as interchangeable. <a href="https://www.nasa.gov/communicating-with-missions/">[453]</a> <a href="https://www.nasa.gov/communicating-with-missions/near-space-network/">[451]</a></p>
+<p><span id="lookup-tracking-and-data-relay-satellite-system"></span></p>
+<p>The <a href="name-index.html#term-tracking-and-data-rela-c67c649" class="term-us-government" title="U.S. government / military"><span>Tracking and Data Relay Satellite System</span></a> (<a href="name-index.html#term-tracking-and-data-rela-c67c649" class="term-us-government" title="U.S. government / military"><span>TDRSS</span></a>) established a major relay architecture for <a href="orbits.html#orbit-leo" class="term-other" title="Other"><span>low Earth orbit</span></a>, including crewed and scientific users. Its <a href="name-index.html#term-tracking-and-data-rela-350b246" class="term-us-government" title="U.S. government / military"><span>Tracking and Data Relay Satellites</span></a> (<a href="name-index.html#term-tracking-and-data-rela-350b246" class="term-us-government" title="U.S. government / military"><span>TDRS</span></a>) extend opportunities for contact beyond short direct passes. Ground facilities, compatible spacecraft terminals and network scheduling remain necessary. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a>’s transition toward commercial relay capabilities should be followed through accepted services and mission agreements; it does not make every proposed commercial relay a current substitute for every legacy function. <a href="https://www.nasa.gov/mission/tracking-and-data-relay-satellites/">[127]</a> <a href="https://www.nasa.gov/communicating-with-missions/near-space-network/">[451]</a></p>
+<p>The <a href="name-index.html#term-deep-space-network" class="term-us-government" title="U.S. government / military"><span>Deep Space Network</span></a> (<a href="name-index.html#term-deep-space-network" class="term-us-government" title="U.S. government / military"><span>DSN</span></a>), operated for <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a> by the <a href="name-index.html#term-jet-propulsion-laboratory" class="term-us-government" title="U.S. government / military"><span>Jet Propulsion Laboratory</span></a>, serves planetary and other distant missions. Its complexes near Goldstone in California, Madrid in Spain and Canberra in Australia are separated around Earth to sustain access as the planet rotates. The recognizable infrastructure includes approximately 70-metre and 34-metre antennas, supporting spacecraft links and radiometric navigation measurements. Frequency support and available performance depend on the antenna and configuration. <a href="https://www.jpl.nasa.gov/missions/dsn/">[79]</a> <a href="https://deepspace.jpl.nasa.gov/dsndocs/810-005/">[455]</a></p>
+<p>The <a href="name-index.html#term-deep-space-network" class="term-us-government" title="U.S. government / military"><span>DSN</span></a>’s strategic value is shared infrastructure for missions that could not each justify an independent global deep-space network. Large antennas, sensitive receivers and navigation support are scarce resources, so mission schedules compete for access. A probe’s instrument data rate and its distance do not by themselves establish how quickly all recorded observations will arrive on Earth. Stored data, contact allocations and ground processing complete that delivery chain. <a href="https://www.jpl.nasa.gov/missions/dsn/">[79]</a> <a href="https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/">[336]</a></p>
+</section>
+<section id="ground-international" class="level2">
+<h2 class="anchored" data-anchor-id="ground-international">18.3 European and other public networks</h2>
+<p><span id="lookup-estrack"></span></p>
+<p>The <a href="name-index.html#term-european-space-agency" class="term-allied" title="Allied government / industry"><span>European Space Agency</span></a> (<a href="name-index.html#term-european-space-agency" class="term-allied" title="Allied government / industry"><span>ESA</span></a>) operates <a href="name-index.html#term-estrack" class="term-allied" title="Allied government / industry"><span>Estrack</span></a> and mission-control infrastructure associated with the <a href="name-index.html#term-european-space-operati-3705f68" class="term-allied" title="Allied government / industry"><span>European Space Operations Centre</span></a> (<a href="name-index.html#term-european-space-operati-3705f68" class="term-allied" title="Allied government / industry"><span>ESOC</span></a>) in Darmstadt. <a href="name-index.html#term-estrack" class="term-allied" title="Allied government / industry"><span>Estrack</span></a>’s major deep-space stations at New Norcia in Australia, Cebreros in Spain and Malargüe in Argentina include 35-metre-class antennas. These sites provide European mission access and support cooperation with partner networks. Common standards assist cross-support, while actual support requires compatible equipment and an operating agreement. <a href="https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations">[456]</a> <a href="https://www.esa.int/About_Us/ESOC">[457]</a></p>
+<p>The <a href="name-index.html#term-european-data-relay-system" class="term-allied" title="Allied government / industry"><span>European Data Relay System</span></a> (<a href="name-index.html#term-european-data-relay-system" class="term-allied" title="Allied government / industry"><span>EDRS</span></a>), also called <a href="name-index.html#term-european-data-relay-system" class="term-allied" title="Allied government / industry"><span>SpaceDataHighway</span></a>, uses relay infrastructure and laser terminals to connect Earth-observation users with ground delivery. <a href="name-index.html#term-airbus" class="term-allied" title="Allied government / industry"><span>Airbus</span></a>’s service role, <a href="name-index.html#term-tesat" class="term-allied" title="Allied government / industry"><span>TESAT</span></a>’s optical-terminal technology and the observation mission’s responsibilities are distinct parts of the architecture. An optical link between spacecraft avoids cloud blockage along that path; optical ground access has different atmospheric constraints. <a href="https://www.esa.int/Newsroom/Press_Releases/Start_of_service_for_Europe_s_SpaceDataHighway">[128]</a> <a href="https://www.tesat.de/">[283]</a></p>
+<p><span id="lookup-indian-deep-space-network"></span></p>
+<p>India’s <a href="name-index.html#term-isro-telemetry-trackin-52ac553" class="term-other" title="Other"><span>ISRO Telemetry, Tracking and Command Network</span></a> (<a href="name-index.html#term-isro-telemetry-trackin-52ac553" class="term-other" title="Other"><span>ISTRAC</span></a>) and <a href="name-index.html#term-indian-deep-space-network" class="term-other" title="Other"><span>Indian Deep Space Network</span></a> support national missions from Earth orbit to planetary exploration. Japan’s <a href="name-index.html#term-japan-aerospace-explor-4ebf2fd" class="term-allied" title="Allied government / industry"><span>JAXA</span></a> maintains tracking and deep-space facilities including Usuda and Misasa. China’s ground infrastructure supports national science, navigation, human spaceflight and exploration, with <a href="name-index.html#term-tianlian" class="term-china-russia" title="China / Russia"><span>Tianlian</span></a> relay spacecraft and deep-space facilities performing different functions. Their public roles can be identified without inferring detailed military command authority from a facility’s name. <a href="https://www.isro.gov.in/ISTRAC.html">[458]</a> <a href="https://global.jaxa.jp/about/centers/">[459]</a> <a href="https://english.www.gov.cn/archive/whitepaper/202201/28/content_WS61f35b3dc6d09c94e48a467a.html">[26]</a> <a href="https://en.cmse.gov.cn/">[460]</a></p>
+<p>National networks also connect spacecraft operations to payload processing and user agencies. Weather and navigation systems have ground-control and service-monitoring infrastructures designed around continuity and integrity, not merely downloading an occasional image. Interagency cooperation can share observations or antenna resources without transferring ownership of the spacecraft. <a href="https://www.noaa.gov/news-release/noaas-goes-19-satellite-now-operational-providing-critical-new-data-to-forecasters">[3]</a> <a href="https://archive.gps.gov/systems/gps/modernization/">[110]</a> <a href="https://eu-space.europa.eu/satellite-navigation/galileo">[5]</a></p>
+</section>
+<section id="ground-commercial" class="level2">
+<h2 class="anchored" data-anchor-id="ground-commercial">18.4 Commercial ground networks</h2>
+<p><span id="lookup-kongsberg-satellite-services"></span></p>
+<p><a href="name-index.html#term-kongsberg-satellite-services" class="term-allied" title="Allied government / industry"><span>Kongsberg Satellite Services</span></a> (<a href="name-index.html#term-kongsberg-satellite-services" class="term-allied" title="Allied government / industry"><span>KSAT</span></a>), based in Norway, is a major provider of ground-station access and mission services. Its Svalbard infrastructure is particularly valuable for polar-orbiting spacecraft because passes converge at high latitudes. A mission’s <a href="orbits.html#orbit-elements" class="term-other" title="Other"><span>inclination</span></a>, local visibility, frequency support and required delivery time determine whether that geographic advantage meets its needs. <a href="name-index.html#term-kongsberg-satellite-services" class="term-allied" title="Allied government / industry"><span>KSAT</span></a>’s network model combines stations and service management rather than selling every customer a dedicated dish. <a href="https://www.ksat.no/">[452]</a></p>
+<p><span id="lookup-ssc-space"></span></p>
+<p><a href="name-index.html#term-ssc-space" class="term-allied" title="Allied government / industry"><span>SSC Space</span></a>, historically associated with the <a href="name-index.html#term-ssc-space" class="term-allied" title="Allied government / industry"><span>Swedish Space Corporation</span></a> name, supplies ground-network and mission services. Its Swedish facilities and international network connect a national space heritage to commercial customers. The short form <a href="name-index.html#senses-term-ssc" class="term-other" title="Other"><span>SSC</span></a> has another meaning in U.S. military space, <a href="name-index.html#term-space-systems-command" class="term-us-government" title="U.S. government / military"><span>Space Systems Command</span></a>; the full organization and role should accompany it when ambiguity matters. <a href="https://sscspace.com/">[454]</a></p>
+<p><span id="lookup-leaf-space"></span></p>
+<p><a href="name-index.html#term-viasat-real-time-earth" class="term-us-industry" title="U.S. industry"><span>Viasat Real-Time Earth</span></a> supplies ground services for operators needing scheduled communications and data delivery. It is a different business function from buying broadband capacity through a <a href="name-index.html#term-viasat" class="term-us-industry" title="U.S. industry"><span>Viasat</span></a> satellite. <a href="name-index.html#term-leaf-space" class="term-allied" title="Allied government / industry"><span>Leaf Space</span></a> and <a href="name-index.html#term-atlas-space-operations" class="term-us-industry" title="U.S. industry"><span>ATLAS Space Operations</span></a> also offer managed ground access, with software coordinating contacts and delivery across infrastructure. These providers differ in stations, bands, supported missions, integration and service scope; a global site map is not a guarantee that every customer can use every antenna. <a href="https://www.viasat.com/space-innovation/real-time-earth/">[461]</a> <a href="https://leaf.space/">[462]</a> <a href="https://atlasspace.com/">[463]</a></p>
+<p>A ground-service agreement should be understood through the delivered function: contact scheduling, command uplink, raw or processed data, network transport, operational support and contingency access. Availability, latency and recovery arrangements can matter more than the total number of sites. This distinction explains why operators sometimes combine their own stations, national networks and commercial access. <a href="https://www.ksat.no/">[452]</a> <a href="https://sscspace.com/">[454]</a> <a href="https://leaf.space/">[462]</a></p>
+</section>
+<section id="ground-software-cloud" class="level2">
+<h2 class="anchored" data-anchor-id="ground-software-cloud">18.5 Cloud services and mission software</h2>
+<p><span id="lookup-amazon-web-services"></span></p>
+<p>Cloud-connected ground services place antenna scheduling, data transport and processing close to scalable computing. <a href="name-index.html#term-amazon-web-services" class="term-us-industry" title="U.S. industry"><span>Amazon Web Services</span></a> (<a href="name-index.html#term-amazon-web-services" class="term-us-industry" title="U.S. industry"><span>AWS</span></a>) Ground Station is a recognizable offering in this category; <a href="name-index.html#term-microsoft" class="term-us-industry" title="U.S. industry"><span>Microsoft</span></a>’s <a href="name-index.html#term-azure-orbital" class="term-us-industry" title="U.S. industry"><span>Azure Orbital</span></a> initiatives connect another cloud ecosystem to ground infrastructure and partners. The useful distinction is between antenna access, cloud infrastructure and the customer’s mission applications. Product availability, regions and supported configurations require a dated service record rather than an assumption that every announced capability remains available. <a href="https://aws.amazon.com/ground-station/">[464]</a> <a href="https://azure.microsoft.com/en-us/products/orbital/">[465]</a></p>
+<p><span id="lookup-gmv"></span></p>
+<p><a href="name-index.html#term-kratos" class="term-us-industry" title="U.S. industry"><span>Kratos</span></a>’s <a href="name-index.html#term-openspace" class="term-us-industry" title="U.S. industry"><span>OpenSpace</span></a> platform emphasizes software-defined and virtualized ground functions. <a href="name-index.html#term-gmv" class="term-allied" title="Allied government / industry"><span>GMV</span></a> supplies mission-control and flight-dynamics software, including its <a href="name-index.html#term-hifly" class="term-allied" title="Allied government / industry"><span>hifly</span></a> and <a href="name-index.html#term-gmv-focus" class="term-allied" title="Allied government / industry"><span>focus product families</span></a>. These vendors can support operator-owned infrastructure or managed services. Moving functions into software can make deployment and scaling easier, but does not eliminate radio hardware, time synchronization, secure access or verification of the complete chain. <a href="https://www.kratosdefense.com/systems-and-platforms/space-systems/openspace">[466]</a> <a href="https://www.gmv.com/en/space">[467]</a></p>
+<p><span id="lookup-advanced-multi-mission-operations-system"></span></p>
+<p><a href="name-index.html#term-european-space-agency" class="term-allied" title="Allied government / industry"><span>ESA</span></a>’s <a href="name-index.html#term-spacecraft-control-and-08e2dd2" class="term-allied" title="Allied government / industry"><span>Spacecraft Control and Operations System-2000</span></a> (<a href="name-index.html#term-spacecraft-control-and-08e2dd2" class="term-allied" title="Allied government / industry"><span>SCOS-2000</span></a>) is a prominent control-system heritage. The <a href="name-index.html#term-european-ground-system-e64b607" class="term-allied" title="Allied government / industry"><span>European Ground Systems Common Core</span></a> (<a href="name-index.html#term-european-ground-system-e64b607" class="term-allied" title="Allied government / industry"><span>EGS-CC</span></a>) addresses reusable ground-system infrastructure through a European institutional and industrial effort. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a>/<a href="name-index.html#term-jet-propulsion-laboratory" class="term-us-government" title="U.S. government / military"><span>JPL</span></a>’s <a href="name-index.html#term-advanced-multi-mission-f423531" class="term-us-government" title="U.S. government / military"><span>Advanced Multi-Mission Operations System</span></a> (<a href="name-index.html#term-advanced-multi-mission-f423531" class="term-us-government" title="U.S. government / military"><span>AMMOS</span></a>) supplies reusable operations capabilities for multiple missions, while <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a>’s <a href="name-index.html#term-open-mission-control-t-b05216b" class="term-us-government" title="U.S. government / military"><span>Open Mission Control Technologies</span></a> (<a href="name-index.html#term-open-mission-control-t-b05216b" class="term-us-government" title="U.S. government / military"><span>Open MCT</span></a>) provides visualization infrastructure. A reusable software framework and an operated, mission-accepted control center are different deliverables. <a href="https://www.esa.int/Enabling_Support/Operations/gse/SCOS-2000">[468]</a> <a href="https://www.egscc.esa.int/">[469]</a> <a href="https://ammos.nasa.gov/">[470]</a> <a href="https://nasa.github.io/openmct/">[471]</a></p>
+<p>Software manages telemetry interpretation, command preparation, event planning, orbit determination, contact scheduling and anomaly response. Interfaces and configuration records keep these functions aligned with the spacecraft. Chapter 13 surveys the standards; Chapter 20 follows the operational lifecycle and the people accountable for decisions.</p>
+</section>
+<section id="ground-user-terminals" class="level2">
+<h2 class="anchored" data-anchor-id="ground-user-terminals">18.6 Gateways, hubs and user terminals</h2>
+<p>A user terminal must match the network’s frequency, waveform, antenna geometry and access rules. A fixed <a href="orbits.html#orbit-geo" class="term-other" title="Other"><span>GEO</span></a> terminal points toward a nearly stationary position; a moving-platform or non-<a href="orbits.html#orbit-geo" class="term-other" title="Other"><span>geostationary</span></a> service needs tracking and handover capability. <a href="orbits.html#orbit-leo" class="term-other" title="Other"><span>Low Earth orbit</span></a> (<a href="orbits.html#orbit-leo" class="term-other" title="Other"><span>LEO</span></a>) broadband terminals commonly use electronically steered arrays, while other services use mechanically steered antennas or handheld equipment. Orbit alone does not determine terminal size or user throughput. <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm">[4]</a> <a href="https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf#page=23">[10]</a> <a href="https://investor.iridium.com/2024-12-11-Global-Maritime-Safety-Enters-New-Era-with-the-Launch-of-Iridium-Certus-GMDSS">[44]</a> <a href="https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Satellite_frequency_bands">[137]</a></p>
+<p><span id="lookup-gilat"></span></p>
+<p>Hughes’s <a href="name-index.html#term-hughes-jupiter" class="term-us-industry" title="U.S. industry"><span>JUPITER</span></a> ground platform and <a href="name-index.html#term-st-engineering-idirect" class="term-us-industry" title="U.S. industry"><span>ST Engineering iDirect</span></a> products illustrate hub and modem infrastructure for satellite networks. Their role is different from operating every satellite whose traffic passes through the equipment. <a href="name-index.html#term-gilat" class="term-other" title="Other"><span>Gilat</span></a>’s <a href="name-index.html#term-skyedge" class="term-other" title="Other"><span>SkyEdge</span></a> family supplies another recognized ground-platform lineage. Network design, licensing, supported modem modes and operator acceptance govern which equipment can be used together. <a href="https://www.hughes.com/what-we-offer/satellite-ground-systems/jupiter-system">[8]</a> <a href="https://www.idirect.net/">[472]</a> <a href="https://www.gilat.com/">[473]</a></p>
+<p><span id="lookup-intellian"></span></p>
+<p><a href="name-index.html#term-intellian" class="term-allied" title="Allied government / industry"><span>Intellian</span></a> supplies antennas and terminals across maritime and other markets; <a href="name-index.html#term-kymeta" class="term-us-industry" title="U.S. industry"><span>Kymeta</span></a> develops electronically steered flat-panel terminals; <a href="name-index.html#term-thinkom" class="term-us-industry" title="U.S. industry"><span>ThinKom</span></a> is associated with aviation and other mobile antennas. These firms serve operator and platform integrations rather than automatically providing the subscription themselves. An approved maritime or aviation installation also needs the relevant platform integration and operating permissions. <a href="https://intelliantech.com/">[474]</a> <a href="https://www.kymetacorp.com/">[475]</a> <a href="https://www.thinkom.com/">[476]</a></p>
+<p>Military terminals add access management, protected waveforms and integration with command networks. <a href="name-index.html#term-wideband-global-satcom" class="term-us-government" title="U.S. government / military"><span>Wideband Global SATCOM</span></a>, the <a href="name-index.html#term-mobile-user-objective-system" class="term-us-government" title="U.S. government / military"><span>Mobile User Objective System</span></a> and <a href="name-index.html#term-advanced-extremely-hig-692d74b" class="term-us-government" title="U.S. government / military"><span>Advanced Extremely High Frequency</span></a> support different terminal communities. A commercial multiorbit antenna does not make all protected government services available to its owner. Likewise, a direct-to-device announcement must identify compatible phones, service areas, <a href="electromagnetic-spectrum.html#spectrum-reference" class="term-other" title="Other"><span>spectrum</span></a> and supported functions rather than imply universal ordinary-handset broadband. <a href="https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/2381695/wideband-global-satcom-satellite">[105]</a> <a href="https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4525473/space-force-extends-muos-constellation-to-support-worldwide-tactical-communicat">[106]</a> <a href="https://www.spaceforce.mil/about-us/fact-sheets/fact-sheet-display/article/2197713/advanced-extremely-high-frequency-system/">[59]</a> <a href="https://www.t-mobile.com/news/un-carrier/reaching-for-the-stars-with-t-satellite">[46]</a> <a href="https://ast-science.com/faqs/">[47]</a></p>
+</section>
+<section id="ground-data-access" class="level2">
+<h2 class="anchored" data-anchor-id="ground-data-access">18.7 Data distribution, rights and useful access</h2>
+<p><span id="lookup-copernicus-data-space-ecosystem"></span></p>
+<p>Data access can be an archive search, a live feed, an application interface or a finished information product. <a href="name-index.html#term-national-aeronautics-a-0ee7a9c" class="term-us-government" title="U.S. government / military"><span>NASA</span></a> <a href="name-index.html#term-earthdata" class="term-us-government" title="U.S. government / military"><span>Earthdata</span></a>, the <a href="name-index.html#term-u-s-geological-survey" class="term-us-government" title="U.S. government / military"><span>U.S. Geological Survey</span></a>’s <a href="name-index.html#term-earthexplorer" class="term-us-government" title="U.S. government / military"><span>EarthExplorer</span></a> and the <a href="name-index.html#term-copernicus-data-space--59f8f33" class="term-allied" title="Allied government / industry"><span>Copernicus Data Space Ecosystem</span></a> provide recognizable entry points for public observations. <a href="name-index.html#term-national-oceanic-and-a-668c4fe" class="term-us-government" title="U.S. government / military"><span>NOAA</span></a>’s data-distribution programs support another operational user community. A public archive and a commercial analytics subscription can use related measurements while providing different processing, timeliness and rights. <a href="https://www.earthdata.nasa.gov/">[477]</a> <a href="https://earthexplorer.usgs.gov/">[478]</a> <a href="https://dataspace.copernicus.eu/">[479]</a> <a href="https://www.noaa.gov/information-technology/open-data-dissemination">[480]</a></p>
+<p>The complete access description includes observation time, processing level, geolocation, delivery latency, coverage and permitted use. Cloud processing can reduce the need to download entire archives, while fees and access terms may still apply to computation or specialized products. For communications customers, the equivalent chain includes terminal authorization, subscribed capacity, terrestrial routing and service support. In both cases, a visible spacecraft is only one component of the usable service.</p>
+</section>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>Ground and user infrastructure connects spacecraft to decisions and customers. Public networks, commercial antenna services, mission software, cloud processing, gateways and terminals perform different roles. Recognize who commands the spacecraft, who transports or processes the information and who authorizes user access. The most useful comparison follows the full service chain, including compatibility, geography, delivery and continuity, rather than counting antennas or assuming a network subscription supplies every required function.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./17-other-launch-and-in-space-transportation.html" class="pagination-link" aria-label="Chapter 17. Other launch ecosystems and in-space transportation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Chapter 17. Other launch ecosystems and in-space transportation</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./electromagnetic-spectrum.html" class="pagination-link" aria-label="Electromagnetic spectrum and space systems">
+        <span class="nav-page-text">Electromagnetic spectrum and space systems</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
