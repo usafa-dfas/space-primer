@@ -140,6 +140,12 @@ Chapter 17 connects national access to transport beyond initial launch. Compare 
 
 Distinguish life extension, refueling, inspection, capture and disposal using MEV, ADRAS-J and ClearSpace examples. For returnable manufacturing, separate capsule recovery from validated production quality and recurring commercial demand. [@MEV; @ADRAS; @CLEARSPACE; @VARDA]
 
+## Ground infrastructure and user access {#discussion-ground}
+
+Chapter 18 separates spacecraft authority, antenna access, processing, terrestrial routing and user equipment. Compare a mission buying commercial contact time, a planetary probe using DSN support, and an airline purchasing satellite connectivity. Which organization owns each interface and decides whether the delivered service is usable? [@KSAT; @DSN; @IDIRECT; @INTELLIAN]
+
+For a public observation archive and a cloud-connected ground service, distinguish the observation, processing level, delivery time and right to use the result. What evidence would establish that an antenna map or software platform is an accepted operational service for the particular mission? [@EARTHDATA; @CDSE; @AWSGROUND]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

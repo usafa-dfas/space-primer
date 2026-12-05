@@ -139,6 +139,8 @@ Chapter 11 connects spectral regions to the instruments behind familiar products
 
 Transport and servicing vehicles require tracking, command, navigation and payload-data links throughout their mission phases. A launch radio, a client-rendezvous sensor and a hosted experiment’s downlink have different functions. Standardized data exchange and compatible terminals support cooperation; sharing an orbit or a frequency label does not establish interoperability. [@F9GUIDE; @CCSDSPUB; @CONFERS]
 
+Ground-network support must identify the antenna, direction, band and supported waveform rather than assume every station can receive every spacecraft. User terminals also need network acceptance, not just a matching frequency label. DSN's antenna configurations, commercial contact services and hub/terminal products illustrate distinct purchases in Chapter 18. [@DSNBANDS; @KSAT; @HUG; @IDIRECT]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.

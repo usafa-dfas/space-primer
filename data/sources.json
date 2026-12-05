@@ -2317,5 +2317,150 @@
     "title": "ispace · HAKUTO-R lunar exploration missions",
     "url": "https://ispace-inc.com/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SCANGROUND": {
+    "title": "NASA · Space Communications and Navigation",
+    "url": "https://www.nasa.gov/communicating-with-missions/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NSNGROUND": {
+    "title": "NASA · Near Space Network",
+    "url": "https://www.nasa.gov/communicating-with-missions/near-space-network/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESTRACK": {
+    "title": "ESA · Estrack ground-station network",
+    "url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESOC": {
+    "title": "ESA · European Space Operations Centre",
+    "url": "https://www.esa.int/About_Us/ESOC",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISTRAC": {
+    "title": "ISRO · Telemetry Tracking and Command Network",
+    "url": "https://www.isro.gov.in/ISTRAC.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "JAXAGROUND": {
+    "title": "JAXA · Tracking and communications infrastructure",
+    "url": "https://global.jaxa.jp/about/centers/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TDRSCN": {
+    "title": "China Manned Space Agency · Crewed-program communications and support",
+    "url": "https://en.cmse.gov.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "KSAT": {
+    "title": "Kongsberg Satellite Services · Ground network and services",
+    "url": "https://www.ksat.no/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SSCSPACE": {
+    "title": "SSC Space · Ground network and mission services",
+    "url": "https://sscspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RTE": {
+    "title": "Viasat · Real-Time Earth ground services",
+    "url": "https://www.viasat.com/space-innovation/real-time-earth/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LEAF": {
+    "title": "Leaf Space · Ground segment services",
+    "url": "https://leaf.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ATLASGROUND": {
+    "title": "ATLAS Space Operations · Ground services",
+    "url": "https://atlasspace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AWSGROUND": {
+    "title": "Amazon Web Services · AWS Ground Station",
+    "url": "https://aws.amazon.com/ground-station/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AZUREORBITAL": {
+    "title": "Microsoft · Azure Orbital",
+    "url": "https://azure.microsoft.com/en-us/products/orbital/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "KRATOSGROUND": {
+    "title": "Kratos · OpenSpace platform",
+    "url": "https://www.kratosdefense.com/systems-and-platforms/space-systems/openspace",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GMVGROUND": {
+    "title": "GMV · Satellite ground-segment products and services",
+    "url": "https://www.gmv.com/en/space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SCOS": {
+    "title": "ESA · SCOS-2000 spacecraft control system",
+    "url": "https://www.esa.int/Enabling_Support/Operations/gse/SCOS-2000",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EGSCC": {
+    "title": "European Ground Systems Common Core · Project information",
+    "url": "https://www.egscc.esa.int/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AMMOS": {
+    "title": "NASA/JPL · Advanced Multi-Mission Operations System",
+    "url": "https://ammos.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "OPENMCT": {
+    "title": "NASA · Open Mission Control Technologies",
+    "url": "https://nasa.github.io/openmct/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "IDIRECT": {
+    "title": "ST Engineering iDirect · Satellite ground products",
+    "url": "https://www.idirect.net/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GILAT": {
+    "title": "Gilat · SkyEdge ground platforms",
+    "url": "https://www.gilat.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "INTELLIAN": {
+    "title": "Intellian · Satellite terminals and antennas",
+    "url": "https://intelliantech.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "KYMETA": {
+    "title": "Kymeta · Electronically steered terminals",
+    "url": "https://www.kymetacorp.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "THINKOM": {
+    "title": "ThinKom · Mobile satellite antenna products",
+    "url": "https://www.thinkom.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EARTHDATA": {
+    "title": "NASA · Earthdata access and services",
+    "url": "https://www.earthdata.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EARTHEXPLORER": {
+    "title": "USGS · EarthExplorer",
+    "url": "https://earthexplorer.usgs.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CDSE": {
+    "title": "Copernicus · Data Space Ecosystem",
+    "url": "https://dataspace.copernicus.eu/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NOAADATA": {
+    "title": "NOAA · Open data dissemination",
+    "url": "https://www.noaa.gov/information-technology/open-data-dissemination",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }
