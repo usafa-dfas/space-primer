@@ -12,6 +12,7 @@ The current edition contains Chapters 1–20, from **The current space landscape
 | Make a manuscript change | [Markdown chapters in reading order](chapters/) or [faculty discussion prompts](appendices/faculty-discussion.md) |
 | Find the scope of the next chapter | [Approved contents and editorial plan](planning/contents.md) |
 | Look up a publication or record an organization, mission, or system | [Source catalog](data/sources.json) and [coverage register](data/coverage.csv) |
+| Review Part V scope and source limitations | [Part V review](planning/part-v-review.md) |
 | Review Part IV scope and source limitations | [Part IV review](planning/part-iv-review.md) |
 | Review Part III scope and source limitations | [Part III review](planning/part-iii-review.md) |
 | See the navigation survey used as the comprehensive-rewrite benchmark | [Supplied survey](review/2026-12-02/navigation-survey-supplied.md) and [rewrite/evidence review](planning/survey-rewrite-review.md) |

@@ -65,6 +65,12 @@ class ReferenceLinks(unittest.TestCase):
         web, _ = name_index([record], pages)
         self.assertIn(path.stem + '.qmd#lookup-isar-spectrum', web)
 
+    def test_ssc_ground_provider_and_us_command_are_distinct(self):
+        self.assertEqual(self.target('SSC Space'), 'name-index.html#term-ssc-space')
+        self.assertEqual(self.target('Space Systems Command'),
+                         'name-index.html#term-space-systems-command')
+        self.assertEqual(self.target('SSC'), 'name-index.html#senses-term-ssc')
+
     def test_index_has_one_reference_definition_per_concept(self):
         pages = {p: text.splitlines() for p, text in primer.read_manuscript()}
         web, printed = name_index(self.records, pages)
