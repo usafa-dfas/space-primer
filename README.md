@@ -2,7 +2,7 @@
 
 A survey based on public sources covering space organizations, technologies, missions, services, and policy for military astronautics faculty. The reader knows astronautical engineering and wants to recognize the names in a briefing, understand who does what, and ask a better follow-up question.
 
-The current edition contains Chapters 1–26, from **The current space landscape** through **Supply chains and enabling institutions**, including both chapters in Part VII. Their evidence cutoff is **December 1, 2026**. The approved plan covers 42 chapters, including a dedicated cislunar and national security part. The remaining chapters are planned work.
+The current edition contains Chapters 1–28, from **The current space landscape** through **Planetary exploration and space science**, including both chapters in Part VIII. Their evidence cutoff is **December 1, 2026**. The approved plan covers 42 chapters, including a dedicated cislunar and national security part. The remaining chapters are planned work.
 
 ## Start here
 
@@ -12,6 +12,7 @@ The current edition contains Chapters 1–26, from **The current space landscape
 | Make a manuscript change | [Markdown chapters in reading order](chapters/) or [faculty discussion prompts](appendices/faculty-discussion.md) |
 | Find the scope of the next chapter | [Approved contents and editorial plan](planning/contents.md) |
 | Look up a publication or record an organization, mission, or system | [Source catalog](data/sources.json) and [coverage register](data/coverage.csv) |
+| Review Part VIII scope and source limitations | [Part VIII review](planning/part-viii-review.md) |
 | Review Part VII scope and source limitations | [Part VII review](planning/part-vii-review.md) |
 | Review Part VI scope and source limitations | [Part VI review](planning/part-vi-review.md) |
 | Review Part V scope and source limitations | [Part V review](planning/part-v-review.md) |

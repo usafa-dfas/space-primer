@@ -3227,5 +3227,30 @@
     "title": "NASA · Astrobiology science and habitability",
     "url": "https://astrobiology.nasa.gov/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPHEREX": {
+    "title": "NASA · SPHEREx all-sky spectral survey",
+    "url": "https://science.nasa.gov/mission/spherex/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ARIEL": {
+    "title": "ESA · Ariel exoplanet-atmosphere survey mission",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Ariel",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "IMAP": {
+    "title": "NASA · Interstellar Mapping and Acceleration Probe",
+    "url": "https://science.nasa.gov/mission/imap/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SMILE": {
+    "title": "ESA · Solar wind Magnetosphere Ionosphere Link Explorer",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Smile",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MMX": {
+    "title": "JAXA · Martian Moons eXploration",
+    "url": "https://www.mmx.jaxa.jp/en/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

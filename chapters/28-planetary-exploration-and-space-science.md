@@ -33,11 +33,15 @@ Webb's imaging and spectroscopy connect a faint source to its physical propertie
 
 ESA's Euclid uses a 1.2-metre telescope near Sun–Earth L2 to combine visible imaging and near-infrared observations over a large area. Its central contribution is statistical: galaxy shapes and distributions constrain cosmic structure and expansion. NASA's Nancy Grace Roman Space Telescope uses a 2.4-metre mirror in a wide-field infrared architecture, with an additional coronagraph technology demonstration. Roman's survey design and Webb's detailed observations are complementary uses of aperture and observing time. These program characteristics do not establish the commissioning date of a developing instrument. [@EUCLID; @ROMAN]
 
+NASA's Spectro-Photometer for the History of the Universe, Epoch of Reionization and Ices Explorer (SPHEREx) occupies another survey niche: repeated all-sky spectral measurements of galaxies and interstellar material. Its wide spectral map connects cosmological populations, background light and ices rather than reproducing a large pointed telescope's detailed observation of one target. [@SPHEREX]
+
 ### Astrometry, exoplanets and transient discovery
 
 ESA's Gaia created a major astrometric and photometric catalog, measuring stellar positions, distances and motions from the Sun–Earth L2 region. Its data releases remain valuable beyond the observing campaign: researchers can reconstruct stellar populations, Galactic structure and the motion of selected solar-system objects. A catalog release is a calibrated scientific product, distinct from an individual exposure or a claim that the spacecraft is still taking new data. [@GAIA]
 
 NASA's Transiting Exoplanet Survey Satellite (TESS) searches bright stars for repeated brightness decreases associated with transits. Its approximately 13.7-day highly elliptical Earth orbit supports an extended observing and downlink cycle. ESA's Characterising Exoplanet Satellite (CHEOPS) emphasizes precise measurements of selected known planetary systems from a Sun-synchronous LEO architecture. ESA's PLAnetary Transits and Oscillations of stars (PLATO) mission design combines multiple cameras with stellar oscillation measurements to connect planets to well-characterized host stars. Discovery, radius measurement, mass measurement and atmospheric characterization are different steps, often requiring ground observatories and several spacecraft. [@TESS; @CHEOPS; @PLATO]
+
+ESA's Atmospheric Remote-sensing Infrared Exoplanet Large-survey (Ariel) design adds comparative atmospheric measurements across a population. Transit discovery, precise photometry and atmospheric spectroscopy therefore form a connected portfolio; one attractive image or candidate transit does not establish a planet's composition. [@ARIEL]
 
 ### High-energy and international astronomy
 
@@ -67,6 +71,8 @@ The Solar and Heliospheric Observatory (SOHO), an ESA–NASA mission in the Sun�
 
 Parker Solar Probe approaches the Sun to sample its environment directly. Its December 2024 close encounter reached roughly 6.1 million km above the visible solar surface, a distance reference different from distance to the Sun's center. Solar Orbiter, an ESA mission with NASA participation, combines remote imaging and local measurements on a trajectory enabling views outside the familiar near-ecliptic perspective. The missions' significance is the link between the origin of solar structures and their measured evolution, rather than a record distance alone. [@PARKER; @SOLARORBITER]
 
+NASA's Interstellar Mapping and Acceleration Probe (IMAP) architecture uses Sun–Earth L1 to connect energetic-particle sampling with energetic-neutral-atom views of the heliosphere. The joint ESA–CAS Solar wind Magnetosphere Ionosphere Link Explorer (SMILE) combines remote observations of Earth's magnetic interaction with local solar-wind measurements. These different perspectives link solar input, the surrounding heliosphere and Earth's response. [@IMAP; @SMILE]
+
 Research findings feed models and forecast systems, but science access, instrument availability, latency and continuity determine operational usefulness. Space-weather services in Chapter 20 combine such measurements with other monitoring and prediction infrastructure. A mission can make important scientific contributions even when it is not designed as the sole continuous warning source.
 
 ## 28.4 Mars, Mercury and Venus {#science-terrestrial-planets}
@@ -80,6 +86,8 @@ Curiosity, NASA's Mars Science Laboratory rover, investigates past environments 
 China's Tianwen-1 mission combined an orbiter, lander and Zhurong rover, expanding the national planetary architecture through Mars arrival and landing in 2021. The China National Space Administration (CNSA) and industrial/research teams occupy different program and technical roles. Zhurong's demonstrated surface measurements should be distinguished from a fresh claim that it is currently traversing the surface. India's Mars Orbiter Mission supplies another historical national entry into Mars exploration; its contribution belongs to the mission record rather than an assumed current relay inventory. [@S30; @CNSACN; @ISROBUS]
 
 Orbiters can also relay data from surface missions, giving them operational value beyond their own instrument results. Actual relay availability depends on spacecraft health, interfaces and scheduling, so an old list of Mars orbiters is not a common-date service inventory. Proposed NASA–ESA Mars Sample Return (MSR) architectures must connect collection, ascent, orbital transfer, Earth return and controlled receiving. ESA's Rosalind Franklin rover design addresses another scientific niche through access to subsurface material. Their scope and development decisions require current program evidence; cached Perseverance samples have not thereby been returned to Earth. [@MARSRELAY; @MSR; @ROSALIND]
+
+JAXA's Martian Moons eXploration (MMX) design targets the Martian moons, including sample return from Phobos. The scientific objective concerns the moons' origins and evolution, and the returned material would have a different provenance from a sealed Mars-surface sample. A national sample-return capability does not imply that every target requires the same collection or protection architecture. [@MMX]
 
 ### Mercury and Venus
 
@@ -123,6 +131,8 @@ Defense effectiveness depends on warning time, orbital knowledge, target propert
 ## 28.7 Lunar science and its exploration connections {#science-lunar-portfolio}
 
 The Moon supports orbital mapping, local field measurements, geophysics and sample return within much shorter travel times than most planetary targets. NASA's Lunar Reconnaissance Orbiter (LRO) supplies a major mapping and environmental record. India's Chandrayaan-2 orbiter and Chandrayaan-3 surface mission contribute different measurement perspectives; Chandrayaan-3's August 2023 landing is a demonstrated milestone separate from the lifetime of each instrument. [@LRO; @ISROBUS; @CHANDRAYAAN3]
+
+South Korea's Danuri lunar orbiter and JAXA's Smart Lander for Investigating Moon (SLIM) add other observing and surface-access approaches. SLIM's January 2024 landing demonstrated precision-landing technology alongside local science; an orbiter's mapping campaign and a lander's site measurements provide different evidence. [@DANURI; @SLIM]
 
 China's Chang'e program progresses across orbiters, landers, rovers, relays and sampling. Chang'e-5 returned near-side samples in 2020; Chang'e-6 returned approximately 1.94 kg of far-side material in June 2024 with Queqiao-2 relay support. The scientific distinction is access to a different geologic context, not simply another national landing. Commercial delivery and internationally contributed instruments can broaden the available sites and measurements. Detailed lunar campaigns, infrastructure and political partnerships belong to Part IX. [@LUNAR; @S31; @LUNARDELIVERY]
 
