@@ -184,6 +184,12 @@ Chapter 24 separates ESA, EU institutions, national agencies, operators and indu
 
 For NISAR, BepiColombo, CBERS and an international station, identify the hardware, operating, data-access and funding commitments. What evidence distinguishes a partnership announcement from funded work and accepted service? [@S46; @BEPICOLOMBO; @INPECBERS; @ISS]
 
+## Companies and industrial roles {#discussion-companies}
+
+Chapter 25 maps primes, suppliers, operators and service businesses. Trace SpaceX's integrated model, Blue Origin's engine relationship with ULA, and an observation product assembled from several sources. Which name identifies the manufacturer, contractual provider, operator and paying user in each case? [@S15; @S17; @S18; @PLANETW]
+
+For a company transaction or renamed business, distinguish the legal entity, brand, historical mission credit and current offer. Compare a spacecraft prime's backlog with an operator's revenue and a supplier's installed base before claiming that one is the largest space company. [@S26; @S27; @S1]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

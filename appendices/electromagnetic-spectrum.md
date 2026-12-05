@@ -153,6 +153,8 @@ China's science portfolio also spans distinct measurements: DAMPE investigates h
 
 International program strengths span radar observation (RADARSAT, COSMO-SkyMed and SAOCOM), X-ray astronomy (XRISM and XPoSat) and multi-band missions. Their partner workshare and delivered measurements, rather than a common spectral label, explain the contribution. Chapter 24 supplies the national and international program map. [@RCM; @COSMO; @CONAE; @XRISM; @XPOSAT]
 
+Commercial information businesses also differ by observable. GHGSat's greenhouse-gas measurements, Pixxel's hyperspectral observations and Synspective's radar products require different instruments and processing. A company selling information is not necessarily the manufacturer of every detector or antenna in its chain. Chapter 25 maps the sector roles. [@GHGSAT; @PIXXEL; @SYNSPECTIVE]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.

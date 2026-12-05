@@ -2792,5 +2792,55 @@
     "title": "United Nations Office for Outer Space Affairs · Responsibilities and programs",
     "url": "https://www.unoosa.org/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RTXSPACE": {
+    "title": "RTX · Space capabilities and corporate businesses",
+    "url": "https://www.rtx.com/our-company",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LEONARDOSPACE": {
+    "title": "Leonardo · Space capabilities and industrial participation",
+    "url": "https://www.leonardo.com/en/space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "THALESSPACE": {
+    "title": "Thales · Space capabilities",
+    "url": "https://www.thalesgroup.com/en/markets/space",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TELEDYNE": {
+    "title": "Teledyne · Space imaging and detector products",
+    "url": "https://www.teledyneimaging.com/en/aerospace-and-defense/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HAMAMATSU": {
+    "title": "Hamamatsu Photonics · Detector and photonics products",
+    "url": "https://www.hamamatsu.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MOOGSPACE": {
+    "title": "Moog · Space mechanisms and propulsion-control products",
+    "url": "https://www.moog.com/markets/space.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GHGSAT": {
+    "title": "GHGSat · Satellite greenhouse-gas observations and services",
+    "url": "https://www.ghgsat.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PIXXEL": {
+    "title": "Pixxel · Hyperspectral observation and data services",
+    "url": "https://www.pixxel.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SYNSPECTIVE": {
+    "title": "Synspective · Radar observation and data services",
+    "url": "https://synspective.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NECSPACE": {
+    "title": "NEC · Space systems and mission contributions",
+    "url": "https://www.nec.com/en/global/solutions/space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

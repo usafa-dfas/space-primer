@@ -161,6 +161,8 @@ China's program map includes complementary orbital regions: Fengyun uses polar a
 
 National missions also illustrate different observing regions: India's Aditya-L1 uses the Sun–Earth L1 environment for solar investigation, while Canadian radar observation and multinational station operations use different LEO geometries. Chapter 24 connects these mission choices to institutional and partner contributions. The L1 region is distinct from a GNSS L1 signal designation. [@ADITYA; @RCM; @ISS]
 
+The same orbit can host different industrial roles: a manufacturer supplies the spacecraft, an operator sells its service, and a servicing company may later support it. MEO communications hardware, GEO capacity and life-extension missions illustrate why orbit classification cannot identify company ownership or operational authority. Chapter 25 maps those business relationships. [@BOE; @SES; @MEV]
+
 ## Summary
 
 The most useful orbit description connects geometry to service. LEO provides proximity but usually requires many spacecraft for continuous coverage; MEO supports global navigation and a distinctive broadband market; GEO provides persistent regional views; highly elliptical trajectories extend dwell or scientific observing intervals. Polar and Sun-synchronous properties describe coverage and illumination, not separate altitude bands. Lunar, libration-point and solar trajectories require explicit reference frames and mission phases. Across all of them, distinguish the planned configuration, the spacecraft's current trajectory and the service actually available to users.
