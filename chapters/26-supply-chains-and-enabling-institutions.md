@@ -16,6 +16,7 @@ The map below connects the main industrial layers to suppliers and the instituti
 |---|---|---|
 | Electronics and computing | BAE Systems, Microchip, Advanced Micro Devices (AMD)/Xilinx and Frontgrade | Processing, configurable logic, interfaces and mission-specific radiation assurance |
 | Detectors, optics and pointing | Teledyne, Hamamatsu, Leonardo, Sodern and Gooch & Housego (G&H) | Measurement sensitivity, optical quality and stable pointing |
+| Antennas and radio equipment | Space-payload specialists, Intellian, Kymeta and ThinKom | Apertures, feeds, amplifiers, tracking, terminals and network compatibility |
 | Power and storage | Spectrolab, AZUR SPACE, Redwire and Saft | Cells, array deployment, energy storage and qualified production |
 | Propulsion and fluid control | Aerojet Rocketdyne, Safran, QinetiQ, Busek, Moog and national suppliers | Engines, thrusters, valves and sustained production/test capacity |
 | Structures, mechanisms and thermal hardware | Primes, Beyond Gravity, Sener and specialist firms | Packaging, deployment, alignment and environmental control |
@@ -26,7 +27,7 @@ The map below connects the main industrial layers to suppliers and the instituti
 
 The examples describe different roles rather than a common preferred-vendor list. Product grade, configuration, environment, capacity and commercial availability require their own dated evidence. A supplier's component heritage is also different from heritage of the complete mission using it. [@NASAEEE; @GEVS]
 
-## 26.2 Electronics, detectors and optical equipment {#supply-electronics-optics}
+## 26.2 Electronics, detectors, optics and antennas {#supply-electronics-optics}
 
 BAE Systems' RAD750 and RAD5545 processor families provide recognizable radiation-hardened computing products. Microchip supplies space electronics including field-programmable gate arrays (FPGAs), which implement configurable digital logic. AMD's Xilinx product lineage and Frontgrade's electronics portfolio illustrate additional industrial sources. Commercial, screened, radiation-tolerant and radiation-hardened offerings have different evidence; a terrestrial performance specification alone cannot establish suitability for a space environment. [@RAD; @MICROSPACE; @AMDSPACE; @FRONTGRADE; @NASAEEE]
 
@@ -35,6 +36,8 @@ Fabrication, packaging, screening and supply continuity matter alongside the dev
 Teledyne supplies infrared detector arrays and imaging technologies; its H2RG designation is associated with approximately 2,048-by-2,048-pixel-class infrared arrays used in space astronomy. The model identifies a product family, not the performance of an entire telescope. Hamamatsu supplies photonics and detectors, while Leonardo and Sodern contribute different sensor and pointing products. G&H, the Gooch & Housego brand, supplies optical and photonic technologies. [@TELEDYNE; @WEBBINST; @HAMAMATSU; @LEONARDOSPACE; @SODERN; @GANDH]
 
 For science instruments, detector manufacture, optical fabrication, calibration and instrument integration can belong to different organizations. Sensitive material production, specialized coatings, contamination control and test equipment can be difficult to replace quickly. This is why an optical mission's supplier map should follow the actual instrument rather than just the spacecraft prime's name. [@WEBBINST; @OLI2; @TIRS2]
+
+Antennas and radio-frequency equipment form another chain: feeds, reflectors or arrays, amplifiers, filters, pointing hardware and terminal integration. Intellian, Kymeta and ThinKom illustrate suppliers at the user-equipment end; ground platforms and spacecraft payloads have their own equipment and integration contracts. Antenna hardware, modem/software compatibility and the operator's network approval are distinct dependencies. Frequency coverage alone does not establish that a replacement terminal can join a particular service. Chapter 18 gives the operating-network context. [@INTELLIAN; @KYMETA; @THINKOM; @HUG; @IDIRECT]
 
 ## 26.3 Power, propulsion, structures and mechanisms {#supply-hardware}
 
@@ -87,6 +90,8 @@ Risk can also be retained by the operator or government rather than transferred 
 ## 26.8 Concentration, procurement and industrial continuity {#supply-continuity}
 
 Concentration can arise in a component, process, software dependency, facility or skilled team. A second prime may still use the same detector, engine, foundry or test site. Assessing independent access therefore requires tracing critical tiers and available replacements, rather than counting logos on a supplier chart. Multiple sources can improve options while requiring compatible designs and qualification evidence. [@NASAEEE; @ECSS; @S49]
+
+International production and consolidation add dependencies across those tiers. Acquisitions can unite product lines and preserve investment, but two supplier brands may then share a parent, factory or critical process. Cross-border sourcing can broaden capability while introducing licensing, logistics and national-procurement constraints. The useful industrial map follows the actual production site, qualified process, support team and customer rights, alongside the historical company name. [@S26; @BAESPACE; @NASA-SE; @ITAR; @EAR]
 
 Government procurement sustains much of this industrial base. Contract scope, technical requirements, data and intellectual-property rights, acceptance and support obligations shape what suppliers can deliver and reuse. The Federal Acquisition Regulation (FAR) is a recognizable U.S. framework; ESA's industrial policy operates in a different institutional setting. Neither should be reduced to an assumption that all publicly funded work follows one commercial model. [@FAR; @ESAINDUSTRY]
 
