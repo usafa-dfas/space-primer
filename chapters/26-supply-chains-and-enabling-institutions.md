@@ -14,8 +14,8 @@ The map below connects the main industrial layers to suppliers and the instituti
 
 | Layer | Representative names | Capability or dependence |
 |---|---|---|
-| Electronics and computing | BAE Systems, Microchip, AMD/Xilinx and Frontgrade | Processing, configurable logic, interfaces and mission-specific radiation assurance |
-| Detectors, optics and pointing | Teledyne, Hamamatsu, Leonardo, Sodern and G&H | Measurement sensitivity, optical quality and stable pointing |
+| Electronics and computing | BAE Systems, Microchip, Advanced Micro Devices (AMD)/Xilinx and Frontgrade | Processing, configurable logic, interfaces and mission-specific radiation assurance |
+| Detectors, optics and pointing | Teledyne, Hamamatsu, Leonardo, Sodern and Gooch & Housego (G&H) | Measurement sensitivity, optical quality and stable pointing |
 | Power and storage | Spectrolab, AZUR SPACE, Redwire and Saft | Cells, array deployment, energy storage and qualified production |
 | Propulsion and fluid control | Aerojet Rocketdyne, Safran, QinetiQ, Busek, Moog and national suppliers | Engines, thrusters, valves and sustained production/test capacity |
 | Structures, mechanisms and thermal hardware | Primes, Beyond Gravity, Sener and specialist firms | Packaging, deployment, alignment and environmental control |
@@ -52,7 +52,7 @@ Hexcel and Toray illustrate the upstream materials industry supplying carbon-fib
 
 Environmental testing connects the expected mission to evidence about hardware. Thermal-vacuum, vibration, acoustic and electromagnetic work serve different objectives. Qualification addresses a design and its margin under a defined plan; acceptance addresses an actual flight article. Shared standards and procedures help, while the program retains responsibility for applicable environments and acceptance decisions. [@GEVS; @ISO19683; @NASA-SE]
 
-NASA's Neil Armstrong Test Facility in Ohio, historically Plum Brook Station, provides major environmental test infrastructure. ESA's European Space Research and Technology Centre (ESTEC) in the Netherlands combines engineering and test capabilities. Industrial laboratories add production and mission-specific facilities, while universities and specialized centers support radiation testing and other measurements. Facility size alone does not establish that an article has passed the required test. [@ARMSTRONGTEST; @ESTEC; @NASAEEE]
+NASA's Neil Armstrong Test Facility in Ohio, historically Plum Brook Station, provides major environmental test infrastructure. The European Space Agency's (ESA) European Space Research and Technology Centre (ESTEC) in the Netherlands combines engineering and test capabilities. Industrial laboratories add production and mission-specific facilities, while universities and specialized centers support radiation testing and other measurements. Facility size alone does not establish that an article has passed the required test. [@ARMSTRONGTEST; @ESTEC; @NASAEEE]
 
 The Aerospace Corporation operates a federally funded research and development center (FFRDC) supporting national-security space through technical expertise and assessment. It is an independent nonprofit organization, distinct from the government customer and the hardware prime. Its role illustrates why industrial capability includes independent analysis and accumulated mission knowledge as well as production lines. [@AEROSPACE]
 

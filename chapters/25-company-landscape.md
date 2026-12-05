@@ -12,12 +12,12 @@ A spacecraft prime integrates a mission system; a platform supplier sells an ada
 
 | Sector | Major and specialist names | Product or role to recognize |
 |---|---|---|
-| Launch and transport | SpaceX, ULA, Blue Origin, Rocket Lab, Firefly, ArianeGroup, Arianespace, Avio and Chinese providers | Vehicles, engines, launch services and onward delivery |
-| Spacecraft and mission integration | Lockheed Martin, Northrop Grumman, Boeing, Airbus, Thales Alenia Space, OHB, MDA Space and CAST | Platforms, complete spacecraft and specialized integration |
+| Launch and transport | SpaceX, United Launch Alliance (ULA), Blue Origin, Rocket Lab, Firefly, ArianeGroup, Arianespace, Avio and Chinese providers | Vehicles, engines, launch services and onward delivery |
+| Spacecraft and mission integration | Lockheed Martin, Northrop Grumman, Boeing, Airbus, Thales Alenia Space, OHB, MDA Space and the China Academy of Space Technology (CAST) | Platforms, complete spacecraft and specialized integration |
 | Equipment and payloads | L3Harris, RTX, BAE Systems, Teledyne, Leonardo, Safran and specialist suppliers | Sensors, electronics, propulsion, communications and mechanisms |
 | Communications operation | SpaceX, SES, Eutelsat, Viasat, Telesat, Iridium, Globalstar and national operators | Networks, capacity, connectivity and user services |
 | Observation and information | Planet, Vantor, BlackSky, ICEYE, Capella, Spire and HawkEye 360 | Measurements, imagery, monitoring and analytics |
-| Ground and software | KSAT, SSC Space, Viasat, GMV, Kratos and others | Contacts, control, flight dynamics, processing and network equipment |
+| Ground and software | Kongsberg Satellite Services (KSAT), SSC Space (historically Swedish Space Corporation), Viasat, GMV and Kratos | Contacts, control, flight dynamics, processing and network equipment |
 | Servicing, destinations and lunar services | SpaceLogistics, Astroscale, D-Orbit, Axiom, Vast, Intuitive Machines and others | Life extension, transport, stations and mission-specific delivery |
 
 Scale is sector-specific. A constellation producer's spacecraft count, a protected spacecraft prime's contract value, an operator's service revenue and a component supplier's installed base measure different contributions. Internal production for a company's own fleet should also be distinguished from sales to outside customers. [@S1; @SX; @S10; @S49]
@@ -28,7 +28,7 @@ SpaceX combines Falcon launch, spacecraft production, Dragon transport and Starl
 
 Blue Origin supplies BE-4 engines to United Launch Alliance (ULA) while providing its own New Glenn and New Shepard programs. ULA integrates a distinct vehicle and supplier chain for institutional and commercial missions. Rocket Lab combines Electron and Neutron work with components, spacecraft and mission services. Firefly Aerospace spans Alpha, medium-launch development, Elytra orbital vehicles and Blue Ghost lunar delivery. A company can consequently compete and supply partners in different parts of the same market. [@S17; @S18; @ELECTRON; @RKLBSPACE; @ALPHA; @ECLIPSE; @ELYTRA]
 
-Europe's ArianeGroup manufactures Ariane systems, Arianespace supplies launch services through its mission arrangements, and Avio is central to Vega. Japan's Mitsubishi Heavy Industries and India's NewSpace India Limited occupy different manufacturer and contracting roles in their national ecosystems. China's CASC academies, Expace, LandSpace, Galactic Energy, CAS Space and other firms combine different state, research and commercial lineages. Their ownership and customers need company-specific records rather than one undifferentiated commercial-space label. [@ARIANE6; @VEGAC; @H3VEH; @NSILLAUNCH; @CALT; @KZ; @LANDSPACE; @CASSPACE]
+Europe's ArianeGroup manufactures Ariane systems, Arianespace supplies launch services through its mission arrangements, and Avio is central to Vega. Japan's Mitsubishi Heavy Industries and India's NewSpace India Limited (NSIL) occupy different manufacturer and contracting roles in their national ecosystems. China Aerospace Science and Technology Corporation (CASC) academies, Expace, LandSpace, Galactic Energy, CAS Space and other firms combine different state, research and commercial lineages. Their ownership and customers need company-specific records rather than one undifferentiated commercial-space label. [@ARIANE6; @VEGAC; @H3VEH; @NSILLAUNCH; @CALT; @KZ; @LANDSPACE; @CASSPACE]
 
 ## 25.3 Spacecraft primes and platform manufacturers {#company-spacecraft}
 
@@ -42,7 +42,7 @@ Blue Canyon Technologies, York Space Systems, GomSpace and AAC Clyde Space illus
 
 ## 25.4 Communications operators and distribution {#company-connectivity}
 
-An operator's value includes spectrum and orbital access, spacecraft, ground networks, terminals, distribution and customer support. SES combines a geostationary Earth orbit (GEO) fleet with the O3b medium Earth orbit (MEO) lineage; its Intelsat acquisition expanded a separate historical operator portfolio. Eutelsat connects GEO operations with OneWeb's low Earth orbit (LEO) network. Viasat's portfolio includes Inmarsat, while Telesat's established services and Lightspeed development address another managed-connectivity market. Their industrial identities cannot be inferred from one satellite manufacturer. [@SES; @S26; @EUT; @VIA; @NEX; @TELS]
+An operator's value includes spectrum and orbital access, spacecraft, ground networks, terminals, distribution and customer support. SES takes its name from Société Européenne des Satellites (European Satellite Company). It combines a geostationary Earth orbit (GEO) fleet with the O3b medium Earth orbit (MEO) lineage; its Intelsat acquisition expanded a separate historical operator portfolio. Eutelsat connects GEO operations with OneWeb's low Earth orbit (LEO) network. Viasat's portfolio includes Inmarsat, while Telesat's established services and Lightspeed development address another managed-connectivity market. Their industrial identities cannot be inferred from one satellite manufacturer. [@SES; @S26; @EUT; @VIA; @NEX; @TELS]
 
 Iridium and Globalstar serve different mobile architectures and partner ecosystems. Hughes supplies ground-platform technology and services; AST SpaceMobile and SpaceX's Direct to Cell relationships connect satellite infrastructure with mobile-network operators and compatible phones. A terminal supplier, a mobile carrier, the satellite operator and the seller of the subscription may all be different parties. [@IR; @GLOB; @HUG; @AST; @CELL]
 
@@ -62,15 +62,15 @@ L3Harris supplies sensors, communications and propulsion, including Aerojet Rock
 
 Specialists can be important across competing primes. Safran and QinetiQ supply propulsion; Teledyne and Hamamatsu supply detector-related technologies; Sodern supplies star trackers; Redwire supplies structures and power-related products; Moog supplies mechanisms and fluid-control equipment. Their market significance may lie in a hard-to-replace process or qualified product rather than the largest direct contract. Chapter 26 develops the supplier and institution map. [@SAFRANEP; @T6; @TELEDYNE; @HAMAMATSU; @SODERN; @ROSA; @MOOGSPACE]
 
-Ground infrastructure has its own industry. KSAT and SSC Space supply access and services; GMV and Kratos supply mission and network software; Hughes, iDirect, Gilat and terminal firms connect operators to users. LeoLabs, COMSPOC, Slingshot Aerospace and Kayhan Space add tracking, analytics and operating tools. None of these roles automatically confers command authority over a customer's spacecraft. [@KSAT; @SSCSPACE; @GMVGROUND; @KRATOSGROUND; @HUG; @IDIRECT; @LEOLABS; @COMSPOC; @SLINGSHOT; @KAYHAN]
+Ground infrastructure has its own industry. KSAT and SSC Space supply access and services; GMV (from Grupo de Mecánica del Vuelo) and Kratos supply mission and network software; Hughes, iDirect, Gilat and terminal firms connect operators to users. LeoLabs, COMSPOC, Slingshot Aerospace and Kayhan Space add tracking, analytics and operating tools. None of these roles automatically confers command authority over a customer's spacecraft. [@KSAT; @SSCSPACE; @GMVGROUND; @KRATOSGROUND; @HUG; @IDIRECT; @LEOLABS; @COMSPOC; @SLINGSHOT; @KAYHAN]
 
 ## 25.7 Servicing, logistics, destinations and lunar services {#company-new-services}
 
-Northrop Grumman's SpaceLogistics business demonstrated mission life extension through MEV. Astroscale's missions investigate inspection and end-of-life functions. D-Orbit, Exotrail, Impulse Space, Momentus and Firefly's Elytra offer different orbital transport or hosted-service architectures. The product category should identify the achieved function: transport, inspection, capture, life extension and disposal are not synonyms. [@MEV; @ADRAS; @ELSAD; @OTVION; @SPACEVAN; @MIRA; @VIGORIDE; @ELYTRA]
+Northrop Grumman's SpaceLogistics business demonstrated mission life extension through the Mission Extension Vehicle (MEV). Astroscale's missions investigate inspection and end-of-life functions. D-Orbit, Exotrail, Impulse Space, Momentus and Firefly's Elytra offer different orbital transport or hosted-service architectures. The product category should identify the achieved function: transport, inspection, capture, life extension and disposal are not synonyms. [@MEV; @ADRAS; @ELSAD; @OTVION; @SPACEVAN; @MIRA; @VIGORIDE; @ELYTRA]
 
 Station and return businesses add different customers and infrastructure. Axiom Space, Starlab, Orbital Reef and Vast's Haven programs pursue orbital destinations; Varda and Space Forge pursue returnable manufacturing-related services. Crew transportation, habitation, research accommodation, production and material return are different purchases with different evidence of maturity. [@COMMERCIALLEO; @VAST; @VARDA; @SPACEFORGE]
 
-Intuitive Machines, Firefly and Japanese ispace connect commercial lunar delivery to public and other customers. SSTL's Lunar Pathfinder and ESA's Moonlight industrial team address communications/navigation infrastructure rather than surface delivery alone. A selected payload task, a successful landing, repeat service and an operating infrastructure network establish different industrial achievements. [@LUNARDELIVERY; @ISPACEJP; @S37; @NAVSURV61]
+Intuitive Machines, Firefly and Japanese ispace connect commercial lunar delivery to public and other customers. SSTL's Lunar Pathfinder and the European Space Agency's (ESA) Moonlight industrial team address communications/navigation infrastructure rather than surface delivery alone. A selected payload task, a successful landing, repeat service and an operating infrastructure network establish different industrial achievements. [@LUNARDELIVERY; @ISPACEJP; @S37; @NAVSURV61]
 
 ## 25.8 Country, ownership and useful company profiles {#company-profile-fields}
 
@@ -79,7 +79,7 @@ The country map below highlights distinctive industrial roles without implying t
 | Industrial setting | Representative companies | Roles to connect |
 |---|---|---|
 | United States | SpaceX, major defense/space primes and specialist networks | Integrated systems, commercial operations, components and national procurement |
-| China | CASC/CASIC-related industry, commercial launch and service firms | Academies, operators, local/public backing and commercial customers |
+| China | CASC, China Aerospace Science and Industry Corporation (CASIC), commercial launch and service firms | Academies, operators, local/public backing and commercial customers |
 | France/Germany/Italy and wider Europe | Airbus, Thales Alenia Space, OHB, Leonardo, Safran and suppliers | Multinational programs, national portfolios and global commercial sales |
 | Canada | MDA Space, Telesat and GHGSat | Robotics/manufacturing, communications and specialized observations |
 | Japan | Mitsubishi Electric, Mitsubishi Heavy Industries, NEC, ispace and Synspective | Spacecraft, launch, electronics, lunar services and observations. [@NECSPACE] |
