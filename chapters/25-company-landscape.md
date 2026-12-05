@@ -4,7 +4,7 @@
 
 The space industry spans launch and spacecraft manufacturing, components and instruments, network operation, ground infrastructure, information services and emerging transport and destinations. A company may perform several roles, while a familiar program can depend on many firms. The useful industrial question is what each entity supplies, who buys it and how its product connects to a mission or service. Headquarters, parent ownership, manufacturing location and operational control are separate facts.
 
-This chapter maps the major companies and selected specialists across those functions. It gives prominent participants room for concise profiles and connects smaller suppliers to recognizable products. The country labels describe the named business and its industrial setting, not a claim that every component or customer has that nationality. Corporate names follow the cited program records; historical credits and dated transactions are identified without treating this survey as a freshly verified ownership register. The edition cutoff remains December 1, 2026. [@S1; @NSSL; @S26; @S27]
+This chapter maps major companies and selected specialists across those functions, connecting their products to customers and missions. Country labels describe the named business's industrial setting; historical credits retain the relevant corporate name. The evidence cutoff is December 1, 2026. [@S1; @NSSL; @S26; @S27]
 
 ## 25.1 Reading the industrial map {#company-market-map}
 
@@ -20,7 +20,7 @@ A spacecraft prime integrates a mission system; a platform supplier sells an ada
 | Ground and software | Kongsberg Satellite Services (KSAT), SSC Space (historically Swedish Space Corporation), Viasat, GMV and Kratos | Contacts, control, flight dynamics, processing and network equipment |
 | Servicing, destinations and lunar services | SpaceLogistics, Astroscale, D-Orbit, Axiom, Vast, Intuitive Machines and others | Life extension, transport, stations and mission-specific delivery |
 
-Scale is sector-specific. A constellation producer's spacecraft count, a protected spacecraft prime's contract value, an operator's service revenue and a component supplier's installed base measure different contributions. Internal production for a company's own fleet should also be distinguished from sales to outside customers. [@S1; @SX; @S10; @S49]
+Scale is sector-specific: spacecraft production, contract value, service revenue and component installed base measure different contributions. Internal production for a company's own fleet also differs from sales to outside customers. [@S1; @SX; @S10; @S49]
 
 ## 25.2 Launch providers and integrated businesses {#company-launch}
 
@@ -85,7 +85,7 @@ The country map below highlights distinctive industrial roles without implying t
 | Japan | Mitsubishi Electric, Mitsubishi Heavy Industries, NEC, ispace and Synspective | Spacecraft, launch, electronics, lunar services and observations. [@NECSPACE] |
 | India | NSIL, Skyroot, Agnikul and Pixxel | Public commercial services and private transport or data businesses |
 
-For a briefing, identify the canonical company, aliases, country, parent relationship where established, product, role and customer. Then ask what has been contracted, delivered or operated, with a date and scope. Revenue, financing and backlog are separate quantities. A company profile should reveal the relationships that make it consequential, not become a stock ranking or an assumed live ownership chart. [@S1; @NASABUDGET; @S49]
+A useful company profile connects its name and aliases, country, established parent relationship, products, role and customers. Dated contracts, deliveries and operations establish its contribution; revenue, financing and backlog measure different aspects of the business. [@S1; @NASABUDGET; @S49]
 
 ## Summary
 
