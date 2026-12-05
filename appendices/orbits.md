@@ -159,6 +159,8 @@ National-security mission authority is independent of orbit class. A GEO communi
 
 China's program map includes complementary orbital regions: Fengyun uses polar and GEO families, BeiDou combines MEO and geosynchronous components, and Tiangong provides a LEO operating platform. Chapter 23 relates those geometries to public services, national infrastructure and institutional responsibilities. [@FENGYUN; @BDSORB; @CMSA]
 
+National missions also illustrate different observing regions: India's Aditya-L1 uses the Sun–Earth L1 environment for solar investigation, while Canadian radar observation and multinational station operations use different LEO geometries. Chapter 24 connects these mission choices to institutional and partner contributions. The L1 region is distinct from a GNSS L1 signal designation. [@ADITYA; @RCM; @ISS]
+
 ## Summary
 
 The most useful orbit description connects geometry to service. LEO provides proximity but usually requires many spacecraft for continuous coverage; MEO supports global navigation and a distinctive broadband market; GEO provides persistent regional views; highly elliptical trajectories extend dwell or scientific observing intervals. Polar and Sun-synchronous properties describe coverage and illumination, not separate altitude bands. Lunar, libration-point and solar trajectories require explicit reference frames and mission phases. Across all of them, distinguish the planned configuration, the spacecraft's current trajectory and the service actually available to users.

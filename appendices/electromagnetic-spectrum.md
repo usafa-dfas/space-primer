@@ -151,6 +151,8 @@ Protected communications, radar surveillance and infrared warning illustrate dif
 
 China's science portfolio also spans distinct measurements: DAMPE investigates high-energy particles, Insight-HXMT and Einstein Probe observe X-rays, and SVOM combines bands for transient astronomy. A particle measurement is not simply another electromagnetic imaging channel. Chapter 23 maps the scientific programs and their partnerships. [@CASMISSIONS; @EINSTEIN; @SVOM]
 
+International program strengths span radar observation (RADARSAT, COSMO-SkyMed and SAOCOM), X-ray astronomy (XRISM and XPoSat) and multi-band missions. Their partner workshare and delivered measurements, rather than a common spectral label, explain the contribution. Chapter 24 supplies the national and international program map. [@RCM; @COSMO; @CONAE; @XRISM; @XPOSAT]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.

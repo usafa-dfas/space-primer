@@ -2657,5 +2657,140 @@
     "title": "中国载人航天工程办公室 · 载人航天与任务信息（中文）",
     "url": "https://www.cmse.gov.cn/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESAABOUT": {
+    "title": "ESA · Agency purpose membership and programs",
+    "url": "https://www.esa.int/About_Us",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESAFUNDING": {
+    "title": "ESA · Funding and program participation",
+    "url": "https://www.esa.int/About_Us/Corporate_news/Funding",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DLRPROGRAMS": {
+    "title": "DLR · Research and German space-agency roles",
+    "url": "https://www.dlr.de/en",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TANDEMX": {
+    "title": "DLR · TanDEM-X mission",
+    "url": "https://www.dlr.de/en/research-and-transfer/projects-and-missions/tandem-x",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ASIPROGRAMS": {
+    "title": "Italian Space Agency · National and international programs",
+    "url": "https://www.asi.it/en/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "UKSAGOV": {
+    "title": "UK government · UK Space Agency program and organizational records",
+    "url": "https://www.gov.uk/government/organisations/uk-space-agency",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RUSSIAPROGRAMS": {
+    "title": "Roscosmos · Science exploration and national program records",
+    "url": "https://www.roscosmos.ru/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ADITYA": {
+    "title": "ISRO · Aditya-L1 solar mission",
+    "url": "https://www.isro.gov.in/Aditya_L1.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ASTROSAT": {
+    "title": "ISRO · AstroSat astronomy mission",
+    "url": "https://www.isro.gov.in/AstroSat.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "XPOSAT": {
+    "title": "ISRO · X-ray Polarimeter Satellite",
+    "url": "https://www.isro.gov.in/XPoSat.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "JAXAPROGRAMS": {
+    "title": "JAXA · Project portfolio",
+    "url": "https://global.jaxa.jp/projects/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SLIM": {
+    "title": "JAXA · Smart Lander for Investigating Moon",
+    "url": "https://global.jaxa.jp/projects/sas/slim/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "XRISM": {
+    "title": "JAXA · X-Ray Imaging and Spectroscopy Mission",
+    "url": "https://global.jaxa.jp/projects/sas/xrism/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CANADARM3": {
+    "title": "Canadian Space Agency · Canadarm3",
+    "url": "https://www.asc-csa.gc.ca/eng/canadarm3/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "RCM": {
+    "title": "Canadian Space Agency · RADARSAT Constellation Mission",
+    "url": "https://www.asc-csa.gc.ca/eng/satellites/radarsat/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "KASAINT": {
+    "title": "Korea AeroSpace Administration · National programs",
+    "url": "https://www.kasa.go.kr/eng/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DANURI": {
+    "title": "KARI · Danuri lunar mission and science programs",
+    "url": "https://www.kari.re.kr/eng/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MBRSC": {
+    "title": "Mohammed Bin Rashid Space Centre · Programs and mission roles",
+    "url": "https://www.mbrsc.ae/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HOPE": {
+    "title": "Emirates Mars Mission · Hope science and mission",
+    "url": "https://www.emiratesmarsmission.ae/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AEB": {
+    "title": "Brazilian Space Agency · Programs and responsibilities",
+    "url": "https://www.gov.br/aeb/en",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "INPECBERS": {
+    "title": "INPE · China–Brazil Earth Resources Satellite program",
+    "url": "https://www.cbers.inpe.br/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CONAE": {
+    "title": "Argentina CONAE · Space programs and SAOCOM",
+    "url": "https://www.argentina.gob.ar/ciencia/conae",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SANSA": {
+    "title": "South African National Space Agency · Programs and services",
+    "url": "https://www.sansa.org.za/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AUSSPACE": {
+    "title": "Australian Space Agency · Programs and national role",
+    "url": "https://www.space.gov.au/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "WMO": {
+    "title": "World Meteorological Organization · International weather cooperation",
+    "url": "https://wmo.int/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CEOS": {
+    "title": "Committee on Earth Observation Satellites · Agency coordination",
+    "url": "https://ceos.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "UNOOSA": {
+    "title": "United Nations Office for Outer Space Affairs · Responsibilities and programs",
+    "url": "https://www.unoosa.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

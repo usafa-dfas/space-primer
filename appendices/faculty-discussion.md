@@ -178,6 +178,12 @@ Chapter 23 maps CNSA, CMSA, industrial academies, research institutions and serv
 
 Compare a completed sample return, an instrument partnership and an infrastructure initiative using Chang’e-6, SVOM and ILRS. What evidence distinguishes their scientific achievements, partner workshare and future commitments? [@S31; @SVOM; @S32]
 
+## Other national programs and international contributions {#discussion-international-programs}
+
+Chapter 24 separates ESA, EU institutions, national agencies, operators and industry. Trace Galileo, an EUMETSAT weather product and a national defense satellite through those roles. Then compare Canada's robotics, Japan's exploration and India's observation services as capabilities rather than as one-dimensional budget rankings. [@S47; @METOP; @CAN; @JAXAPROGRAMS; @ISROEO]
+
+For NISAR, BepiColombo, CBERS and an international station, identify the hardware, operating, data-access and funding commitments. What evidence distinguishes a partnership announcement from funded work and accepted service? [@S46; @BEPICOLOMBO; @INPECBERS; @ISS]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
