@@ -146,6 +146,12 @@ Chapter 18 separates spacecraft authority, antenna access, processing, terrestri
 
 For a public observation archive and a cloud-connected ground service, distinguish the observation, processing level, delivery time and right to use the result. What evidence would establish that an antenna map or software platform is an accepted operational service for the particular mission? [@EARTHDATA; @CDSE; @AWSGROUND]
 
+## Constellation architecture and population claims {#discussion-constellations}
+
+Chapter 19 compares the service objective behind different fleets. Why are 24 navigation slots, 66 Iridium operating positions and a 648-spacecraft OneWeb design different kinds of architectural quantities? Which additional facts establish the receiver signals, communications capacity or customer access actually available? [@GPSORB; @IR; @ONEWEBORB]
+
+For a new network, trace proposed design, authorization, contracted spacecraft, launches, commissioning and operational service. Then compare optical revisit, radar collection, weather sounding and military data transport: what delivered measure would be meaningful for each? [@S6; @PLANETW; @ICEYE; @METOP]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
