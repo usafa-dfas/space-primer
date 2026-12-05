@@ -157,6 +157,8 @@ Commercial information businesses also differ by observable. GHGSat's greenhouse
 
 Detector, optical and antenna suppliers contribute different elements of a spectral measurement. A Teledyne infrared array, a Hamamatsu detector, a Leonardo instrument contribution and a photonic component do not establish the same complete capability. Chapter 26 connects those equipment roles to integration, calibration and verification. [@TELEDYNE; @HAMAMATSU; @LEONARDOSPACE; @GANDH]
 
+Crewed destinations use radio links for command, voice, video and research data while also managing crew exposure to energetic particles and ionizing radiation. These are different uses of the word radiation: solar and trapped charged particles are not electromagnetic frequency bands. Station shielding and medical exposure management cannot be inferred from the frequency of its communications link. Chapter 27 supplies the habitation, life-support and research context. [@ISS; @HUMANRESEARCH]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.

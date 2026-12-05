@@ -2972,5 +2972,110 @@
     "title": "U.S. Department of Commerce · Export Administration Regulations",
     "url": "https://www.bis.gov/regulations",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISSELEMENTS": {
+    "title": "NASA · International Space Station elements and facilities",
+    "url": "https://www.nasa.gov/international-space-station/space-station-overview/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISSRESEARCH": {
+    "title": "NASA · International Space Station research and technology",
+    "url": "https://www.nasa.gov/international-space-station/space-station-research-and-technology/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISSNATLAB": {
+    "title": "ISS National Laboratory · Research access and management",
+    "url": "https://issnationallab.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ISSTRANSITION": {
+    "title": "NASA · International Space Station transition and deorbit planning",
+    "url": "https://www.nasa.gov/international-space-station/space-station-transition/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACESUITS": {
+    "title": "NASA · Spacesuits and human exploration equipment",
+    "url": "https://www.nasa.gov/humans-in-space/spacesuits/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AXEMU": {
+    "title": "Axiom Space · Axiom Extravehicular Mobility Unit spacesuit",
+    "url": "https://www.axiomspace.com/axiom-suit",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AXIOMSTATION": {
+    "title": "Axiom Space · Axiom Station and private astronaut missions",
+    "url": "https://www.axiomspace.com/axiom-station",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "STARLAB": {
+    "title": "Starlab Space · Commercial station architecture and partners",
+    "url": "https://www.starlab-space.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ORBITALREEF": {
+    "title": "Blue Origin · Orbital Reef commercial destination",
+    "url": "https://www.blueorigin.com/orbital-reef",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CREWDRAGON": {
+    "title": "SpaceX · Dragon crew and cargo spacecraft",
+    "url": "https://www.spacex.com/vehicles/dragon/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "STARLINER": {
+    "title": "Boeing · CST-100 Starliner spacecraft",
+    "url": "https://www.boeing.com/space/starliner",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CYGNUS": {
+    "title": "Northrop Grumman · Cygnus cargo delivery spacecraft",
+    "url": "https://www.northropgrumman.com/space/cygnus-spacecraft",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DREAMCHASER": {
+    "title": "Sierra Space · Dream Chaser spaceplane",
+    "url": "https://www.sierraspace.com/dream-chaser-spaceplane/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HTV": {
+    "title": "JAXA · H-II Transfer Vehicle cargo missions",
+    "url": "https://global.jaxa.jp/projects/rockets/htv/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TIANGONGARCH": {
+    "title": "China Manned Space Agency · Space station mission architecture and facilities",
+    "url": "https://en.cmse.gov.cn/missions/space_station/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESAISS": {
+    "title": "ESA · European contributions to the International Space Station",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "JAXAKIBO": {
+    "title": "JAXA · Kibo Japanese Experiment Module",
+    "url": "https://humans-in-space.jaxa.jp/en/kibo/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CSAROBOTICS": {
+    "title": "Canadian Space Agency · Canadarm2, Dextre and station robotics",
+    "url": "https://www.asc-csa.gc.ca/eng/iss/robotics/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HUMANRESEARCH": {
+    "title": "NASA · Human Research Program",
+    "url": "https://www.nasa.gov/hrp/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GATEWAYHAB": {
+    "title": "ESA · Lunar I-Hab and Gateway habitation contributions",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Gateway",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "VIRGINGALACTIC": {
+    "title": "Virgin Galactic · Suborbital spaceflight services and vehicle development",
+    "url": "https://www.virgingalactic.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

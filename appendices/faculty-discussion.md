@@ -196,6 +196,12 @@ Chapter 26 connects a flight product to qualified materials, manufacturing, test
 
 Distinguish a customer order, equity funding, a loan, an insurance policy and technical assurance. What does each provide to a growing supplier, and which mission risks remain with the operator or public customer? [@SPACECAPITAL; @EIBSPACE; @LLOYDS; @AEROSPACE]
 
+## Human spaceflight and orbital destinations {#discussion-human-destinations}
+
+Chapter 27 connects stations to crew transport, cargo, return, maintenance and research access. Compare an investigation needing a returned biological specimen, an external exposure payload and a private astronaut visit. Which destination facilities, transport services and operating approvals does each require? Cargo upmass, return mass and crew accommodation measure different capabilities. [@ISSRESEARCH; @CREWDRAGON; @TIANGONGARCH]
+
+For the ISS transition, identify the demonstrated service a commercial destination would replace. How do launch, crew occupation, research acceptance and sustained customer access differ? Compare a station-development agreement with an order for recurring laboratory service. [@ISSTRANSITION; @COMMERCIALLEO; @ISSNATLAB]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
