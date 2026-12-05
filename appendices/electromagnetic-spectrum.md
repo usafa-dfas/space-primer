@@ -145,6 +145,8 @@ Constellations reuse and coordinate spectrum across beams, spacecraft and terres
 
 Propagation disturbances, interference and cybersecurity failures are different operational problems. Space weather can affect radio paths and navigation measurements; link-security protocols address specified data protections rather than eliminating radio interference. Chapter 20 places forecasts, diagnostics and recovery within the operator’s mission authority. [@SWPC; @GPSAPP; @NISTSPACE; @CCSDSPUB]
 
+Civil program comparisons should identify the measured quantity as well as the agency. Landsat's reflected and thermal channels, NISAR's L/S radar and Webb's infrared instruments serve different scientific and public-service objectives. Chapter 21 maps those capabilities to the national portfolio and its partners. [@LAND; @S46; @WEBBM]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.

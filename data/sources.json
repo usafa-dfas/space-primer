@@ -2527,5 +2527,55 @@
     "title": "CISA · Critical infrastructure security and resilience",
     "url": "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASAORG": {
+    "title": "NASA · Organization and leadership",
+    "url": "https://www.nasa.gov/organization/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASACENTERS": {
+    "title": "NASA · Centers and facilities",
+    "url": "https://www.nasa.gov/centers-and-facilities/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASASCIENCE": {
+    "title": "NASA · Science programs and missions",
+    "url": "https://science.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASATECH": {
+    "title": "NASA · Space technology programs",
+    "url": "https://www.nasa.gov/space-technology-mission-directorate/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASABUDGET": {
+    "title": "NASA · Budgets plans and reports, including historical enacted funding",
+    "url": "https://www.nasa.gov/budgets-plans-and-reports/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NOAANESDIS": {
+    "title": "NOAA · National Environmental Satellite Data and Information Service",
+    "url": "https://www.nesdis.noaa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NOAABUDGET": {
+    "title": "NOAA · Budget office and public budget documents",
+    "url": "https://www.noaa.gov/organization/budget-finance-performance/budget-office",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "USGSLAND": {
+    "title": "USGS · Landsat missions and responsibilities",
+    "url": "https://www.usgs.gov/landsat-missions",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NSFSPACE": {
+    "title": "National Science Foundation · Astronomical and geospace research",
+    "url": "https://www.nsf.gov/funding/initiatives/astronomy-astrophysics",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NOAACOMMERCIAL": {
+    "title": "NOAA · Commercial data program",
+    "url": "https://www.nesdis.noaa.gov/commercial-data-program",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

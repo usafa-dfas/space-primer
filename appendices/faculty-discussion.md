@@ -160,6 +160,12 @@ Chapter 20 follows a mission through commissioning, service, anomalies and retir
 
 For conjunctions and space weather, separate observations, forecasts, assessment, coordination and command authority. What information would establish that a warning applies to the mission, and what remains the operator's decision? Then trace replenishment and disposal evidence rather than treating a retirement announcement as the final outcome. [@NASACARA; @TRACSS; @SWPC; @ESAENV]
 
+## U.S. civil and scientific programs {#discussion-us-civil}
+
+Chapter 21 maps national portfolios to institutions and funding. Trace NASA's development role and NOAA's or USGS's operating role in weather and land observation. For Webb, NISAR and SWOT, identify which partner supplies an instrument, spacecraft capability, operations or scientific access. [@GOES; @USGSLAND; @WEBBM; @S46; @SWOT]
+
+Compare an agency appropriation, a multiyear mission cost and a service-contract award. Which fiscal year and scope would make each number meaningful? What evidence distinguishes mission selection, first data and sustained public service? [@NASABUDGET; @NOAABUDGET]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
