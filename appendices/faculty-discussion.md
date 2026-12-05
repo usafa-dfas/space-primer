@@ -166,6 +166,12 @@ Chapter 21 maps national portfolios to institutions and funding. Trace NASA's de
 
 Compare an agency appropriation, a multiyear mission cost and a service-contract award. Which fiscal year and scope would make each number meaningful? What evidence distinguishes mission selection, first data and sustained public service? [@NASABUDGET; @NOAABUDGET]
 
+## U.S. national-security institutions and programs {#discussion-us-security}
+
+Chapter 22 connects the service, combatant command, acquisition organizations and intelligence agencies. Trace a requirement through procurement, force preparation, accepted service and operational employment. Which public issuer supports each responsibility, and which facts remain assessments or unavailable? [@USSFORG; @SPC; @CFC; @NRO; @NGA]
+
+Compare WGS partner participation, NATO capacity access and U.S. payloads on Norwegian spacecraft. What authority, equipment and priority agreements turn each relationship into usable allied capability? [@WGSP; @NATO; @EPS]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

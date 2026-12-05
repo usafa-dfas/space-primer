@@ -155,6 +155,8 @@ Operational orbit records also change with drag, maneuvers and aging. A conjunct
 
 U.S. civil portfolios use different regions for different public purposes: Landsat's Sun-synchronous sampling supports a land record, GOES uses persistent GEO views, and Webb's Sun–Earth L2 environment supports infrared astronomy. Chapter 21 connects these geometries to sponsors, operators and international contributions. [@LAND; @GOES; @WEBBM]
 
+National-security mission authority is independent of orbit class. A GEO communications satellite, a highly elliptical hosted payload and a proliferated LEO tracking architecture have different owners, users and operating chains. Chapter 22 maps those institutions; orbital placement alone does not identify operational command or classified performance. [@WGS; @EPS; @S6; @DIA]
+
 ## Summary
 
 The most useful orbit description connects geometry to service. LEO provides proximity but usually requires many spacecraft for continuous coverage; MEO supports global navigation and a distinctive broadband market; GEO provides persistent regional views; highly elliptical trajectories extend dwell or scientific observing intervals. Polar and Sun-synchronous properties describe coverage and illumination, not separate altitude bands. Lunar, libration-point and solar trajectories require explicit reference frames and mission phases. Across all of them, distinguish the planned configuration, the spacecraft's current trajectory and the service actually available to users.

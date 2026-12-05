@@ -2577,5 +2577,25 @@
     "title": "NOAA · Commercial data program",
     "url": "https://www.nesdis.noaa.gov/commercial-data-program",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "USSFORG": {
+    "title": "U.S. Space Force · Service mission and organization",
+    "url": "https://www.spaceforce.mil/About-Us/About-Space-Force/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DIUSPACE": {
+    "title": "Defense Innovation Unit · Mission and commercial technology adoption",
+    "url": "https://www.diu.mil/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACEWERX": {
+    "title": "AFWERX · SpaceWERX innovation activities",
+    "url": "https://afwerx.com/spacewerx/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DAFBUDGET": {
+    "title": "Department of the Air Force · Public budget documents",
+    "url": "https://www.saffm.hq.af.mil/FM-resources/Budget/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }
