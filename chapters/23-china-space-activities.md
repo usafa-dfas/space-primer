@@ -68,7 +68,7 @@ Queqiao relays enable communication where direct Earth visibility is unavailable
 
 The International Lunar Research Station (ILRS) initiative connects China, Russia and other partners through stated exploration and infrastructure ambitions. Participation agreements, payload contributions, funded hardware and accepted services are different commitments. The dedicated cislunar part develops the governance and infrastructure questions in depth. [@S32]
 
-Tianwen-1 combined Mars orbiter, lander and Zhurong rover, demonstrating different forms of investigation within one mission. Tianwen-2 extends the planetary portfolio toward small-body sampling and subsequent exploration; its mission record should identify cruise, encounters and return separately. Announced later planetary and Mars-sample-return objectives belong to roadmaps with their own approval and development evidence. [@S30; @TIANWEN]
+Tianwen-1 combined Mars orbiter, lander and Zhurong rover, demonstrating different forms of investigation within one mission. Tianwen-2 extends the planetary portfolio toward sample return from the near-Earth asteroid Kamoʻoalewa and subsequent small-body exploration; its mission record should identify cruise, encounters and return separately. Announced later planetary and Mars-sample-return objectives belong to roadmaps with their own approval and development evidence. [@S30; @TIANWEN]
 
 ## 23.7 Science missions and international cooperation {#china-program-science}
 

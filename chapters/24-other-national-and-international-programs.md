@@ -8,7 +8,7 @@ This chapter maps the principal institutions and recognizable missions outside t
 
 ## 24.1 Europe: ESA, the EU and operating organizations {#international-europe}
 
-The European Space Agency (ESA) is an intergovernmental organization with membership and responsibilities different from the European Union (EU). The European Commission sponsors EU programs; the EU Agency for the Space Programme (EUSPA) manages specified services and operating responsibilities. ESA supplies technical and development roles through its own programs and agreements with others. The United Kingdom, Norway and Switzerland illustrate why European capability cannot be mapped solely through EU membership. [@ESAABOUT; @S47]
+The European Space Agency (ESA) is an intergovernmental organization with membership and responsibilities different from the European Union (EU). The European Commission sponsors EU programs; the EU Agency for the Space Programme (EUSPA) manages specified services and operating responsibilities. ESA supplies technical and development roles through its own programs and agreements with others. The United Kingdom (UK), Norway and Switzerland illustrate why European capability cannot be mapped solely through EU membership. [@ESAABOUT; @S47]
 
 Galileo is EU-owned navigation infrastructure with service governance, technical development, industry spacecraft delivery and ground operations distributed across institutions. Copernicus combines dedicated Sentinel missions, contributing observations and thematic services. IRIS² is the EU secure-connectivity initiative implemented through a concession and industrial relationships. EU GOVSATCOM addresses access to governmental communications capacity; it is different from assuming every participating satellite is owned by the EU. [@S47; @COPERNICUS; @EU26; @POOL]
 
@@ -69,7 +69,7 @@ The examples below broaden the survey by function: lunar science, planetary atmo
 | Country or setting | Principal institutions and programs | Capability and relationship |
 |---|---|---|
 | South Korea | KASA, KARI, Nuri, Danuri and KPS | National launch and lunar science, with regional navigation development |
-| United Arab Emirates | MBRSC and the Emirates Mars Mission / Hope | Planetary atmospheric science and international instrument/mission cooperation |
+| United Arab Emirates (UAE) | MBRSC and the Emirates Mars Mission / Hope | Planetary atmospheric science and international instrument/mission cooperation |
 | Brazil | AEB, INPE and CBERS | Public Earth observation and a longstanding China–Brazil program |
 | Argentina | CONAE and SAOCOM | Radar observation, applications and international measurement cooperation |
 | South Africa and Africa-wide institutions | SANSA and AfSA | National services and research plus regional coordination and capacity |

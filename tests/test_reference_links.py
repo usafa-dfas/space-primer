@@ -37,7 +37,8 @@ class ReferenceLinks(unittest.TestCase):
         for label, section in [('LEO', 'leo'), ('low Earth orbits', 'leo'),
                                ('MEO', 'meo'), ('medium Earth orbits', 'meo'),
                                ('GEO', 'geo'), ('Geostationary', 'geo'),
-                               ('Sun-synchronous', 'sso'), ('HEO', 'heo')]:
+                               ('Sun-synchronous', 'sso'), ('HEO', 'heo'),
+                               ('Sun–Earth L1', 'lagrange'), ('Sun–Earth L2', 'lagrange')]:
             self.assertEqual(self.target(label), f'orbits.html#orbit-{section}')
             self.assertEqual(self.target(label, False), f'#orbit-{section}')
         self.assertEqual(self.target('Amazon Leo'), 'name-index.html#term-amazon-leo')
@@ -70,6 +71,13 @@ class ReferenceLinks(unittest.TestCase):
         self.assertEqual(self.target('Space Systems Command'),
                          'name-index.html#term-space-systems-command')
         self.assertEqual(self.target('SSC'), 'name-index.html#senses-term-ssc')
+
+    def test_cso_service_chief_and_french_program_are_distinct(self):
+        self.assertEqual(self.target('Chief of Space Operations'),
+                         'name-index.html#term-chief-of-space-operations')
+        self.assertEqual(self.target('Composante Spatiale Optique'),
+                         'name-index.html#term-composante-spatiale-optique')
+        self.assertEqual(self.target('CSO'), 'name-index.html#senses-term-cso')
 
     def test_index_has_one_reference_definition_per_concept(self):
         pages = {p: text.splitlines() for p, text in primer.read_manuscript()}
