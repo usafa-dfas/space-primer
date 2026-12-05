@@ -202,6 +202,12 @@ Chapter 27 connects stations to crew transport, cargo, return, maintenance and r
 
 For the ISS transition, identify the demonstrated service a commercial destination would replace. How do launch, crew occupation, research acceptance and sustained customer access differ? Compare a station-development agreement with an order for recurring laboratory service. [@ISSTRANSITION; @COMMERCIALLEO; @ISSNATLAB]
 
+## Planetary exploration and scientific evidence {#discussion-science-evidence}
+
+Chapter 28 compares imaging, spectra, in-situ measurements and returned samples. Trace a Europa Clipper flyby measurement, a TESS transit candidate and an OSIRIS-REx laboratory analysis from instrument or sample to a scientific claim. Which calibration, context and follow-up evidence are needed? Habitability, an organic molecule and a life detection are different conclusions. [@CLIPPER; @TESS; @OSIRISREX; @ASTROBIOLOGY]
+
+Compare a cached Martian sample with material already returned and curated on Earth. Distinguish planetary protection from chemical cleanliness and from orbital-debris mitigation. Then follow an observation through PDS or MAST, noting the time, instrument mode, processing version and publication that make the result reproducible. [@MSR; @CURATION; @PLANETPROTECT; @PDS; @MAST]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

@@ -3077,5 +3077,155 @@
     "title": "Virgin Galactic · Suborbital spaceflight services and vehicle development",
     "url": "https://www.virgingalactic.com/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TESS": {
+    "title": "NASA · Transiting Exoplanet Survey Satellite",
+    "url": "https://science.nasa.gov/mission/tess/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GAIA": {
+    "title": "ESA · Gaia astrometry mission and archive",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CHEOPS": {
+    "title": "ESA · Characterising Exoplanet Satellite",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Cheops",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PLATO": {
+    "title": "ESA · PLATO exoplanet survey mission",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Plato",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LISA": {
+    "title": "ESA · Laser Interferometer Space Antenna",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/LISA",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "XMM": {
+    "title": "ESA · XMM-Newton X-ray observatory",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/XMM-Newton",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "IXPE": {
+    "title": "NASA · Imaging X-ray Polarimetry Explorer",
+    "url": "https://science.nasa.gov/mission/ixpe/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MRO": {
+    "title": "NASA · Mars Reconnaissance Orbiter",
+    "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MAVEN": {
+    "title": "NASA · Mars Atmosphere and Volatile Evolution mission",
+    "url": "https://science.nasa.gov/mission/maven/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MARSRELAY": {
+    "title": "NASA · Mars relay network and mission communications",
+    "url": "https://mars.nasa.gov/mars-relay-network/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ROSALIND": {
+    "title": "ESA · Rosalind Franklin rover and ExoMars mission",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/Rosalind_Franklin_rover",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AKATSUKI": {
+    "title": "JAXA · Venus Climate Orbiter Akatsuki",
+    "url": "https://global.jaxa.jp/projects/sas/planet_c/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DRAGONFLY": {
+    "title": "NASA · Dragonfly Titan mission",
+    "url": "https://science.nasa.gov/mission/dragonfly/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CASSINI": {
+    "title": "NASA · Cassini–Huygens Saturn mission",
+    "url": "https://science.nasa.gov/mission/cassini/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LUCY": {
+    "title": "NASA · Lucy asteroid mission",
+    "url": "https://science.nasa.gov/mission/lucy/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PSYCHE": {
+    "title": "NASA · Psyche asteroid mission",
+    "url": "https://science.nasa.gov/mission/psyche/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "APEX": {
+    "title": "NASA · OSIRIS-APEX extended asteroid mission",
+    "url": "https://science.nasa.gov/mission/osiris-apex/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NEOSURVEYOR": {
+    "title": "NASA · Near-Earth Object Surveyor",
+    "url": "https://science.nasa.gov/mission/neo-surveyor/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MSR": {
+    "title": "NASA · Mars Sample Return program concepts",
+    "url": "https://science.nasa.gov/mission/mars-sample-return/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PDS": {
+    "title": "NASA · Planetary Data System archive",
+    "url": "https://pds.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MAST": {
+    "title": "Space Telescope Science Institute · Mikulski Archive for Space Telescopes",
+    "url": "https://archive.stsci.edu/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HEASARC": {
+    "title": "NASA · High Energy Astrophysics Science Archive Research Center",
+    "url": "https://heasarc.gsfc.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESASKY": {
+    "title": "ESA · ESASky multi-mission astronomy data access",
+    "url": "https://sky.esa.int/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "DARTS": {
+    "title": "JAXA/ISAS · Data Archives and Transmission System",
+    "url": "https://darts.isas.jaxa.jp/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "PLANETPROTECT": {
+    "title": "NASA · Office of Planetary Protection",
+    "url": "https://sma.nasa.gov/sma-disciplines/planetary-protection",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "COSPARPP": {
+    "title": "Committee on Space Research · Planetary protection policy",
+    "url": "https://cosparhq.cnes.fr/scientific-structure/panel-on-planetary-protection-ppp/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CURATION": {
+    "title": "NASA Johnson Space Center · Astromaterials acquisition and curation",
+    "url": "https://curator.jsc.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "OSIRISSAMPLE": {
+    "title": "NASA · Final OSIRIS-REx sample mass, February 15, 2024",
+    "url": "https://www.nasa.gov/missions/osiris-rex/nasas-osiris-rex-mission-returns-more-than-double-its-goal-of-asteroid-samples/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HAYASAMPLE": {
+    "title": "JAXA · Hayabusa2 returned asteroid sample, December 2020",
+    "url": "https://global.jaxa.jp/press/2020/12/20201218-1_e.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ASTROBIOLOGY": {
+    "title": "NASA · Astrobiology science and habitability",
+    "url": "https://astrobiology.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

@@ -22,13 +22,15 @@ Public agencies remain the principal sponsors of large science and exploration p
 
 The measure of significance differs by portfolio. Aperture and wavelength coverage matter to an observatory; geographic and subsurface access matter to a planetary mission; sample context matters to laboratory analysis; and transport and maintenance matter to a station. Scientific output also depends on calibration, data processing, archives and investigator access. These supporting infrastructures are part of the mission’s enduring value. [@WEBBCAL; @GENELAB; @MARSROVER]
 
+Detailed destination and vehicle profiles are in [Chapter 27](27-human-spaceflight-and-orbital-destinations.md#human-service-chain); mission specifications, the broader science portfolio and archive access are in [Chapter 28](28-planetary-exploration-and-space-science.md#science-mission-map). This chapter connects the scientific and human-spaceflight purposes across those portfolios.
+
 ## 9.2 Astronomy: complementary observatories {#observatories-and-probes}
 
 ### Hubble and Webb
 
-The Hubble Space Telescope is a 2.4-metre observatory in Earth orbit with ultraviolet, visible and near-infrared capabilities. Its long observing record and history of servicing established a major shared astronomical resource. The significance is both scientific and operational: precise instruments, sustained calibration, investigator access and a large archive allow observations to be reused for questions beyond the original observing program. [@HUBBLE]
+The Hubble Space Telescope is an Earth-orbiting observatory with ultraviolet, visible and near-infrared capabilities. Its long observing record and history of servicing established a major shared astronomical resource. The significance is both scientific and operational: precise instruments, sustained calibration, investigator access and a large archive allow observations to be reused for questions beyond the original observing program. [@HUBBLE]
 
-The James Webb Space Telescope (JWST) is a NASA–ESA–Canadian Space Agency infrared observatory with a 6.5-metre primary mirror. It operates around Sun–Earth L2, roughly 1.5 million km from Earth. Its instruments support studies of early galaxies, star and planet formation, and exoplanet atmospheres. Its thermal and observing architecture enables measurements that differ from Hubble’s rather than making the older observatory’s entire wavelength portfolio redundant. [@WEBBM]
+The James Webb Space Telescope (JWST) is a NASA–ESA–Canadian Space Agency infrared observatory operating around Sun–Earth L2. Its instruments support studies of early galaxies, star and planet formation, and exoplanet atmospheres. Its thermal and observing architecture enables measurements that differ from Hubble’s rather than making the older observatory’s entire wavelength portfolio redundant. [@WEBBM]
 
 The Space Telescope Science Institute supports the research community through operations-related services, calibration and data processing. Webb observations become useful scientific products through this pipeline, with investigators selecting observations and interpreting the results. A published image is therefore one visible output of a much larger measurement and research infrastructure. [@WEBBCAL]
 
@@ -36,12 +38,12 @@ The Space Telescope Science Institute supports the research community through op
 
 Chandra observes X-rays from hot gas, stellar remnants and energetic environments around compact objects. Fermi surveys gamma-ray phenomena, including variable and transient sources. Their measurements complement optical and infrared observations because different physical processes dominate at different wavelengths. Space platforms are essential for much of this work because Earth’s atmosphere blocks the relevant radiation. [@CHANDRA; @FERMI]
 
-ESA’s Euclid uses a 1.2-metre telescope near Sun–Earth L2 for wide-area visible and near-infrared observations investigating cosmic structure and expansion. NASA’s developing Nancy Grace Roman Space Telescope uses a 2.4-metre primary mirror and emphasizes wide-field infrared survey capability and related investigations. Its planned L2 observing environment and wide field support a different scientific use of a Hubble-sized aperture. A wide-field survey observatory and a highly sensitive targeted observatory can address related science through different observing strategies. Survey breadth, repeat observations and instrument capability should therefore be considered alongside mirror size. [@EUCLID; @ROMAN]
+ESA’s Euclid uses a telescope near Sun–Earth L2 for wide-area visible and near-infrared observations investigating cosmic structure and expansion. NASA’s developing Nancy Grace Roman Space Telescope emphasizes wide-field infrared survey capability and related investigations. Its planned L2 observing environment and wide field support a different scientific use of a large space telescope. A wide-field survey observatory and a highly sensitive targeted observatory can address related science through different observing strategies. Survey breadth, repeat observations and instrument capability should therefore be considered alongside mirror size. [@EUCLID; @ROMAN]
 
 | Observatory | Spectral or observing emphasis | Why it is significant |
 |---|---|---|
-| Hubble | Ultraviolet, visible and near-infrared; 2.4-metre aperture | Long, versatile astronomical record and complementary access to shorter wavelengths. |
-| Webb | Infrared imaging and spectroscopy; 6.5-metre aperture | Sensitive investigation of distant galaxies, formation environments and planetary atmospheres. |
+| Hubble | Ultraviolet, visible and near-infrared | Long, versatile astronomical record and complementary access to shorter wavelengths. |
+| Webb | Infrared imaging and spectroscopy | Sensitive investigation of distant galaxies, formation environments and planetary atmospheres. |
 | Chandra | X-rays | High-energy astrophysics and hot-gas structure. |
 | Fermi | Gamma rays | Energetic sources and transients across the sky. |
 | Euclid | Wide-area optical and near-infrared survey | Statistical investigation of cosmic structure and expansion. |

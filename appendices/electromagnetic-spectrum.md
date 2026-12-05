@@ -109,6 +109,8 @@ Sentinel-5P measures atmospheric composition across ultraviolet, visible and inf
 
 Webb observes approximately 0.6–28.5 µm, extending from the red edge of visible light into the mid-infrared. Its wavelength coverage, aperture, instruments and cold observing environment support science that complements Hubble's ultraviolet, visible and near-infrared work. The spectrum provides access to different physical processes and epochs rather than a simple hierarchy of telescope quality. [@WEBBM; @HUBBLE]
 
+Astronomical brightness measurements also support transit searches and stellar variability: TESS and CHEOPS emphasize different target and observing strategies, while Euclid and Roman address wide-field populations. Wavelength, time sampling and field of view must be considered together. Chapter 28 maps the science objectives and data archives. [@TESS; @CHEOPS; @EUCLID; @ROMAN]
+
 Optical communications often uses near-infrared lasers. Narrow beams can deliver high rates, but require precise acquisition and pointing. Space-to-space links avoid cloud obstruction; a link to the ground must account for cloud and atmospheric conditions. The European Data Relay System illustrates optical relay of Earth-observation data. In that role the receiver decodes a signal rather than taking an image of the transmitter. [@EDRS; @NASAOPTICAL]
 
 ## Ultraviolet, X-rays and gamma rays {#spectrum-high-energy}
@@ -118,10 +120,12 @@ The shorter-wavelength spectrum reveals energetic processes that are difficult o
 | Region | Approximate wavelength guide | Major systems and scientific use |
 |---|---|---|
 | Ultraviolet (UV) | About 10–400 nm | Hubble studies hot stars, gas and planetary atmospheres; solar instruments on SOHO and SDO observe ultraviolet and extreme-ultraviolet emissions |
-| X-rays | Roughly 0.01–10 nm | Chandra studies hot gas, compact objects and energetic environments |
+| X-rays | Roughly 0.01–10 nm | Chandra and XMM-Newton provide imaging/spectroscopy, XRISM emphasizes spectral detail, and IXPE/XPoSat add polarization |
 | Gamma rays | Generally shorter than about 0.01 nm | Fermi surveys energetic transients, pulsars and particle processes |
 
 Observatory comparisons must account for field of view, spectral sensitivity and observing strategy. A broad gamma-ray survey and a pointed X-ray exposure can contribute to the same astrophysical event without measuring the same emission. Solar ultraviolet imagery similarly provides information about the Sun's atmosphere rather than the visible surface alone. Coordinating observations across the spectrum often reveals more than treating each mission as an isolated flagship. [@FERMI; @CHANDRA; @SOHO; @SDO]
+
+Polarization, spectral resolution and transient response distinguish high-energy observatories even within one wavelength region. XRISM, IXPE and XPoSat illustrate those complementary measurements. Gravitational waves and charged particles are different physical messengers: LISA's laser interferometry measures gravitational-wave effects, while DAMPE measures high-energy particles. Neither should be assigned an astronomical electromagnetic band merely because optical or electronic detectors are used. [@XRISM; @IXPE; @XPOSAT; @LISA; @CASMISSIONS]
 
 ## Allocations and practical interpretation {#spectrum-allocation}
 
