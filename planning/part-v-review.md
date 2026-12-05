@@ -8,7 +8,7 @@ Part V follows the approved three-chapter plan and the owner's standard of compr
 - Chapter 19: broadband and mobile/direct-to-device architectures, global/regional navigation, observation/weather, military transport/tracking, geometry, generations and population definitions.
 - Chapter 20: operating roles and lifecycle, commissioning, planning/automation, conjunction coordination, weather, cybersecurity, anomalies, replenishment, retirement and service measures.
 
-Each has an overview, subject map, named organizations/systems, comparisons, sources and summary. Existing mission chapters retain detailed profiles and dated inventories; essential architecture measures are labeled as design or reference quantities. The orbit, spectrum and faculty-discussion appendices were reviewed and updated with each chapter. The name index now draws on 725 authoritative records, and the manuscript cites 504 stable source keys.
+Each has an overview, subject map, named organizations/systems, comparisons, sources and summary. Existing mission chapters retain detailed profiles and dated inventories; essential architecture measures are labeled as design or reference quantities. The orbit, spectrum and faculty-discussion appendices were reviewed and updated with each chapter. The name index now draws on 728 authoritative records, and the manuscript cites 504 stable source keys.
 
 The December 1, 2026 cutoff, original citation keys, historical evidence fields, archives, chapter URLs and existing build commands are preserved. Defined terms retain normal weight, affiliation colors and dark gray for the other category. The new SSC Space abbreviation is disambiguated from Space Systems Command, with regression coverage for full names and the shared short form.
 

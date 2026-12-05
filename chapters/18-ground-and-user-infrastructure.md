@@ -42,6 +42,8 @@ The European Data Relay System (EDRS), also called SpaceDataHighway, uses relay 
 
 India's ISRO Telemetry, Tracking and Command Network (ISTRAC) and Indian Deep Space Network support national missions from Earth orbit to planetary exploration. Japan's JAXA maintains tracking and deep-space facilities including Usuda and Misasa. China's ground infrastructure supports national science, navigation, human spaceflight and exploration, with Tianlian relay spacecraft and deep-space facilities performing different functions. Their public roles can be identified without inferring detailed military command authority from a facility's name. [@ISTRAC; @JAXAGROUND; @S30; @TDRSCN]
 
+China's Beijing Aerospace Control Center and Xi'an Satellite Control Center are important names in mission-control and tracking accounts. Beijing is closely associated with crewed-flight and exploration operations, while Xi'an appears in satellite-control and tracking support. Tianlian provides relay access within the wider architecture; a relay spacecraft, control center and payload-data system perform different jobs. Public program releases identify the relevant participants for a particular mission. [@CMSA; @S30]
+
 National networks also connect spacecraft operations to payload processing and user agencies. Weather and navigation systems have ground-control and service-monitoring infrastructures designed around continuity and integrity, not merely downloading an occasional image. Interagency cooperation can share observations or antenna resources without transferring ownership of the spacecraft. [@GOES; @GPSMOD; @S47]
 
 ## 18.4 Commercial ground networks {#ground-commercial}

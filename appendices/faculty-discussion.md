@@ -144,6 +144,8 @@ Distinguish life extension, refueling, inspection, capture and disposal using ME
 
 Chapter 18 separates spacecraft authority, antenna access, processing, terrestrial routing and user equipment. Compare a mission buying commercial contact time, a planetary probe using DSN support, and an airline purchasing satellite connectivity. Which organization owns each interface and decides whether the delivered service is usable? [@KSAT; @DSN; @IDIRECT; @INTELLIAN]
 
+Compare the named roles of ESOC, Beijing Aerospace Control Center, Xi’an Satellite Control Center and national tracking networks before assigning an entire mission to one facility. [@ESOC; @CMSA; @S30]
+
 For a public observation archive and a cloud-connected ground service, distinguish the observation, processing level, delivery time and right to use the result. What evidence would establish that an antenna map or software platform is an accepted operational service for the particular mission? [@EARTHDATA; @CDSE; @AWSGROUND]
 
 ## Constellation architecture and population claims {#discussion-constellations}
