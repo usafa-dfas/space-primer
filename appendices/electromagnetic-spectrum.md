@@ -143,6 +143,8 @@ Ground-network support must identify the antenna, direction, band and supported 
 
 Constellations reuse and coordinate spectrum across beams, spacecraft and terrestrial networks. More spacecraft do not automatically create additional authorized bandwidth or remove interference constraints. Direct-to-device services add mobile-network and handset compatibility; navigation and remote sensing have different signal and measurement requirements. Chapter 19 connects these spectral uses to the fleet architectures. [@ITU; @CELL; @GPSMOD]
 
+Propagation disturbances, interference and cybersecurity failures are different operational problems. Space weather can affect radio paths and navigation measurements; link-security protocols address specified data protections rather than eliminating radio interference. Chapter 20 places forecasts, diagnostics and recovery within the operator’s mission authority. [@SWPC; @GPSAPP; @NISTSPACE; @CCSDSPUB]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.

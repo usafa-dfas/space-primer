@@ -152,6 +152,12 @@ Chapter 19 compares the service objective behind different fleets. Why are 24 na
 
 For a new network, trace proposed design, authorization, contracted spacecraft, launches, commissioning and operational service. Then compare optical revisit, radar collection, weather sounding and military data transport: what delivered measure would be meaningful for each? [@S6; @PLANETW; @ICEYE; @METOP]
 
+## Operations and service continuity {#discussion-operations}
+
+Chapter 20 follows a mission through commissioning, service, anomalies and retirement. Compare spacecraft health with a customer's usable communications link or a forecaster's delivered product. Which team accepts the mission configuration, authorizes commands and determines when full service is restored? [@AMMOS; @GOES; @SES]
+
+For conjunctions and space weather, separate observations, forecasts, assessment, coordination and command authority. What information would establish that a warning applies to the mission, and what remains the operator's decision? Then trace replenishment and disposal evidence rather than treating a retirement announcement as the final outcome. [@NASACARA; @TRACSS; @SWPC; @ESAENV]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

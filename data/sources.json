@@ -2462,5 +2462,70 @@
     "title": "NOAA · Open data dissemination",
     "url": "https://www.noaa.gov/information-technology/open-data-dissemination",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASACARA": {
+    "title": "NASA · Conjunction Assessment Risk Analysis",
+    "url": "https://www.nasa.gov/cara/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACETRACK": {
+    "title": "U.S. Space Force · Space-Track orbital information service",
+    "url": "https://www.space-track.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TRACSS": {
+    "title": "U.S. Office of Space Commerce · Traffic Coordination System for Space",
+    "url": "https://www.space.commerce.gov/traffic-coordination-system-for-space-tracss/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESACOLLISION": {
+    "title": "ESA · Collision avoidance and space debris operations",
+    "url": "https://www.esa.int/Space_Safety/Space_Debris/Collision_avoidance",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LEOLABS": {
+    "title": "LeoLabs · Space tracking and safety services",
+    "url": "https://leolabs.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "COMSPOC": {
+    "title": "COMSPOC · Space-domain analytics",
+    "url": "https://comspoc.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SLINGSHOT": {
+    "title": "Slingshot Aerospace · Space operations and coordination products",
+    "url": "https://www.slingshot.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "KAYHAN": {
+    "title": "Kayhan Space · Spaceflight operations tools",
+    "url": "https://kayhan.space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SWPC": {
+    "title": "NOAA · Space Weather Prediction Center",
+    "url": "https://www.swpc.noaa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MOSWOC": {
+    "title": "UK Met Office · Space weather forecasts and services",
+    "url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/space-weather",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESASPACEWEATHER": {
+    "title": "ESA · Space weather services",
+    "url": "https://swe.ssa.esa.int/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NISTSPACE": {
+    "title": "NIST · NISTIR 8270 Introduction to Cybersecurity for Commercial Satellite Operations, 2023",
+    "url": "https://csrc.nist.gov/pubs/ir/8270/final",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CISASPACE": {
+    "title": "CISA · Critical infrastructure security and resilience",
+    "url": "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

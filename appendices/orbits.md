@@ -151,6 +151,8 @@ Ground access depends on orbit geometry and the service network. High-latitude s
 
 Constellation geometry connects altitude and inclination to a service objective. Simultaneous navigation signals, moving broadband handovers and repeated observations impose different requirements on planes and spacing. A nominal population such as GPS's 24 slots or OneWeb's 648-spacecraft first-generation design is therefore an architectural measure, not a common-date fleet inventory. Chapter 19 compares these families. [@GPSORB; @ONEWEBORB]
 
+Operational orbit records also change with drag, maneuvers and aging. A conjunction assessment depends on current orbit and uncertainty information, while a disposal plan needs evidence of the final trajectory and condition. Chapter 20 distinguishes assessment, coordination, command authority and the achieved end state. [@NASACARA; @ESACOLLISION; @ESAENV]
+
 ## Summary
 
 The most useful orbit description connects geometry to service. LEO provides proximity but usually requires many spacecraft for continuous coverage; MEO supports global navigation and a distinctive broadband market; GEO provides persistent regional views; highly elliptical trajectories extend dwell or scientific observing intervals. Polar and Sun-synchronous properties describe coverage and illumination, not separate altitude bands. Lunar, libration-point and solar trajectories require explicit reference frames and mission phases. Across all of them, distinguish the planned configuration, the spacecraft's current trajectory and the service actually available to users.
