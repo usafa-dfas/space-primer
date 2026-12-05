@@ -78,6 +78,8 @@ class ReferenceLinks(unittest.TestCase):
         self.assertEqual(self.target('Composante Spatiale Optique'),
                          'name-index.html#term-composante-spatiale-optique')
         self.assertEqual(self.target('CSO'), 'name-index.html#senses-term-cso')
+        self.assertEqual(list(self.matcher.matches('Composante Spatiale Optique (CSO)'))[-1][1],
+                         'term-composante-spatiale-optique')
 
     def test_index_has_one_reference_definition_per_concept(self):
         pages = {p: text.splitlines() for p, text in primer.read_manuscript()}
