@@ -163,6 +163,8 @@ National missions also illustrate different observing regions: India's Aditya-L1
 
 The same orbit can host different industrial roles: a manufacturer supplies the spacecraft, an operator sells its service, and a servicing company may later support it. MEO communications hardware, GEO capacity and life-extension missions illustrate why orbit classification cannot identify company ownership or operational authority. Chapter 25 maps those business relationships. [@BOE; @SES; @MEV]
 
+Supplier heritage also belongs to a mission environment: prior use in LEO does not establish suitability for every radiation, thermal or lifetime condition elsewhere. A disposal orbit, launch transfer and long-lived operating orbit impose different service demands on equipment and its assurance evidence. Chapter 26 maps the industrial and test institutions supporting those distinctions. [@NASAEEE; @ECSS; @GEVS]
+
 ## Summary
 
 The most useful orbit description connects geometry to service. LEO provides proximity but usually requires many spacecraft for continuous coverage; MEO supports global navigation and a distinctive broadband market; GEO provides persistent regional views; highly elliptical trajectories extend dwell or scientific observing intervals. Polar and Sun-synchronous properties describe coverage and illumination, not separate altitude bands. Lunar, libration-point and solar trajectories require explicit reference frames and mission phases. Across all of them, distinguish the planned configuration, the spacecraft's current trajectory and the service actually available to users.

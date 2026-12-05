@@ -82,7 +82,7 @@ The country map below highlights distinctive industrial roles without implying t
 | China | CASC/CASIC-related industry, commercial launch and service firms | Academies, operators, local/public backing and commercial customers |
 | France/Germany/Italy and wider Europe | Airbus, Thales Alenia Space, OHB, Leonardo, Safran and suppliers | Multinational programs, national portfolios and global commercial sales |
 | Canada | MDA Space, Telesat and GHGSat | Robotics/manufacturing, communications and specialized observations |
-| Japan | Mitsubishi Electric, Mitsubishi Heavy Industries, NEC, ispace and Synspective | Spacecraft, launch, electronics, lunar services and observations |
+| Japan | Mitsubishi Electric, Mitsubishi Heavy Industries, NEC, ispace and Synspective | Spacecraft, launch, electronics, lunar services and observations. [@NECSPACE] |
 | India | NSIL, Skyroot, Agnikul and Pixxel | Public commercial services and private transport or data businesses |
 
 For a briefing, identify the canonical company, aliases, country, parent relationship where established, product, role and customer. Then ask what has been contracted, delivered or operated, with a date and scope. Revenue, financing and backlog are separate quantities. A company profile should reveal the relationships that make it consequential, not become a stock ranking or an assumed live ownership chart. [@S1; @NASABUDGET; @S49]

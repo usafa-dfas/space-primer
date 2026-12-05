@@ -2842,5 +2842,135 @@
     "title": "NEC · Space systems and mission contributions",
     "url": "https://www.nec.com/en/global/solutions/space/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AMDSPACE": {
+    "title": "AMD · Aerospace and defense electronics, including Xilinx lineage",
+    "url": "https://www.amd.com/en/solutions/aerospace-and-defense.html",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FRONTGRADE": {
+    "title": "Frontgrade · Space electronics and mission products",
+    "url": "https://www.frontgrade.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "GANDH": {
+    "title": "G&H · Optical and photonic products",
+    "url": "https://gandh.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HANWHA": {
+    "title": "Hanwha Aerospace · Space propulsion and industrial capabilities",
+    "url": "https://www.hanwhaaerospace.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "BEYONDGRAVITY": {
+    "title": "Beyond Gravity · Space products and industrial heritage",
+    "url": "https://www.beyondgravity.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SENER": {
+    "title": "Sener · Space mechanisms and engineering",
+    "url": "https://www.group.sener/en/space/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "HEXCEL": {
+    "title": "Hexcel · Aerospace composite materials",
+    "url": "https://www.hexcel.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TORAY": {
+    "title": "Toray · Carbon fibre and composite materials",
+    "url": "https://www.toray.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ARMSTRONGTEST": {
+    "title": "NASA · Neil Armstrong Test Facility",
+    "url": "https://www.nasa.gov/glenn/armstrong-test-facility/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESTEC": {
+    "title": "ESA · European Space Research and Technology Centre",
+    "url": "https://www.esa.int/About_Us/ESTEC",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AEROSPACE": {
+    "title": "The Aerospace Corporation · Mission and federally funded research role",
+    "url": "https://aerospace.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "JHUAPL": {
+    "title": "Johns Hopkins Applied Physics Laboratory · Space missions and research",
+    "url": "https://www.jhuapl.edu/space-science",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SWRI": {
+    "title": "Southwest Research Institute · Space research and engineering",
+    "url": "https://www.swri.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "AIAA": {
+    "title": "American Institute of Aeronautics and Astronautics · Professional and technical community",
+    "url": "https://www.aiaa.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "NASASBIR": {
+    "title": "NASA · Small Business Innovation Research and Small Business Technology Transfer",
+    "url": "https://sbir.nasa.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SPACECAPITAL": {
+    "title": "Space Capital · Investment role and industry research",
+    "url": "https://www.spacecapital.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SERAPHIM": {
+    "title": "Seraphim Space · Investment activities",
+    "url": "https://seraphim.vc/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EIBSPACE": {
+    "title": "European Investment Bank · Institutional role and financing",
+    "url": "https://www.eib.org/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EXIM": {
+    "title": "Export–Import Bank of the United States · Export finance role",
+    "url": "https://www.exim.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "LLOYDS": {
+    "title": "Lloyd's · Insurance market and participants",
+    "url": "https://www.lloyds.com/about-lloyds",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MUNICHRE": {
+    "title": "Munich Re · Reinsurance and risk business",
+    "url": "https://www.munichre.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "MARSH": {
+    "title": "Marsh · Insurance broking and risk services",
+    "url": "https://www.marsh.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FAR": {
+    "title": "U.S. acquisition authorities · Federal Acquisition Regulation",
+    "url": "https://www.acquisition.gov/browse/index/far",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ESAINDUSTRY": {
+    "title": "ESA · Industrial policy and procurement setting",
+    "url": "https://www.esa.int/About_Us/Business_with_ESA",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ITAR": {
+    "title": "U.S. Department of State · Defense trade controls and ITAR",
+    "url": "https://www.pmddtc.state.gov/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EAR": {
+    "title": "U.S. Department of Commerce · Export Administration Regulations",
+    "url": "https://www.bis.gov/regulations",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }

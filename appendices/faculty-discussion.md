@@ -190,6 +190,12 @@ Chapter 25 maps primes, suppliers, operators and service businesses. Trace Space
 
 For a company transaction or renamed business, distinguish the legal entity, brand, historical mission credit and current offer. Compare a spacecraft prime's backlog with an operator's revenue and a supplier's installed base before claiming that one is the largest space company. [@S26; @S27; @S1]
 
+## Supply chains and enabling institutions {#discussion-supply-chains}
+
+Chapter 26 connects a flight product to qualified materials, manufacturing, test evidence, people and capital. Compare an engine shared by competing launch providers, an instrument's detector, and a specialized test facility. Which dependencies are genuinely independent, and what evidence would support changing a source? [@S17; @S18; @TELEDYNE; @GEVS]
+
+Distinguish a customer order, equity funding, a loan, an insurance policy and technical assurance. What does each provide to a growing supplier, and which mission risks remain with the operator or public customer? [@SPACECAPITAL; @EIBSPACE; @LLOYDS; @AEROSPACE]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.
