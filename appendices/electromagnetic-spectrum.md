@@ -149,6 +149,8 @@ Civil program comparisons should identify the measured quantity as well as the a
 
 Protected communications, radar surveillance and infrared warning illustrate different national-security uses of the spectrum. Their classification and user permissions do not follow simply from the band name. Chapter 22 connects AEHF, Space Fence and warning portfolios to their public acquisition and operating contexts. [@AEHF; @SPACEFENCE; @S10]
 
+China's science portfolio also spans distinct measurements: DAMPE investigates high-energy particles, Insight-HXMT and Einstein Probe observe X-rays, and SVOM combines bands for transient astronomy. A particle measurement is not simply another electromagnetic imaging channel. Chapter 23 maps the scientific programs and their partnerships. [@CASMISSIONS; @EINSTEIN; @SVOM]
+
 ## Summary
 
 Spectrum choices connect a system to the information it must carry or measure. Lower radio bands support timing, mobile access and navigation; microwave bands dominate much broadband and radar activity; visible and infrared instruments characterize Earth and the universe and also support optical data links; ultraviolet through gamma rays reveal energetic phenomena. Nominal letter bands, ITU decade bands and service allocations answer different questions. The useful comparison identifies the actual link or instrument, its users, its operating conditions and the capability demonstrated by the complete system.

@@ -172,6 +172,12 @@ Chapter 22 connects the service, combatant command, acquisition organizations an
 
 Compare WGS partner participation, NATO capacity access and U.S. payloads on Norwegian spacecraft. What authority, equipment and priority agreements turn each relationship into usable allied capability? [@WGSP; @NATO; @EPS]
 
+## China’s national and commercial programs {#discussion-china-programs}
+
+Chapter 23 maps CNSA, CMSA, industrial academies, research institutions and service users. Trace a Fengyun product, a Tiangong logistics mission and a commercial observation product through their responsible organizations. Which issuer establishes the operator, industrial contribution and actual service? [@FENGYUN; @CMSA; @JILIN; @S28]
+
+Compare a completed sample return, an instrument partnership and an infrastructure initiative using Chang’e-6, SVOM and ILRS. What evidence distinguishes their scientific achievements, partner workshare and future commitments? [@S31; @SVOM; @S32]
+
 ## Summary
 
 Compare systems by mission, responsible institutions, demonstrated capability and dated evidence. Connect orbit and spectrum to service, and distinguish milestones from sustained operations. Explain each major system’s contribution and the infrastructure supporting it.

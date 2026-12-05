@@ -2597,5 +2597,65 @@
     "title": "Department of the Air Force · Public budget documents",
     "url": "https://www.saffm.hq.af.mil/FM-resources/Budget/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "FENGYUN": {
+    "title": "National Satellite Meteorological Center · Fengyun programs and services",
+    "url": "https://www.nsmc.org.cn/nsmc/en/home",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CHINAEO": {
+    "title": "China Centre for Resources Satellite Data and Application · Observation programs",
+    "url": "https://www.cresda.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "JILIN": {
+    "title": "Chang Guang Satellite Technology · Jilin-1 programs and services",
+    "url": "https://www.jl1.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SIWEI": {
+    "title": "China Siwei · Geospatial and satellite services",
+    "url": "https://www.chinasiwei.com/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "XUNTIAN": {
+    "title": "China Manned Space Agency · Station science and telescope program information",
+    "url": "https://en.cmse.gov.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "TIANWEN": {
+    "title": "CNSA · Planetary exploration program records",
+    "url": "https://www.cnsa.gov.cn/english/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CASMISSIONS": {
+    "title": "National Space Science Center, CAS · Science mission portfolio",
+    "url": "https://english.nssc.cas.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EINSTEIN": {
+    "title": "ESA · Einstein Probe mission and international contributions",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Einstein_Probe",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "SVOM": {
+    "title": "CNES · SVOM China–France space-science mission",
+    "url": "https://svom.cnes.fr/en",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "ASOS": {
+    "title": "Purple Mountain Observatory, CAS · Solar-science and ASO-S mission information",
+    "url": "https://english.pmo.cas.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CNSACN": {
+    "title": "国家航天局 · 中国航天任务与国际合作（中文）",
+    "url": "https://www.cnsa.gov.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "CMSACN": {
+    "title": "中国载人航天工程办公室 · 载人航天与任务信息（中文）",
+    "url": "https://www.cmse.gov.cn/",
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
   }
 }
