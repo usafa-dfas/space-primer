@@ -73,7 +73,8 @@
   },
   "CFC": {
     "title": "USSF Combat Forces Command · Command history and SpOC redesignation",
-    "url": "https://www.ussf-cfc.spaceforce.mil/About-Us/About-Combat-Forces-Command"
+    "url": "https://www.ussf-cfc.spaceforce.mil/About-Us/About-Combat-Forces-Command",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "CHANDRA": {
     "title": "NASA · Chandra X-ray Observatory mission",
@@ -121,7 +122,8 @@
   },
   "DIA": {
     "title": "Defense Intelligence Agency · Challenges to Security in Space, 2022",
-    "url": "https://www.dia.mil/Portals/110/Documents/News/Military_Power_Publications/Challenges_Security_Space_2022.pdf#page=17"
+    "url": "https://www.dia.mil/Portals/110/Documents/News/Military_Power_Publications/Challenges_Security_Space_2022.pdf#page=17",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "DSN": {
     "title": "NASA / JPL · Deep Space Network and its ground complexes",
@@ -382,7 +384,8 @@
   },
   "NGA": {
     "title": "National Geospatial-Intelligence Agency · Products and services",
-    "url": "https://www.nga.mil/resources/Products_%26_Services.html"
+    "url": "https://www.nga.mil/resources/Products_%26_Services.html",
+    "verification": "Retrieved from the publisher on 2026-12-14; defines GEOINT and describes NGA's products and its membership in the Intelligence Community and DoD."
   },
   "NISTTIME": {
     "title": "National Institute of Standards and Technology · Radio Station WWVB",
@@ -393,7 +396,8 @@
     "url": "https://www.nro.gov/About-NRO/Mission-Partners-and-Customers/",
     "sample_source_number": 7,
     "sample_date_label": "Accessed November 25, 2026",
-    "sample_evidence_note": "NRO responsibility for developing, acquiring, launching, and operating reconnaissance systems."
+    "sample_evidence_note": "NRO responsibility for developing, acquiring, launching, and operating reconnaissance systems.",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "NSSL": {
     "title": "U.S. Space Force · NSSL Phase 3 Lane 2 contracts, April 2025",
@@ -476,21 +480,24 @@
     "url": "https://www.lockheedmartin.com/en-us/capabilities/space/national-security-space/space-based-missile-warning-tracking-and-defense.html",
     "sample_source_number": 10,
     "sample_date_label": "Accessed November 25, 2026",
-    "sample_evidence_note": "SBIRS, Next Gen OPIR GEO, and LM 2100 Combat relationships; no unverified acceptance date adopted."
+    "sample_evidence_note": "SBIRS, Next Gen OPIR GEO, and LM 2100 Combat relationships; no unverified acceptance date adopted.",
+    "verification": "Retrieved from the publisher on 2026-12-14; states Lockheed Martin delivered six SBIRS GEO satellites, holds two Next Gen OPIR GEO satellites available for launch in 2026 and 2027, and describes the MEO RMWT Epochs."
   },
   "S12": {
     "title": "Space Development Agency · Tracking Layer Tranche 3 awards",
     "url": "https://www.sda.mil/space-development-agency-makes-awards-to-build-72-tracking-layer-satellites-for-tranche-3/",
     "sample_source_number": 12,
     "sample_date_label": "December 19, 2025",
-    "sample_evidence_note": "Four teams, 72 contracted spacecraft, mission variants, and a stated FY2029 launch target."
+    "sample_evidence_note": "Four teams, 72 contracted spacecraft, mission variants, and a stated FY2029 launch target.",
+    "verification": "Retrieved from the publisher on 2026-12-14; December 19, 2025 awards of about $3.5 billion for 72 Tranche 3 Tracking Layer satellites from four teams, launching in FY2029."
   },
   "S13": {
     "title": "Space Development Agency · Accelerated Missile Defense Tranche 3 awards",
     "url": "https://www.sda.mil/space-development-agency-issues-awards-to-build-36-accelerated-missile-defense-tracking-layer-satellites-for-tranche-3-in-support-of-golden-dome-for-america/",
     "sample_source_number": 13,
     "sample_date_label": "July 13, 2026",
-    "sample_evidence_note": "L3Harris and Sierra Space awards; a separately dated addition to the Tracking Layer."
+    "sample_evidence_note": "L3Harris and Sierra Space awards; a separately dated addition to the Tracking Layer.",
+    "verification": "Retrieved from the publisher on 2026-12-14; July 13, 2026 awards of about $1.75 billion for 36 Accelerated Missile Defense Tranche 3 satellites (L3Harris and Sierra Space) in support of Golden Dome for America."
   },
   "S14": {
     "title": "Rocket Lab · Tracking Layer Tranche 3 mission",
@@ -619,7 +626,8 @@
     "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF12840/IF12840.10.pdf",
     "sample_source_number": 3,
     "sample_date_label": "September 4, 2025",
-    "sample_evidence_note": "Institutional distinction between USSPACECOM and USSF; dated basing and leadership details are not reproduced."
+    "sample_evidence_note": "Institutional distinction between USSPACECOM and USSF; dated basing and leadership details are not reproduced.",
+    "verification": "Retrieved from the publisher on 2026-12-14; updated September 4, 2025; gives 11 unified commands, the area of responsibility, about 1,700 headquarters and 18,000 component personnel, the September 2, 2025 headquarters announcement and P.L. 119-21 Golden Dome funding."
   },
   "S30": {
     "title": "State Council Information Office of China · China space program white paper",
@@ -696,7 +704,8 @@
     "url": "https://www.afrl.af.mil/News/Article-Display/Article/3611977/afrls-oracle-family-of-systems-developing-nations-1st-cislunar-space-situationa/",
     "sample_source_number": 40,
     "sample_date_label": "December 2023",
-    "sample_evidence_note": "Public objectives of Oracle-M and Oracle-P; intended capabilities distinguished from operational service."
+    "sample_evidence_note": "Public objectives of Oracle-M and Oracle-P; intended capabilities distinguished from operational service.",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "S41": {
     "title": "Space Systems Command and AFRL · Oracle-M hot fire test",
@@ -710,7 +719,8 @@
     "url": "https://www.darpa.mil/research/programs/ten-year-lunar-architecture-luna-10-capability-study",
     "sample_source_number": 42,
     "sample_date_label": "Program page accessed November 25, 2026",
-    "sample_evidence_note": "Page marks the program complete and describes peaceful commercial-infrastructure research."
+    "sample_evidence_note": "Page marks the program complete and describes peaceful commercial-infrastructure research.",
+    "verification": "Retrieved from the publisher on 2026-12-14; describes the LunA-10 study's aims and topic areas."
   },
   "S43": {
     "title": "Outer Space Treaty · Treaty text reproduced by NASA",
@@ -774,21 +784,24 @@
     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4524820/in-space-acquisition-commercial-integration-is-not-an-eitheror-decision",
     "sample_source_number": 50,
     "sample_date_label": "June 23, 2026",
-    "sample_evidence_note": "Current official discussion of COMSO and Space Force Front Door."
+    "sample_evidence_note": "Current official discussion of COMSO and Space Force Front Door.",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "S6": {
     "title": "Space Development Agency · Frequently asked questions",
     "url": "https://www.sda.mil/home/about-us/faq/",
     "sample_source_number": 6,
     "sample_date_label": "Accessed November 25, 2026",
-    "sample_evidence_note": "Architecture, layers, and tranche terminology; superseded schedule forecasts on the page are not adopted."
+    "sample_evidence_note": "Architecture, layers, and tranche terminology; superseded schedule forecasts on the page are not adopted.",
+    "verification": "Retrieved from the publisher on 2026-12-14; FAQ defines layers and two-year tranches and labels Tranche 0 (FY22) through Tranche 4 (FY30)."
   },
   "S8": {
     "title": "U.S. Space Force · Space system fact sheets",
     "url": "https://www.spaceforce.mil/About-Us/Fact-Sheets/Category/20262/Search/payload/",
     "sample_source_number": 8,
     "sample_date_label": "Accessed November 25, 2026",
-    "sample_evidence_note": "Public mission descriptions for AEHF, WGS, and SBIRS; historical population figures are not treated as current."
+    "sample_evidence_note": "Public mission descriptions for AEHF, WGS, and SBIRS; historical population figures are not treated as current.",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "SATNET": {
     "title": "U.S.–China Economic and Security Review Commission · 2025 annual report, ch. 5",
@@ -833,7 +846,8 @@
   },
   "SPC": {
     "title": "U.S. Space Command · Command responsibilities and FAQs",
-    "url": "https://www.spacecom.mil/About/Frequently-Asked-Questions/"
+    "url": "https://www.spacecom.mil/About/Frequently-Asked-Questions/",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "STAR": {
     "title": "STARCOM · Service field commands and training responsibilities",
@@ -944,7 +958,8 @@
   "NAVSURV09": {
     "title": "files.gao.gov · GPS (United States): GAO continues to track",
     "url": "https://files.gao.gov/reports/GAO-27-107676/index.html",
-    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment.",
+    "verification": "Retrieved from the publisher on 2026-12-14; GAO-27-107676, October 7, 2026: OCX cancelled in 2026, existing control segment being modernized, continuing M-code receiver delays."
   },
   "NAVSURV10": {
     "title": "www.euspa.europa.eu · Galileo (European Union): L14 placed satellites 33 and 34 in orbit on 17 Dec 2025",
@@ -1139,7 +1154,8 @@
   "NAVSURV48": {
     "title": "www.l3harris.com · LEO and alternative PNT: NTS-3",
     "url": "https://www.l3harris.com/newsroom/editorial/2026/09/one-year-nts-3-delivering-future-resilient-pnt",
-    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment."
+    "provenance": "Publication linked by the user-supplied navigation survey dated December 2, 2026; fresh retrieval not verified in the restricted environment.",
+    "verification": "Retrieved from the publisher on 2026-12-14; L3Harris one-year NTS-3 summary: first end-to-end U.S. navigation experiment in nearly 50 years and on-orbit reprogramming. No launch date is stated."
   },
   "NAVSURV49": {
     "title": "satnews.com · LEO and alternative PNT: Resilient GPS (R-GPS)",
@@ -1299,12 +1315,14 @@
   "SPACEFENCE": {
     "title": "Lockheed Martin · Space Fence radar",
     "url": "https://www.lockheedmartin.com/en-us/products/space-fence.html",
-    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction.",
+    "verification": "Retrieved from the publisher on 2026-12-14; states operational acceptance and initial operational capability in March 2020 on Kwajalein Atoll. The page does not state the radar band."
   },
   "USSFPROGRAMS": {
     "title": "U.S. Space Force · Space-system fact sheets",
     "url": "https://www.spaceforce.mil/About-Us/Fact-Sheets/",
-    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction.",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "CSO": {
     "title": "CNES · CSO optical reconnaissance program",
@@ -1879,7 +1897,8 @@
   "NSSLP3": {
     "title": "Space Systems Command · National Security Space Launch program",
     "url": "https://www.ssc.spaceforce.mil/Program-Offices/Assured-Access-To-Space",
-    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction.",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "NASALSP": {
     "title": "NASA · Launch Services Program",
@@ -2609,7 +2628,8 @@
   "USSFORG": {
     "title": "U.S. Space Force · Service mission and organization",
     "url": "https://www.spaceforce.mil/About-Us/About-Space-Force/",
-    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+    "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction.",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "DIUSPACE": {
     "title": "Defense Innovation Unit · Mission and commercial technology adoption",
@@ -3305,5 +3325,55 @@
     "title": "Iridium · Network architecture: altitude, cross-links, polar coverage and 2019 constellation replacement",
     "url": "https://www.iridium.com/network/",
     "verification": "Retrieved from the publisher on 2026-12-14; states an altitude of about 780 km, cross-links to four satellites, polar convergence, operation since 1998 and full replacement completed in 2019. No satellite count is stated."
+  },
+  "SDAT1L1": {
+    "title": "Space Development Agency · First Tranche 1 launch and Tranche 1 constellation composition, September 10, 2025",
+    "url": "https://www.sda.mil/space-development-agency-completes-successful-launch-of-first-tranche-1-satellites/",
+    "verification": "Retrieved from the publisher on 2026-12-14; states the September 10, 2025 Falcon 9 launch of 21 York-built Transport satellites, the 154-satellite Tranche 1 composition, operations centers, about 1,000 km target altitude and initial capability from 2027."
+  },
+  "SDAT1L3": {
+    "title": "Space Development Agency · Third Tranche 1 launch, 63 satellites on orbit, July 16, 2026",
+    "url": "https://www.sda.mil/space-development-agency-successfully-completes-third-launch-of-tranche-1-satellites/",
+    "verification": "Retrieved from the publisher on 2026-12-14; states the third Tranche 1 launch brought 63 satellites on orbit; names System Delta 80 and the PAE for Assured Access to Space."
+  },
+  "SDAT1L4": {
+    "title": "Space Force PAE for Missile Warning and Tracking and Space Development Agency · Fourth Tranche 1 orbital plane, 84 satellites on orbit, October 10, 2026",
+    "url": "https://www.sda.mil/pae-for-missile-warning-and-tracking-and-space-development-agency-successfully-deliver-fourth-orbital-plane-of-tranche-1-satellites-to-orbit/",
+    "verification": "Retrieved from the publisher on 2026-12-14; states 21 Northrop Grumman-built Transport satellites launched, bringing 84 Tranche 1 satellites on orbit; names the PAE for Missile Warning and Tracking and the PAE for Space Access."
+  },
+  "SDAPAE": {
+    "title": "Space Development Agency · Director and Portfolio Acquisition Executive for Missile Warning and Tracking announced, May 19, 2026",
+    "url": "https://www.sda.mil/space-development-agency-director-and-portfolio-acquisition-executive-for-missile-warning-and-tracking-announced/",
+    "verification": "Retrieved from the publisher on 2026-12-14; states the SDA director's appointment as Space Force PAE for Missile Warning and Tracking, effective May 11, 2026."
+  },
+  "SDAIRON": {
+    "title": "Space Development Agency · Special notice seeking Iron Dome for America architecture studies, February 11, 2025",
+    "url": "https://www.sda.mil/sda-issues-special-notice-seeking-iron-dome-for-america-architecture-studies/",
+    "verification": "Retrieved from the publisher on 2026-12-14; states SDA sought executive summaries for 60-day Iron Dome for America architecture studies focused on the PWSA."
+  },
+  "EO14186": {
+    "title": "Executive Order 14186 · The Iron Dome for America, January 27, 2025 (90 FR 8767)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02182.htm",
+    "verification": "Retrieved 2026-12-14 from govinfo.gov (the Federal Register site returned a bot check); Sec. 3 lists the architecture elements, including HBTSS acceleration, space-based boost-phase interceptors and a PWSA custody layer."
+  },
+  "EO14369": {
+    "title": "Executive Order 14369 · Ensuring American Space Superiority, December 18, 2025 (90 FR 60537)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23845.htm",
+    "verification": "Retrieved 2026-12-14 from govinfo.gov; Sec. 2(b) sets the national-security space priorities, including prototype missile-defense technologies by 2028 and countering threats from very low Earth orbit through cislunar space."
+  },
+  "NGMWT": {
+    "title": "Northrop Grumman · Missile warning and tracking portfolio: DSP, SBIRS payloads, Next Gen OPIR Polar and HBTSS",
+    "url": "https://www.northropgrumman.com/what-we-do/missile-defense/missile-warning-and-tracking",
+    "verification": "Retrieved from the publisher on 2026-12-14; states Northrop Grumman built DSP and the SBIRS payloads, and describes Next Gen OPIR Polar as following SBIRS HEO for Northern Hemisphere coverage."
+  },
+  "ULASBIRS6": {
+    "title": "United Launch Alliance · SBIRS GEO-6, the sixth and final SBIRS satellite, launched August 4, 2022",
+    "url": "https://www.ulalaunch.com/about/news-detail/2022/08/04/united-launch-alliance-successfully-launches-missile-warning-satellite-for-u.s.-space-force",
+    "verification": "Retrieved from the publisher on 2026-12-14; states the August 4, 2022 Atlas V launch of SBIRS GEO-6, the sixth and final SBIRS satellite."
+  },
+  "CRSUSSF": {
+    "title": "Congressional Research Service · Defense Primer: The United States Space Force (IF11495), updated March 15, 2023",
+    "url": "https://www.congress.gov/crs_external_products/IF/HTML/IF11495.html",
+    "verification": "Retrieved from the publisher on 2026-12-14; the HTML edition served is dated March 15, 2023; used only for the December 20, 2019 establishment and the Department of the Air Force placement."
   }
 }

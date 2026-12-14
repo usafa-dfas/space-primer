@@ -99,7 +99,7 @@ Alphasat's Aldo Paraboni payload demonstrated Q/V-band propagation and communica
 | Visible and reflected near-/shortwave-infrared imaging | Landsat, Sentinel-2, PlanetScope and WorldView | Mapping, vegetation, land use and change; bands distinguish different surface responses |
 | Thermal infrared Earth observation | Landsat's Thermal Infrared Sensor 2, GOES, Meteosat and Himawari | Surface temperature, cloud properties and weather monitoring |
 | Atmospheric composition | Sentinel-5P and EMIT's distinct spectroscopy applications | Spectral features help identify gases or surface materials within each instrument's scope |
-| Missile warning | SBIRS and Next Generation Overhead Persistent Infrared | Detection and characterization of infrared signatures within a warning architecture |
+| Missile warning | SBIRS, Next Generation Overhead Persistent Infrared and the Proliferated Warfighter Space Architecture Tracking Layer | Detection and characterization of infrared signatures within a warning architecture |
 | Infrared astronomy | James Webb Space Telescope | Imaging and spectroscopy of distant galaxies, stars and planetary systems |
 | Optical data transfer | European Data Relay System and other laser-link architectures | Light carries encoded data between terminals |
 

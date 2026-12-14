@@ -76,6 +76,8 @@ Chapter 8 surveys communications, navigation, intelligence, missile warning, dom
 
 What information must move from a sensor to an authorized user before it produces an operational effect? Where does the architecture depend on data processing, dissemination, command authority and trained personnel? How do allied and commercial contributions change capacity or access without necessarily transferring sovereign control?
 
+Chapter 22 dates the U.S. warning layers and the Golden Dome initiative. Executive Order 14186 called for space-based interceptors; by the 2026 cutoff the public record showed funding and sensor awards. What evidence would show that an interceptor layer had moved from direction to development, demonstration and operational acceptance? How should a briefer present 84 Tranche 1 satellites on orbit against a 154-satellite design? [@EO14186; @S13; @SDAT1L4]
+
 Compare resilience measures by the disruption they address. Additional spacecraft, alternate communications paths, diversified providers and a terrestrial timing reference solve different problems. A credible account should connect a measure to continuity of a mission rather than using “resilient” as an unexplained program adjective.
 
 ## Science, exploration and sustained human activity {#discussion-exploration}
