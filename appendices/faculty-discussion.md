@@ -46,6 +46,8 @@ Chapter 5 surveys consumer broadband, managed enterprise capacity, mobility, mil
 
 What makes O3b mPOWER's MEO service significant for a customer that also has access to LEO and GEO networks? Which differences concern latency, capacity placement, terminal operation or managed-service support? Where do national licensing and available gateways limit an otherwise global-looking constellation?
 
+Chapter 5's broadband fleet table puts Starlink, OneWeb, Amazon Leo and Telesat Lightspeed on a common July 2026 basis, then adds later operator figures for Amazon Leo, O3b mPOWER and ViaSat-3. Which comparisons remain valid when one row counts active satellites, another launched satellites and a third planned satellites? What should a briefer state before placing two of those figures on one slide? [@EUTLEO; @AMZ; @SES]
+
 ### What does it mean for an ally to have access?
 
 Compare the United Kingdom's Skynet, U.S. Enhanced Polar System–Recapitalization payloads hosted on Norwegian spacecraft, and the North Atlantic Treaty Organization's sixth-generation satellite communications service arrangement. One involves a national program, another separates spacecraft host from payload sponsor, and another provides access to participating nations' capacity. [@UK; @EPS; @NATO]

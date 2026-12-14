@@ -1,7 +1,8 @@
 {
   "AEHF": {
     "title": "U.S. Space Force · Advanced Extremely High Frequency system fact sheet",
-    "url": "https://www.spaceforce.mil/about-us/fact-sheets/fact-sheet-display/article/2197713/advanced-extremely-high-frequency-system/"
+    "url": "https://www.spaceforce.mil/about-us/fact-sheets/fact-sheet-display/article/2197713/advanced-extremely-high-frequency-system/",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "AF": {
     "title": "African Union Commission · African Space Agency inauguration, April 2025",
@@ -17,11 +18,13 @@
   },
   "AMZ": {
     "title": "Amazon · November 24, 2026 Ariane 6 mission and Amazon Leo fleet milestone",
-    "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-ariane-space"
+    "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-ariane-space",
+    "verification": "Retrieved from the publisher on 2026-12-14; states the November 24, 2026 Leo Europe 4 launch brought the constellation to more than 430 satellites, 24 contracted Ariane 6 launches and an FCC filing for up to 5,105 direct-to-device satellites."
   },
   "AMZPRE": {
     "title": "Amazon · Enterprise preview and customer terminals, November 2025",
-    "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-internet-ultra-pro"
+    "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-internet-ultra-pro",
+    "verification": "Retrieved from the publisher on 2026-12-14; confirms the November 24, 2025 enterprise preview, the Leo Ultra terminal's 1 Gbps/400 Mbps rating and more than 150 satellites in orbit at that date."
   },
   "APL": {
     "title": "Apple · Emergency SOS ground infrastructure and Globalstar partnership",
@@ -37,7 +40,8 @@
   },
   "AST": {
     "title": "AST SpaceMobile · BlueBird and Vodafone Ireland demonstration, March 2026",
-    "url": "https://ast-science.com/faqs/"
+    "url": "https://ast-science.com/faqs/",
+    "verification": "Retrieved from the publisher on 2026-12-14; FAQ lists test calls since April 2023, the March 2026 Vodafone Ireland video call and the 45–60 and about 90 satellite coverage thresholds."
   },
   "BDSORB": {
     "title": "China Satellite Navigation Office · BeiDou system",
@@ -48,7 +52,8 @@
     "url": "https://www.boeing.com/features/2026/09/delivery-of-o3b-mpower-satellites-set-to-complete-constellation-for-high-speed-service",
     "sample_source_number": 9,
     "sample_date_label": "September 2, 2026",
-    "sample_evidence_note": "Boeing/SES relationship and technology connections to WGS and ESS; factory delivery distinguished from service entry."
+    "sample_evidence_note": "Boeing/SES relationship and technology connections to WGS and ESS; factory delivery distinguished from service entry.",
+    "verification": "Retrieved from the publisher on 2026-12-14; confirms delivery of F11–F13 completing the 13-satellite constellation, the 702X platform, and Boeing's WGS-11, WGS-12 and ESS work."
   },
   "CAN": {
     "title": "Canadian Space Agency · Canadarm2 and MDA Space",
@@ -136,7 +141,8 @@
   },
   "EPS": {
     "title": "U.S. Space Force · EPS-R operational acceptance, 2026",
-    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4439987/us-space-forces-eps-r-achieves-operational-acceptance-extending-secure-arctic-s/"
+    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4439987/us-space-forces-eps-r-achieves-operational-acceptance-extending-secure-arctic-s/",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "ESABANDS": {
     "title": "ESA · Satellite frequency bands",
@@ -156,7 +162,8 @@
   },
   "ESS": {
     "title": "SSC · Initial Evolved Strategic SATCOM satellite award, 2025",
-    "url": "https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4235257&ModuleId=560&PortalId=3"
+    "url": "https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4235257&ModuleId=560&PortalId=3",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "EU24": {
     "title": "European Commission · IRIS² concession agreement, December 2024",
@@ -172,11 +179,13 @@
   },
   "EUT": {
     "title": "Eutelsat · 2025–26 universal registration document",
-    "url": "https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf#page=23"
+    "url": "https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf#page=23",
+    "verification": "Retrieved from the publisher on 2026-12-14; page 23 states about 650 Gen1 satellites near 1,200 km and 1.1 Tbps of sellable capacity."
   },
   "FCC": {
     "title": "Federal Communications Commission · Supplemental coverage from space, 2024",
-    "url": "https://docs.fcc.gov/public/attachments/DOC-401208A1.pdf#page=1"
+    "url": "https://docs.fcc.gov/public/attachments/DOC-401208A1.pdf#page=1",
+    "verification": "Retrieved from the publisher on 2026-12-14; March 14, 2024 release adopting the supplemental coverage from space framework."
   },
   "FERMI": {
     "title": "NASA · Fermi Gamma-ray Space Telescope",
@@ -260,7 +269,8 @@
   },
   "IR": {
     "title": "Iridium · Certus Global Maritime Distress and Safety System service, 2024",
-    "url": "https://investor.iridium.com/2024-12-11-Global-Maritime-Safety-Enters-New-Era-with-the-Launch-of-Iridium-Certus-GMDSS"
+    "url": "https://investor.iridium.com/2024-12-11-Global-Maritime-Safety-Enters-New-Era-with-the-Launch-of-Iridium-Certus-GMDSS",
+    "verification": "Retrieval attempted 2026-12-14: the site returned a Cloudflare browser challenge (HTTP 403). Not verified."
   },
   "IRORBIT": {
     "title": "Iridium · Satellite network",
@@ -300,7 +310,8 @@
   },
   "LM": {
     "title": "Lockheed Martin · First AEHF satellite integration and industrial roles",
-    "url": "https://news.lockheedmartin.com/2007-06-18-Major-Integration-Milestone-Achieved-on-Lockheed-Martin-Built-Advanced-Military-Communications-Satellite"
+    "url": "https://news.lockheedmartin.com/2007-06-18-Major-Integration-Milestone-Achieved-on-Lockheed-Martin-Built-Advanced-Military-Communications-Satellite",
+    "verification": "Retrieval attempted 2026-12-14: the site returned a Cloudflare browser challenge (HTTP 403). Not verified."
   },
   "LRO": {
     "title": "NASA · Lunar Reconnaissance Orbiter mission",
@@ -316,7 +327,8 @@
   },
   "MDA": {
     "title": "Telesat · 2025 year in review and Lightspeed manufacturing partners",
-    "url": "https://www.telesat.com/blog/2025-a-year-of-strong-execution/"
+    "url": "https://www.telesat.com/blog/2025-a-year-of-strong-execution/",
+    "verification": "Retrieval attempted 2026-12-14: the site returned HTTP 403. Not verified."
   },
   "MIIT": {
     "title": "MIIT · Spectrum coordination for group 29, November 2026 (Chinese)",
@@ -332,7 +344,8 @@
   },
   "MUOS": {
     "title": "SSC · MUOS service-life extension procurement, June 24, 2026",
-    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4525473/space-force-extends-muos-constellation-to-support-worldwide-tactical-communicat"
+    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4525473/space-force-extends-muos-constellation-to-support-worldwide-tactical-communicat",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "NASABSF": {
     "title": "NASA · Basics of Space Flight: planetary orbits",
@@ -364,7 +377,8 @@
   },
   "NEX": {
     "title": "Viasat / Inmarsat · NexusWave maritime connectivity service",
-    "url": "https://www.viasat.com/news/latest-news/maritime/2024/inmarsat-launches-nexuswave-a-game-changing-bonded-network-service-for-maritime-communications/"
+    "url": "https://www.viasat.com/news/latest-news/maritime/2024/inmarsat-launches-nexuswave-a-game-changing-bonded-network-service-for-maritime-communications/",
+    "verification": "Retrieved from the publisher on 2026-12-14; describes NexusWave as a bonded multi-network maritime service that integrates ViaSat-3 Ka-band capacity."
   },
   "NGA": {
     "title": "National Geospatial-Intelligence Agency · Products and services",
@@ -394,7 +408,8 @@
   },
   "ONEWEBORB": {
     "title": "Eutelsat · OneWeb low Earth orbit constellation",
-    "url": "https://www.eutelsat.com/en/satellites/leo-constellation.html"
+    "url": "https://www.eutelsat.com/en/satellites/leo-constellation.html",
+    "verification": "Retrieval attempted 2026-12-14: HTTP 404 (page not found). Needs a replacement issuer source for the 648-spacecraft design figure; EUT page 23 supports about 650 satellites near 1,200 km."
   },
   "ORDER": {
     "title": "Space Systems Command · FY2026 NSSL Phase 3 Lane 2 mission assignments",
@@ -422,7 +437,8 @@
   },
   "PTSG": {
     "title": "SSC · Initial PTS-G awards to Viasat and Intelsat General, June 9, 2026",
-    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4512873/us-space-force-advances-satellite-communications-modernization-awards-contracts"
+    "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4512873/us-space-force-advances-satellite-communications-modernization-awards-contracts",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "QF": {
     "title": "MIIT · Qianfan constellation reaches 256 satellites, September 2026 (Chinese)",
@@ -488,7 +504,8 @@
     "url": "https://www.spacex.com/vehicles/falcon-9/",
     "sample_source_number": 15,
     "sample_date_label": "Accessed November 25, 2026",
-    "sample_evidence_note": "Reusable launch vehicle description; dynamically rendered counters are not used."
+    "sample_evidence_note": "Reusable launch vehicle description; dynamically rendered counters are not used.",
+    "verification": "Retrieval attempted 2026-12-14: the page renders its content by script, so no text could be read. Not verified."
   },
   "S16": {
     "title": "SpaceX · Launch records and vehicle families",
@@ -558,7 +575,8 @@
     "url": "https://www.aboutamazon.com/news/amazon-leo/project-kuiper-becomes-amazon-leo",
     "sample_source_number": 24,
     "sample_date_label": "November 13, 2025",
-    "sample_evidence_note": "Official program renaming; the historical satellite count is not used as a current count."
+    "sample_evidence_note": "Official program renaming; the historical satellite count is not used as a current count.",
+    "verification": "Retrieved from the publisher on 2026-12-14; November 13, 2025 renaming of Project Kuiper as Amazon Leo."
   },
   "S25": {
     "title": "Eutelsat · About Eutelsat",
@@ -572,7 +590,8 @@
     "url": "https://www.ses.com/press-release/ses-completes-acquisition-intelsat-creating-global-multi-orbit-connectivity",
     "sample_source_number": 26,
     "sample_date_label": "July 17, 2025",
-    "sample_evidence_note": "Completed corporate transaction and GEO/MEO operator context."
+    "sample_evidence_note": "Completed corporate transaction and GEO/MEO operator context.",
+    "verification": "Retrieved from the publisher on 2026-12-14; July 17, 2025 completion; about 90 GEO and nearly 30 MEO satellites."
   },
   "S27": {
     "title": "Vantor · Rebranding from Maxar Intelligence",
@@ -740,7 +759,8 @@
     "url": "https://www.spaceforce.mil/Portals/2/Documents/Space%20Policy/USSF_Commercial_Space_Strategy.pdf",
     "sample_source_number": 49,
     "sample_date_label": "April 2024",
-    "sample_evidence_note": "Dated policy framework for hybrid architectures and CASR; implementation status is a separate question."
+    "sample_evidence_note": "Dated policy framework for hybrid architectures and CASR; implementation status is a separate question.",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "S5": {
     "title": "Space Systems Command · GPS III mission preparation and field command roles",
@@ -791,11 +811,13 @@
   },
   "SES": {
     "title": "SES · Final three mPOWER satellites launched, September 13, 2026",
-    "url": "https://www.ses.com/news/press-release/sess-final-three-o3b-mpower-satellites-successfully-launched"
+    "url": "https://www.ses.com/news/press-release/sess-final-three-o3b-mpower-satellites-successfully-launched",
+    "verification": "Retrieved from the publisher on 2026-12-14; September 13, 2026 Falcon 9 launch of satellites 11–13 joining 10 in operation, operational by mid-2027. Does not state the 2024 service start."
   },
   "SESQ": {
     "title": "SES · Nine-month and third-quarter 2026 results and service forecast",
-    "url": "https://www.ses.com/news/press-release/ses-delivers-solid-9-months-q3-2026-results-and-reiterates-fullyear-outlook"
+    "url": "https://www.ses.com/news/press-release/ses-delivers-solid-9-months-q3-2026-results-and-reiterates-fullyear-outlook",
+    "verification": "Retrieved from the publisher on 2026-12-14; November 5, 2026 results repeat the mid-2027 capacity expectation."
   },
   "SH": {
     "title": "Shanghai government · SpaceSail application test, January 2025",
@@ -819,11 +841,13 @@
   },
   "SX": {
     "title": "SpaceX · Third-quarter 2026 earnings materials filed with the SEC",
-    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+    "verification": "Retrieval attempted 2026-12-14: SEC EDGAR refuses automated requests that do not declare a contact address. Not verified."
   },
   "SXDEF": {
     "title": "SpaceX · Form 10-Q, September 30, 2026 (subscriber definition)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+    "verification": "Retrieval attempted 2026-12-14: SEC EDGAR refuses automated requests that do not declare a contact address. Not verified."
   },
   "SYR": {
     "title": "French Ministry of the Armed Forces · Syracuse IV ground station order (French)",
@@ -835,7 +859,8 @@
   },
   "TELS": {
     "title": "Telesat · Lightspeed landing station sites in Quebec and Saskatchewan",
-    "url": "https://www.telesat.com/press/press-releases/telesat-advances-telesat-lightspeed-terrestrial-network-with-new-quebec-and-saskatchewan-landing-station-sites/"
+    "url": "https://www.telesat.com/press/press-releases/telesat-advances-telesat-lightspeed-terrestrial-network-with-new-quebec-and-saskatchewan-landing-station-sites/",
+    "verification": "Retrieval attempted 2026-12-14: the site returned HTTP 403. Not verified."
   },
   "UAE": {
     "title": "Space42 · Nine-month 2026 results and satellite communications portfolio",
@@ -847,7 +872,8 @@
   },
   "VIA": {
     "title": "Viasat · ViaSat-3 fleet and service milestones",
-    "url": "https://www.viasat.com/about/technology/satellite-fleet/viasat-3/"
+    "url": "https://www.viasat.com/about/technology/satellite-fleet/viasat-3/",
+    "verification": "Retrieved from the publisher on 2026-12-14; three Ka-band GEO satellites; F1 launched 2023 and in airline service 2024; F2 launched 2025 and in service 2026; F3 launched and entering service 2026."
   },
   "WAAS": {
     "title": "Federal Aviation Administration · Wide Area Augmentation System",
@@ -863,11 +889,13 @@
   },
   "WGS": {
     "title": "USSF Combat Forces Command · Wideband Global SATCOM fact sheet",
-    "url": "https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/2381695/wideband-global-satcom-satellite"
+    "url": "https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/2381695/wideband-global-satcom-satellite",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "WGSP": {
     "title": "U.S. Space Force · Updated multinational WGS agreement, 2026",
-    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4599066/us-international-partners-to-bolster-global-secure-communications-with-updated/"
+    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4599066/us-international-partners-to-bolster-global-secure-communications-with-updated/",
+    "verification": "Retrieval attempted 2026-12-14: the publisher's content-delivery network returned HTTP 403 to automated requests. Not verified."
   },
   "ZQ": {
     "title": "State Council Information Office / Xinhua · Zhuque-2E Y6 mission, June 2026",
@@ -3252,5 +3280,30 @@
     "title": "JAXA · Martian Moons eXploration",
     "url": "https://www.mmx.jaxa.jp/en/",
     "provenance": "Reference added during the comprehensive survey rewrite; fresh online retrieval remains pending under the environment network restriction."
+  },
+  "EUTLEO": {
+    "title": "Eutelsat · 2025–26 Universal Registration Document, comparison of Starlink, OneWeb, Amazon Leo and Lightspeed (company data as of July 2026), October 2026",
+    "url": "https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf#page=18",
+    "verification": "Retrieved from the publisher on 2026-12-14; page 18 table gives planned and in-orbit satellites for four LEO networks, Starlink excluding NRO and direct-to-cell satellites, as of July 2026."
+  },
+  "EUTO3B": {
+    "title": "Eutelsat · 2025–26 Universal Registration Document, MEO market and O3b architecture, October 2026",
+    "url": "https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf#page=19",
+    "verification": "Retrieved from the publisher on 2026-12-14; page 19 gives O3b's equatorial MEO near 8,000 km, 20 first-generation satellites and 13 planned for O3b mPOWER, with Eutelsat's view of MEO trade-offs."
+  },
+  "EUTGEN1": {
+    "title": "Eutelsat · 2025–26 Universal Registration Document, OneWeb Gen1 planes, spares and de-orbit events, October 2026",
+    "url": "https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf#page=26",
+    "verification": "Retrieved from the publisher on 2026-12-14; page 26 gives the 20 Gen1 spares launched October 20, 2024, the 12 service planes and planned Gen1R launches in FY 2027."
+  },
+  "LMMUOS": {
+    "title": "Lockheed Martin · MUOS satellite fleet, launch dates, relay stations and terminals",
+    "url": "https://www.lockheedmartin.com/en-us/products/muos.html",
+    "verification": "Retrieved from the publisher on 2026-12-14; states four active satellites and one on-orbit spare, all Lockheed Martin built, launch months 2012–2016, four relay stations and more than 67,000 terminals."
+  },
+  "IRNET": {
+    "title": "Iridium · Network architecture: altitude, cross-links, polar coverage and 2019 constellation replacement",
+    "url": "https://www.iridium.com/network/",
+    "verification": "Retrieved from the publisher on 2026-12-14; states an altitude of about 780 km, cross-links to four satellites, polar convergence, operation since 1998 and full replacement completed in 2019. No satellite count is stated."
   }
 }
